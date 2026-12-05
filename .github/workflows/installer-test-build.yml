@@ -1,0 +1,83 @@
+name: Installer test build
+
+# Builds a full installer for manual testing. It publishes no release, creates no
+# tag and uses no signing secrets.
+
+on:
+  push:
+    branches: ['malvo/**']
+    paths:
+      - .github/workflows/installer-test-build.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 180
+    env:
+      CARGO_INCREMENTAL: '0'
+      # Higher than published releases, so the test app does not "update" itself away.
+      VERSION: '2.0.99'
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+
+      - name: Enable Corepack
+        run: corepack enable
+
+      - uses: dtolnay/rust-toolchain@master
+        with:
+          toolchain: 1.95.0
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Set version and env
+        shell: pwsh
+        run: |
+          foreach ($file in @('apps/app-frontend/package.json','apps/app/Cargo.toml','packages/app-lib/Cargo.toml')) {
+            (Get-Content $file -Raw) -replace '1\.0\.0-local', $env:VERSION | Set-Content $file -NoNewline
+          }
+          Copy-Item packages/app-lib/.env.prod packages/app-lib/.env -Force
+
+      - name: Build app
+        working-directory: apps/app
+        run: pnpm run tauri build --config tauri-release.conf.json --no-bundle
+
+      - name: Prepare installer payload
+        shell: pwsh
+        run: |
+          $exe = Get-ChildItem 'target/release' -Filter 'Lumen App.exe' | Select-Object -First 1
+          if (-not $exe) { Get-ChildItem 'target/release' -Filter '*.exe'; throw 'Lumen App.exe not found' }
+          New-Item -ItemType Directory -Force -Path 'apps/installer/resources/payload' | Out-Null
+          Compress-Archive -Path $exe.FullName -DestinationPath 'apps/installer/resources/payload/app.zip' -Force
+
+      - name: Build installer
+        working-directory: apps/installer
+        run: pnpm run build
+
+      - name: Collect installer
+        shell: pwsh
+        run: |
+          $setup = Get-Item 'target/release/Lumen Setup.exe'
+          if ($setup.Length -lt 15MB) { throw "installer too small ($($setup.Length) bytes), payload missing" }
+          New-Item -ItemType Directory -Force -Path 'dist-test' | Out-Null
+          Copy-Item $setup.FullName 'dist-test/Malvo-setup-TEST.exe'
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Malvo-setup-TEST
+          path: dist-test/Malvo-setup-TEST.exe
+          if-no-files-found: error
+          retention-days: 14
