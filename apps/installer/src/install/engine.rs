@@ -99,13 +99,63 @@ pub fn launch_app(install_dir: &Path) -> Result<(), InstallError> {
 	Ok(())
 }
 
-pub fn uninstall(install_dir: PathBuf) -> Result<(), InstallError> {
-	remove_shortcuts()?;
-	if install_dir.exists() {
-		fs::remove_dir_all(&install_dir)?;
+pub fn uninstall(install_dir: &Path) -> Result<(), InstallError> {
+	if !install_dir.join(APP_EXECUTABLE).is_file() {
+		return Err(InstallError::Other(format!(
+			"nie znaleziono instalacji w {}",
+			install_dir.display()
+		)));
 	}
+	kill_installed_app();
+	remove_installed_files(install_dir)?;
+	remove_shortcuts()?;
 	remove_uninstall_registry()?;
 	Ok(())
+}
+
+/// Usuwa tylko pliki, które należą do instalacji. Folder znika wyłącznie,
+/// gdy po tym jest pusty. Dane gry nie są ruszane.
+fn remove_installed_files(install_dir: &Path) -> Result<(), InstallError> {
+	let mut files = vec![INSTALLER_EXECUTABLE];
+	// uninstall.exe zostawia NSIS (updater); usuwamy go tylko z naszego folderu.
+	if install_dir.file_name().is_some_and(|name| name == APP_DISPLAY_NAME) {
+		files.push("uninstall.exe");
+	}
+	// Plik aplikacji na końcu, żeby po błędzie dało się ponowić deinstalację.
+	files.push(APP_EXECUTABLE);
+	for name in files {
+		let path = install_dir.join(name);
+		if path.is_file() {
+			fs::remove_file(path)?;
+		}
+	}
+	let _ = fs::remove_dir(install_dir);
+	Ok(())
+}
+
+fn kill_installed_app() {
+	#[cfg(windows)]
+	{
+		let _ = Command::new("taskkill").args(["/F", "/IM", APP_EXECUTABLE]).status();
+	}
+}
+
+/// Działający plik .exe nie może usunąć sam siebie, więc deinstalator
+/// uruchomiony z folderu instalacji przenosi się do katalogu tymczasowego.
+pub fn relaunch_uninstaller_from_temp(install_dir: &Path) -> Result<bool, InstallError> {
+	let current = std::env::current_exe()?;
+	if !current.starts_with(install_dir) {
+		return Ok(false);
+	}
+	let copy_path =
+		std::env::temp_dir().join(format!("malvo-uninstall-{}.exe", std::process::id()));
+	fs::copy(&current, &copy_path)?;
+	Command::new(copy_path)
+		.arg("--uninstall")
+		.arg(install_dir)
+		.current_dir(std::env::temp_dir())
+		.spawn()?;
+	Ok(true)
 }
 
 fn resolve_payload(app: &AppHandle) -> Result<PathBuf, InstallError> {
@@ -180,9 +230,8 @@ fn create_zip_from_exe(exe: &Path, zip_path: &Path) -> Result<(), InstallError> 
 }
 
 fn extract_payload(payload: &Path, install_dir: &Path) -> Result<(), InstallError> {
-	if install_dir.exists() {
-		fs::remove_dir_all(install_dir)?;
-	}
+	// Folder wybiera użytkownik (np. Dokumenty), więc nigdy go nie czyścimy.
+	// Nadpisujemy wyłącznie pliki obecne w paczce.
 	fs::create_dir_all(install_dir)?;
 
 	let file = File::open(payload)?;
@@ -369,7 +418,6 @@ fn kill_running_apps() -> Result<(), InstallError> {
 		for process in [
 			"Lumen App.exe",
 			"Octra App.exe",
-			"Modrinth App.exe",
 			"Octra Launcher.exe",
 			"octra-launcher.exe",
 		] {
@@ -447,4 +495,24 @@ fn wide_path(path: &Path) -> Vec<u16> {
 		.encode_wide()
 		.chain(std::iter::once(0))
 		.collect()
+}
+
+#[cfg(test)]
+mod tests {
+	use super::*;
+
+	#[test]
+	fn removing_install_keeps_foreign_files() {
+		let dir = std::env::temp_dir().join(format!("malvo-test-{}", std::process::id()));
+		fs::create_dir_all(&dir).unwrap();
+		for name in [APP_EXECUTABLE, INSTALLER_EXECUTABLE, "uninstall.exe", "notes.txt"] {
+			fs::write(dir.join(name), b"x").unwrap();
+		}
+		remove_installed_files(&dir).unwrap();
+		assert!(!dir.join(APP_EXECUTABLE).exists());
+		assert!(!dir.join(INSTALLER_EXECUTABLE).exists());
+		assert!(dir.join("uninstall.exe").exists());
+		assert!(dir.join("notes.txt").exists());
+		fs::remove_dir_all(&dir).unwrap();
+	}
 }

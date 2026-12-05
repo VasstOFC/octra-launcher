@@ -20,12 +20,12 @@
 		"withGlobalTauri": false,
 		"windows": [
 			{
-				"title": "Lumen Setup",
+				"title": "Malvo Setup",
 				"label": "main",
-				"width": 720,
-				"height": 520,
-				"minWidth": 720,
-				"minHeight": 520,
+				"width": 760,
+				"height": 500,
+				"minWidth": 760,
+				"minHeight": 500,
 				"resizable": false,
 				"fullscreen": false,
 				"decorations": false,

@@ -14,13 +14,18 @@ fn main() {
 		.with_target(false)
 		.init();
 
-	if install::try_uninstall_from_cli().unwrap_or(false) {
-		return;
-	}
-
-	let mode = install::parse_update_request()
-		.map(|install_dir| install::InstallerMode::Update { install_dir })
-		.unwrap_or(install::InstallerMode::Fresh);
+	let mode = if let Some(install_dir) = install::parse_uninstall_request() {
+		match install::engine::relaunch_uninstaller_from_temp(&install_dir) {
+			Ok(true) => return,
+			Ok(false) => {}
+			Err(error) => tracing::warn!("uninstaller relaunch failed: {error}"),
+		}
+		install::InstallerMode::Uninstall { install_dir }
+	} else {
+		install::parse_update_request()
+			.map(|install_dir| install::InstallerMode::Update { install_dir })
+			.unwrap_or(install::InstallerMode::Fresh)
+	};
 
 	tauri::Builder::default()
 		.plugin(tauri_plugin_dialog::init())
@@ -32,6 +37,7 @@ fn main() {
 			install::launch_installed_app,
 			install::installer_mode,
 			install::run_update,
+			install::run_uninstall,
 		])
 		.setup(|app| {
 			let window = app.get_webview_window("main").expect("main window");

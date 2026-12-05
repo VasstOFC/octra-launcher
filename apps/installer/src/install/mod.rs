@@ -53,7 +53,10 @@ pub fn launch_installed_app(install_dir: PathBuf) -> Result<(), String> {
 #[serde(rename_all = "camelCase", tag = "mode")]
 pub enum InstallerMode {
 	Fresh,
+	#[serde(rename_all = "camelCase")]
 	Update { install_dir: PathBuf },
+	#[serde(rename_all = "camelCase")]
+	Uninstall { install_dir: PathBuf },
 }
 
 pub fn parse_update_request() -> Option<PathBuf> {
@@ -89,27 +92,19 @@ pub async fn run_update(app: tauri::AppHandle, install_dir: PathBuf) -> Result<(
 	engine::run_install(&app, options).await.map_err(|error| error.to_string())
 }
 
-pub fn try_uninstall_from_cli() -> Result<bool, String> {
-	let mut args = std::env::args().skip(1);
-	let Some(flag) = args.next() else {
-		return Ok(false);
+pub fn parse_uninstall_request() -> Option<PathBuf> {
+	let mut args = std::env::args_os().skip(1);
+	if args.next()? != "--uninstall" {
+		return None;
+	}
+	args.next().map(PathBuf::from)
+}
+
+#[tauri::command]
+pub fn run_uninstall(state: tauri::State<InstallerMode>) -> Result<(), String> {
+	// Ścieżkę bierzemy z argumentu procesu, nie z frontendu.
+	let InstallerMode::Uninstall { install_dir } = state.inner() else {
+		return Err("instalator nie działa w trybie deinstalacji".to_owned());
 	};
-	if flag != "--uninstall" {
-		return Ok(false);
-	}
-
-	#[cfg(not(windows))]
-	{
-		return Err("uninstall is only supported on Windows".to_owned());
-	}
-
-	#[cfg(windows)]
-	{
-		let install_dir = args.next().ok_or_else(|| {
-			"missing install directory argument for --uninstall".to_owned()
-		})?;
-		engine::uninstall(PathBuf::from(install_dir))
-			.map_err(|error| error.to_string())?;
-		Ok(true)
-	}
+	engine::uninstall(install_dir).map_err(|error| error.to_string())
 }

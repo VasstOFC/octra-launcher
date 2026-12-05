@@ -13,8 +13,14 @@ export type InstallerStep =
 	| 'updating'
 	| 'updated'
 	| 'update-error'
+	| 'uninstall'
+	| 'uninstalling'
+	| 'uninstalled'
 
-export type InstallerMode = { mode: 'fresh' } | { mode: 'update'; installDir: string }
+export type InstallerMode =
+	| { mode: 'fresh' }
+	| { mode: 'update'; installDir: string }
+	| { mode: 'uninstall'; installDir: string }
 
 export type InstallProgress = {
 	step: string
@@ -47,6 +53,12 @@ export function useInstaller() {
 		if (detectedMode.mode === 'update') {
 			installDir.value = detectedMode.installDir
 			void startUpdate(detectedMode.installDir)
+			return
+		}
+
+		if (detectedMode.mode === 'uninstall') {
+			installDir.value = detectedMode.installDir
+			step.value = 'uninstall'
 			return
 		}
 
@@ -106,7 +118,7 @@ export function useInstaller() {
 		try {
 			await invoke('run_update', { installDir: dir })
 			step.value = 'updated'
-			statusMessage.value = 'Zaktualizowano! Uruchamianie Lumen App…'
+			statusMessage.value = 'Zaktualizowano! Uruchamianie Malvo App…'
 			setTimeout(() => {
 				void getCurrentWindow().close()
 			}, 1500)
@@ -115,6 +127,18 @@ export function useInstaller() {
 			step.value = 'update-error'
 		} finally {
 			installing.value = false
+		}
+	}
+
+	async function startUninstall() {
+		error.value = null
+		step.value = 'uninstalling'
+		try {
+			await invoke('run_uninstall')
+			step.value = 'uninstalled'
+		} catch (cause) {
+			error.value = cause instanceof Error ? cause.message : String(cause)
+			step.value = 'uninstall'
 		}
 	}
 
@@ -134,6 +158,7 @@ export function useInstaller() {
 		installing,
 		browseInstallDir,
 		startInstall,
+		startUninstall,
 		closeInstaller,
 	}
 }
