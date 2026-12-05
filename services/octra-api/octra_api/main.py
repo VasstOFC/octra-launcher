@@ -485,6 +485,15 @@ async def register(body: RegisterBody) -> SessionResponse:
 	if not profile_uuid:
 		raise HTTPException(status_code=400, detail="nieprawidłowy profile_uuid")
 
+	# Offline UUID is derived from the nick, so it cannot be chosen by the client.
+	# Premium accounts have random (v4) Mojang UUIDs. Ownership of those is not
+	# verified here yet.
+	if account_type == "offline":
+		if profile_uuid != offline_player_uuid(nick):
+			raise HTTPException(status_code=400, detail="profile_uuid nie pasuje do nicku offline")
+	elif profile_uuid[14] != "4":
+		raise HTTPException(status_code=400, detail="nieprawidłowy profile_uuid konta premium")
+
 	# Octra login username always equals the Minecraft nick.
 	username = nick
 
@@ -954,11 +963,15 @@ async def put_skin_by_uuid(
 		try:
 			skin_user = bearer_user(authorization)
 			registered_nick = skin_user["minecraft_nick"]
-			header_nick = (x_lumen_name or "").strip()
-			if skin_user["profile_uuid"].lower() == normalized.lower():
-				allowed = True
-				skin_name = registered_nick
-			elif header_nick and header_nick.lower() == registered_nick.lower():
+			# A user may write only their own skin. X-Lumen-Name is client input
+			# and never grants access to another UUID.
+			own_uuids = {
+				skin_user["profile_uuid"].lower(),
+				offline_player_uuid(registered_nick),
+			}
+			target = normalized.lower()
+			owner = db.get_user_by_profile_uuid(normalized)
+			if target in own_uuids and (owner is None or owner["id"] == skin_user["id"]):
 				allowed = True
 				skin_name = registered_nick
 		except HTTPException:
