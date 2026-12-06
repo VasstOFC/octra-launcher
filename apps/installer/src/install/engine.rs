@@ -297,7 +297,9 @@ fn remove_shortcuts() -> Result<(), InstallError> {
 		let _ = fs::remove_file(start_menu_programs_dir()?.join("Octra Launcher.lnk"));
 		let _ = fs::remove_file(desktop_dir()?.join("Octra Launcher.lnk"));
 		let _ = fs::remove_file(start_menu_programs_dir()?.join("Octra App.lnk"));
+		let _ = fs::remove_file(start_menu_programs_dir()?.join("Lumen App.lnk"));
 		let _ = fs::remove_file(desktop_dir()?.join("Octra App.lnk"));
+		let _ = fs::remove_file(desktop_dir()?.join("Lumen App.lnk"));
 	}
 	Ok(())
 }
@@ -356,10 +358,10 @@ fn remove_uninstall_registry() -> Result<(), InstallError> {
 /// odczytuje poprzednią lokalizację instalacji (`RestorePreviousInstallLocation`).
 /// MANUFACTURER w szablonie = `bundle.publisher`, a gdy go brak —
 /// drugi człon identyfikatora lub cały identyfikator. U nas publisher jest pusty,
-/// a identyfikator to "OctraApp" (bez kropki), więc MANUFACTURER = "OctraApp".
+/// a identyfikator to "Malvo" (bez kropki), więc MANUFACTURER = "Malvo".
 /// Zmiana identyfikatora lub ustawienie bundle.publisher wymaga aktualizacji tej stałej!
 #[cfg(windows)]
-const NSIS_RESTORE_KEY: &str = r"Software\OctraApp\Malvo App";
+const NSIS_RESTORE_KEY: &str = r"Software\Malvo\Malvo App";
 
 /// Zapisuje katalog instalacji tak, żeby przyszłe instalacje NSIS
 /// (w tym silent update'y z wbudowanego updatera) trafiały w to samo miejsce.
@@ -383,7 +385,9 @@ fn cleanup_legacy_installs(install_dir: &Path) -> Result<(), InstallError> {
 		let _ = fs::remove_file(desktop_dir()?.join("Octra Launcher.lnk"));
 		let _ = fs::remove_file(start_menu_programs_dir()?.join("Octra Launcher.lnk"));
 		let _ = fs::remove_file(desktop_dir()?.join("Octra App.lnk"));
+		let _ = fs::remove_file(desktop_dir()?.join("Lumen App.lnk"));
 		let _ = fs::remove_file(start_menu_programs_dir()?.join("Octra App.lnk"));
+		let _ = fs::remove_file(start_menu_programs_dir()?.join("Lumen App.lnk"));
 
 		if let Some(base_dirs) = directories::BaseDirs::new() {
 			let local_app_data = base_dirs.home_dir().join("AppData/Local");
@@ -392,6 +396,7 @@ fn cleanup_legacy_installs(install_dir: &Path) -> Result<(), InstallError> {
 			let legacy_dirs = [
 				local_app_data.join("Octra Launcher"),
 				local_app_data.join("Octra App"),
+				local_app_data.join("Lumen App"),
 				local_app_data.join(APP_DISPLAY_NAME),
 			];
 			let target = install_dir.to_string_lossy().to_lowercase();
@@ -418,6 +423,7 @@ fn kill_running_apps() -> Result<(), InstallError> {
 		for process in [
 			"Malvo App.exe",
 			"Octra App.exe",
+			"Lumen App.exe",
 			"Octra Launcher.exe",
 			"octra-launcher.exe",
 		] {

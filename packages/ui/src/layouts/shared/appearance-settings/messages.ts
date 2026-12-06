@@ -20,7 +20,7 @@ export const appearanceSettingsMessages = defineMessages({
 	},
 	syncAcrossDevicesSignedOutTooltip: {
 		id: 'settings.display.theme.sync-across-devices.sign-in-tooltip',
-		defaultMessage: 'Sign into Octra to sync theme',
+		defaultMessage: 'Sign into Malvo to sync theme',
 	},
 	projectListLayoutsTitle: {
 		id: 'settings.display.project-list-layouts.title',

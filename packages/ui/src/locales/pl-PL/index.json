@@ -5814,7 +5814,7 @@
     "defaultMessage": "Używaj tego motywu wszędzie, gdzie jesteś zalogowany. Wyłącz, aby zachować osobny motyw na tym urządzeniu."
   },
   "settings.display.theme.sync-across-devices.sign-in-tooltip": {
-    "defaultMessage": "Zaloguj się na Octra, aby synchronizować motyw"
+    "defaultMessage": "Zaloguj się w Malvo, aby synchronizować motyw"
   },
   "settings.display.theme.system": {
     "defaultMessage": "Synchronizuj z systemem"
@@ -5871,7 +5871,7 @@
     "defaultMessage": "Klucze dostępu osobistego"
   },
   "settings.preferences.update-failed.description": {
-    "defaultMessage": "Nie udało się zapisać ustawień na koncie Octra. Spróbuj ponownie."
+    "defaultMessage": "Nie udało się zapisać ustawień na koncie Malvo. Spróbuj ponownie."
   },
   "settings.preferences.update-failed.title": {
     "defaultMessage": "Nie udało się zsynchronizować ustawień"

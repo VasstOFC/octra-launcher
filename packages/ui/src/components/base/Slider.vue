@@ -134,8 +134,8 @@ const onInput = (value: string) => {
 	appearance: none;
 	background: linear-gradient(
 			to right,
-			var(--color-brand) 0%,
-			var(--color-brand)
+			var(--slider-from, #277a5c) 0%,
+			var(--slider-to, #b4a0ea)
 				calc(
 					(var(--current-value) - var(--min-value)) / (var(--max-value) - var(--min-value)) * 100%
 				),
@@ -152,7 +152,7 @@ const onInput = (value: string) => {
 		appearance: none;
 		width: 0.75rem;
 		height: 0.75rem;
-		background: var(--color-brand);
+		background: var(--slider-to, #b4a0ea);
 		border-radius: 50%;
 		transition:
 			width 0.2s,
@@ -167,7 +167,7 @@ const onInput = (value: string) => {
 		border: none;
 		width: 0.75rem;
 		height: 0.75rem;
-		background: var(--color-brand);
+		background: var(--slider-to, #b4a0ea);
 		border-radius: 50%;
 		transition:
 			width 0.2s,

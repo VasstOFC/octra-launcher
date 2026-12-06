@@ -1,39 +1,13 @@
-# Lumen App
+# Malvo App
 
-Minecraft launcher based on [Modrinth Theseus](https://github.com/VasstOFC/octra-launcher). Catalog still uses Modrinth's API.
-
-**Downloads / auto-update:** [Releases](https://github.com/VasstOFC/octra-launcher/releases)
+Minecraft launcher with a minimalist look, Microsoft accounts first and mods from Modrinth and CurseForge.
+Built on the open-source Modrinth Theseus codebase (GPLv3); the mod catalog still uses Modrinth's API.
 
 ```powershell
 pnpm install
 pnpm app:dev
 ```
 
-Windows installer: **Actions → Lumen App update** on this repo (branch `app`) builds `Lumen-setup.exe`. Needs GitHub secret `TAURI_SIGNING_PRIVATE_KEY`. After you rename the repo to `octra-app`, old `octra-launcher` download URLs keep working via GitHub redirect.
-
-## Upstream (Modrinth monorepo)
-
-## Development
-
-This repository contains two primary packages. For detailed development information, please refer to their respective guides:
-
-- [Website frontend](https://docs.modrinth.com/contributing/knossos/)
-- [Desktop app](https://docs.modrinth.com/contributing/theseus/)
-
-## Contributing
-
-We welcome contributions! Before submitting any contributions, please read our [contributing guidelines](https://docs.modrinth.com/contributing/getting-started/).
-
-If you plan to fork this repository for your own purposes, please review our [copying guidelines](COPYING.md).
-
-## Security
-
-If you discover a security vulnerability within our codebase, please follow our [responsible disclosure guidelines](https://modrinth.com/legal/security).
-
-## Support
-
-If you need help with the Octra launcher, please visit our [support page](https://support.modrinth.com). For general inquiries, you can also join our [Discord server](https://discord.modrinth.com).
-
-## License
-
-All packages in this repository are licensed under their respective licenses. Refer to the LICENSE file in each package for more information.
+Releases and in-app updates come from GitHub Releases. Builds from branches named `malvo/**` are published
+to the rolling pre-release `malvo-dev`, which the app reads when the Insider update channel is selected.
+Signing needs the repository secrets `TAURI_SIGNING_PRIVATE_KEY` and `TAURI_SIGNING_PRIVATE_KEY_PASSWORD`.

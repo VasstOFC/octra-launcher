@@ -65,7 +65,7 @@
 	"productName": "Malvo App",
 	"version": "../app-frontend/package.json",
 	"mainBinaryName": "Malvo App",
-	"identifier": "OctraApp",
+	"identifier": "Malvo",
 	"plugins": {
 		"deep-link": {
 			"desktop": {

@@ -3,7 +3,7 @@
 	"productName": "Malvo Setup",
 	"version": "../app-frontend/package.json",
 	"mainBinaryName": "Malvo Setup",
-	"identifier": "pl.lumen.setup",
+	"identifier": "MalvoSetup",
 	"build": {
 		"beforeDevCommand": "pnpm --filter @lumen/installer-frontend dev",
 		"beforeBuildCommand": "pnpm --filter @lumen/installer-frontend build",

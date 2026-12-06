@@ -34,8 +34,11 @@ impl DirectoryInfo {
     // Get the settings directory
     // init() is not needed for this function
     pub fn initial_settings_dir_path(app_identifier: &str) -> Option<PathBuf> {
-        Self::env_path("THESEUS_CONFIG_DIR")
-            .or_else(|| Some(dirs::data_dir()?.join(app_identifier)))
+        Self::env_path("THESEUS_CONFIG_DIR").or_else(|| {
+            let data_dir = dirs::data_dir()?;
+            migrate_legacy_data_dir(&data_dir, app_identifier);
+            Some(data_dir.join(app_identifier))
+        })
     }
 
     /// Get all paths needed for Theseus to operate properly
@@ -526,4 +529,47 @@ impl DirectoryInfo {
 
         Ok(())
     }
+}
+
+
+/// Previous names of the data folder inside %APPDATA%, newest first.
+const LEGACY_DATA_DIR_NAMES: &[&str] = &["OctraApp"];
+
+/// One-time move of the old data folder (`%APPDATA%\OctraApp`) to the new one
+/// (`%APPDATA%\Malvo`), so instances, accounts and settings survive the rename.
+/// Does nothing when the new folder already exists.
+fn migrate_legacy_data_dir(data_dir: &std::path::Path, app_identifier: &str) {
+    use std::sync::Once;
+    static MIGRATE: Once = Once::new();
+
+    MIGRATE.call_once(|| {
+        let new_dir = data_dir.join(app_identifier);
+        if new_dir.exists() {
+            return;
+        }
+        for legacy_name in LEGACY_DATA_DIR_NAMES {
+            if *legacy_name == app_identifier {
+                continue;
+            }
+            let legacy_dir = data_dir.join(legacy_name);
+            if !legacy_dir.is_dir() {
+                continue;
+            }
+            match std::fs::rename(&legacy_dir, &new_dir) {
+                Ok(()) => {
+                    tracing::info!(
+                        "Moved data folder {} to {}",
+                        legacy_dir.display(),
+                        new_dir.display()
+                    );
+                    return;
+                }
+                Err(err) => tracing::warn!(
+                    "Could not move data folder {} to {}: {err}",
+                    legacy_dir.display(),
+                    new_dir.display()
+                ),
+            }
+        }
+    });
 }

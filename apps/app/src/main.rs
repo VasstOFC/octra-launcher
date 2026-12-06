@@ -295,7 +295,7 @@ fn launch_installer_update(setup_path: String) -> api::Result<()> {
 fn steer_nsis_updates_to_current_dir() {
     use winreg::{enums::*, RegKey};
 
-    const NSIS_RESTORE_KEY: &str = r"Software\OctraApp\Malvo App";
+    const NSIS_RESTORE_KEY: &str = r"Software\Malvo\Malvo App";
 
     let Some(exe_dir) = std::env::current_exe()
         .ok()
