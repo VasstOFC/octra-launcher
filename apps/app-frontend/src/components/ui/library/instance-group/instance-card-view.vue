@@ -52,7 +52,7 @@ const metaText = computed(() => {
 		class="instance-card-view relative flex w-full min-w-0 select-none overflow-clip text-left transition-all duration-200"
 		:class="{
 			'flex-row items-center justify-start gap-3 rounded-lg px-2.5 py-2': compactMode,
-			'flex-row items-center gap-3 rounded-xl p-3': !compactMode,
+			'flex-col items-stretch gap-2.5 rounded-2xl p-2.5': !compactMode,
 			'instance-card--selected': selected,
 			'instance-card--compact-hover': compactMode && !selected,
 			'instance-card--card-hover': !compactMode && !selected,
@@ -61,7 +61,7 @@ const metaText = computed(() => {
 	>
 		<div
 			class="relative flex shrink-0 items-center overflow-clip"
-			:class="compactMode ? 'size-11 rounded-lg' : 'size-14 rounded-[10px]'"
+			:class="compactMode ? 'size-11 rounded-lg' : 'aspect-square w-full rounded-xl'"
 		>
 			<Avatar
 				class="pointer-events-none outline-none !rounded-lg"
@@ -90,7 +90,10 @@ const metaText = computed(() => {
 				{{ metaText }}
 			</p>
 		</div>
-		<div class="relative flex shrink-0 items-center justify-center">
+		<div
+			class="flex shrink-0 items-center justify-center"
+			:class="compactMode ? 'relative' : 'absolute left-4 top-4 z-10 gap-1'"
+		>
 			<slot name="leading" :compact="compactMode" />
 		</div>
 		<slot name="overlay" :compact="compactMode" />

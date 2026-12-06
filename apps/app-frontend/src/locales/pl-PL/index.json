@@ -3646,5 +3646,26 @@
   },
   "account-manager.microsoft-hint": {
     "message": "Konto Microsoft odblokowuje skina, serwery online i multiplayer. W trybie offline zagrasz zawsze, ale tylko lokalnie i na serwerach bez weryfikacji kont."
+  },
+  "app.download-dock.title": {
+    "message": "Pobieranie"
+  },
+  "app.download-dock.toggle": {
+    "message": "Pokaż listę pobierań"
+  },
+  "app.download-dock.more": {
+    "message": "+{count} więcej"
+  },
+  "app.download-dock.working": {
+    "message": "Trwa…"
+  },
+  "app.home.servers.heading": {
+    "message": "Wróć na serwer"
+  },
+  "app.home.servers.join": {
+    "message": "Dołącz"
+  },
+  "app.home.servers.joining": {
+    "message": "Uruchamianie…"
   }
 }

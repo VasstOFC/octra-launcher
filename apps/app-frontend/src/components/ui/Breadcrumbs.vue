@@ -20,11 +20,11 @@
 					:is="index < breadcrumbs.length - 1 && breadcrumb.to ? RouterLink : 'span'"
 					v-bind="index < breadcrumbs.length - 1 && breadcrumb.to ? { to: breadcrumb.to } : {}"
 					:data-tauri-drag-region="index === breadcrumbs.length - 1 ? '' : undefined"
-					class="flex shrink-0 items-center gap-1.5 whitespace-nowrap text-base font-medium leading-6"
+					class="flex shrink-0 items-center gap-1.5 whitespace-nowrap text-sm font-medium leading-6 tracking-wide"
 					:class="
 						index === breadcrumbs.length - 1
-							? 'cursor-default select-none text-contrast'
-							: 'text-primary hover:text-contrast'
+							? 'cursor-default select-none font-semibold text-contrast'
+							: 'text-secondary hover:text-contrast'
 					"
 					:aria-current="index === breadcrumbs.length - 1 ? 'page' : undefined"
 				>
@@ -51,7 +51,7 @@
 				<ChevronRightIcon
 					v-if="index < breadcrumbs.length - 1"
 					data-tauri-drag-region
-					class="size-5 shrink-0 text-primary"
+					class="size-4 shrink-0 text-secondary opacity-60"
 				/>
 			</template>
 		</div>

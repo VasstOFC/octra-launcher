@@ -505,7 +505,7 @@ onMounted(startInstanceGridResizeObserver)
 						:class="
 							compactMode
 								? 'grid-cols-1'
-								: 'grid-cols-[repeat(auto-fill,minmax(min(22rem,100%),1fr))] gap-2'
+								: 'grid-cols-[repeat(auto-fill,minmax(min(12.5rem,100%),1fr))] gap-3'
 						"
 						move-class="transition-transform duration-200 ease-out motion-reduce:transition-none"
 						enter-active-class="transition-[opacity,transform] duration-[150ms] ease-out motion-reduce:transition-none"

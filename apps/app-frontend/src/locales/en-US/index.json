@@ -3793,5 +3793,26 @@
   },
   "account-manager.microsoft-hint": {
     "message": "A Microsoft account unlocks your skin, online servers and multiplayer. You can always play offline, but only locally and on servers that do not verify accounts."
+  },
+  "app.download-dock.title": {
+    "message": "Downloads"
+  },
+  "app.download-dock.toggle": {
+    "message": "Show download list"
+  },
+  "app.download-dock.more": {
+    "message": "+{count} more"
+  },
+  "app.download-dock.working": {
+    "message": "Working…"
+  },
+  "app.home.servers.heading": {
+    "message": "Jump back into a server"
+  },
+  "app.home.servers.join": {
+    "message": "Join"
+  },
+  "app.home.servers.joining": {
+    "message": "Starting…"
   }
 }

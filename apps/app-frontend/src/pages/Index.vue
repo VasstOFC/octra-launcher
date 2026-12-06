@@ -7,6 +7,7 @@ import { computed, inject, onActivated, ref } from 'vue'
 import FeaturedPackCard from '@/components/ui/FeaturedPackCard.vue'
 import HomeHeroBand from '@/components/ui/home/HomeHeroBand.vue'
 import HomeRecents from '@/components/ui/home/HomeRecents.vue'
+import HomeServers from '@/components/ui/home/HomeServers.vue'
 import LibrarySection from '@/components/ui/library/index.vue'
 import WelcomeScreen from '@/components/ui/WelcomeScreen.vue'
 import { useAppEvent } from '@/composables/use-app-event'
@@ -123,6 +124,7 @@ function openPageContextMenu(event: MouseEvent) {
 	>
 		<HomeHeroBand :instance="continueInstance" />
 		<HomeRecents :instances="recentInstances" />
+		<HomeServers :instances="instances" />
 		<section class="home-stage__library">
 			<LibrarySection :instances="instances">
 				<template #promo>

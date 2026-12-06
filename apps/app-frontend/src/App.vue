@@ -68,6 +68,7 @@ import AccountsCard from '@/components/ui/AccountsCard.vue'
 import AccountManagerPanel from '@/components/ui/AccountManagerPanel.vue'
 import AddOfflineAccountModal from '@/components/ui/AddOfflineAccountModal.vue'
 import AppActionBar from '@/components/ui/AppActionBar.vue'
+import DownloadDock from '@/components/ui/DownloadDock.vue'
 import Breadcrumbs from '@/components/ui/Breadcrumbs.vue'
 import ErrorModal from '@/components/ui/ErrorModal.vue'
 import LumenCommunityList from '@/components/ui/friends/LumenCommunityList.vue'
@@ -2363,6 +2364,7 @@ provideAppUpdateDownloadProgress(appUpdateDownload)
 			:class="{ 'sidebar-open': sidebarVisible }"
 		>
 			<SurveyPopup />
+			<DownloadDock />
 			<div
 				class="loading-indicator-container h-8 fixed z-50 pointer-events-none"
 				:style="{
