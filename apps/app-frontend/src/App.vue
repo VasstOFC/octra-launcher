@@ -615,6 +615,14 @@ const messages = defineMessages({
 		id: 'app.nav.pack-gallery',
 		defaultMessage: 'Pack gallery',
 	},
+	libraryTitle: {
+		id: 'app.nav.library-title',
+		defaultMessage: 'Library',
+	},
+	profileReady: {
+		id: 'app.nav.profile-ready',
+		defaultMessage: 'Ready to play',
+	},
 	collapseRail: {
 		id: 'app.nav.collapse-rail',
 		defaultMessage: 'Collapse menu',
@@ -2116,7 +2124,21 @@ provideAppUpdateDownloadProgress(appUpdateDownload)
 			class="app-grid-navbar library-dock flex flex-col overflow-hidden"
 			:class="railExpanded ? 'items-stretch p-3 gap-2' : 'items-center p-2 gap-1'"
 		>
+			<div v-if="railExpanded" class="malvo-library-head">
+				<span class="malvo-library-head__title">{{ formatMessage(messages.libraryTitle) }}</span>
+				<button
+					type="button"
+					class="malvo-library-head__add"
+					:disabled="offline"
+					:aria-label="formatMessage(messages.createNewInstance)"
+					:title="formatMessage(messages.createNewInstance)"
+					@click="installationModal?.show()"
+				>
+					<PlusIcon class="size-4" />
+				</button>
+			</div>
 			<NavButton
+				v-else
 				v-tooltip.right="railExpanded ? undefined : formatMessage(messages.createNewInstance)"
 				:to="() => installationModal?.show()"
 				:disabled="offline"
@@ -2130,13 +2152,12 @@ provideAppUpdateDownloadProgress(appUpdateDownload)
 					v-if="railExpanded"
 					@create-instance="installationModal?.show()"
 					@login-minecraft="addMicrosoftMinecraftAccount"
-					@login-Lumen="openLumenAccount('login')"
 				/>
 				<Suspense>
 					<QuickInstanceSwitcher :expanded="railExpanded" dock />
 				</Suspense>
 			</div>
-			<div class="nav-rail-footer flex w-full flex-col gap-1">
+			<div class="nav-rail-footer flex w-full" :class="railExpanded ? 'malvo-profile' : 'flex-col gap-1'">
 				<span
 					v-tooltip.right="railExpanded ? undefined : identityAccountTooltip"
 					class="inline-flex"
@@ -2161,10 +2182,10 @@ provideAppUpdateDownloadProgress(appUpdateDownload)
 							<Avatar
 								:src="minecraftAccountAvatar"
 								alt=""
-								size="24px"
+								size="36px"
 								circle
 								no-shadow
-								class="pointer-events-none !size-6 shrink-0"
+								class="pointer-events-none !size-9 shrink-0"
 							/>
 							<span
 								v-if="railExpanded"
@@ -2177,14 +2198,8 @@ provideAppUpdateDownloadProgress(appUpdateDownload)
 									}}
 								</span>
 								<span
-									class="flex min-w-0 items-center gap-1 text-[11px] leading-tight text-secondary"
-								>
-									<UserIcon class="size-3 shrink-0 opacity-80" />
-									<span class="min-w-0 truncate">{{ identityLumenRowText }}</span>
-								</span>
-								<span
 									v-if="runningInstanceName !== null"
-									class="flex min-w-0 items-center gap-1 text-[10px] leading-tight text-brand-green"
+									class="flex min-w-0 items-center gap-1 text-[11px] leading-tight text-brand-green"
 								>
 									<span class="size-1.5 shrink-0 rounded-full bg-brand-green" />
 									<span class="min-w-0 truncate">
@@ -2195,6 +2210,12 @@ provideAppUpdateDownloadProgress(appUpdateDownload)
 										}}
 									</span>
 								</span>
+								<span
+									v-else
+									class="min-w-0 truncate text-[11px] leading-tight text-secondary"
+								>
+									{{ formatMessage(messages.profileReady) }}
+								</span>
 							</span>
 						</template>
 						<template #panel="{ close }">
@@ -2204,28 +2225,25 @@ provideAppUpdateDownloadProgress(appUpdateDownload)
 				</span>
 				<NavButton
 					v-if="globalSyncedOptionsQuery.data.value?.screenshots"
-					v-tooltip.right="railExpanded ? undefined : formatMessage(messages.screenshots)"
+					v-tooltip.top="formatMessage(messages.screenshots)"
 					to="/screenshots"
-					:expanded="railExpanded"
 					:label="formatMessage(messages.screenshots)"
 				>
 					<ImagesIcon class="size-5 shrink-0" />
 				</NavButton>
 				<NavButton
-					v-tooltip.right="railExpanded ? undefined : formatMessage(commonMessages.settingsLabel)"
+					v-tooltip.top="formatMessage(commonMessages.settingsLabel)"
 					:to="() => appSettingsModal?.show()"
-					:expanded="railExpanded"
 					:label="formatMessage(commonMessages.settingsLabel)"
 				>
 					<SettingsIcon class="size-5 shrink-0" />
 				</NavButton>
-			</div>
 			<button
 				type="button"
 				class="nav-rail-collapse flex items-center border-none bg-transparent text-secondary cursor-pointer hover:bg-button-bg hover:text-contrast"
 				:class="
 					railExpanded
-						? 'h-10 w-full gap-3 rounded-lg px-3'
+						? 'h-10 w-full justify-center rounded-lg'
 						: 'h-10 w-10 justify-center rounded-full'
 				"
 				:aria-label="formatMessage(railExpanded ? messages.collapseRail : messages.expandRail)"
@@ -2234,10 +2252,8 @@ provideAppUpdateDownloadProgress(appUpdateDownload)
 			>
 				<ChevronLeftIcon v-if="railExpanded" class="size-5 shrink-0" />
 				<ChevronRightIcon v-else class="size-5 shrink-0" />
-				<span v-if="railExpanded" class="truncate text-[13px] font-medium">
-					{{ formatMessage(messages.collapseRail) }}
-				</span>
 			</button>
+			</div>
 		</div>
 		<div data-tauri-drag-region class="app-grid-statusbar h-[--top-bar-height] flex">
 			<nav
@@ -2633,6 +2649,69 @@ provideAppUpdateDownloadProgress(appUpdateDownload)
 	margin-top: 0.25rem;
 	padding-top: 0.35rem;
 	border-top: 1px solid var(--shell-border);
+}
+
+.malvo-profile {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 0.25rem;
+	padding: 0.375rem;
+	border: 1px solid var(--shell-border);
+	border-radius: 1rem;
+	background: linear-gradient(
+		160deg,
+		color-mix(in srgb, var(--color-brand) 12%, var(--surface-3)),
+		var(--surface-2)
+	);
+
+	> :first-child {
+		grid-column: 1 / -1;
+	}
+
+	:deep(.nav-button),
+	.nav-rail-collapse {
+		justify-self: stretch;
+		width: 100%;
+		height: 2.25rem;
+		border-radius: 0.625rem;
+	}
+}
+
+.malvo-library-head {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 0.25rem 0.25rem 0.25rem 0.5rem;
+
+	&__title {
+		font-size: 12px;
+		font-weight: 700;
+		letter-spacing: 0.08em;
+		text-transform: uppercase;
+		color: var(--color-secondary);
+	}
+
+	&__add {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		width: 1.75rem;
+		height: 1.75rem;
+		border: 1px solid color-mix(in srgb, var(--color-brand) 45%, transparent);
+		border-radius: 0.5rem;
+		background: color-mix(in srgb, var(--color-brand) 12%, transparent);
+		color: var(--color-brand);
+		cursor: pointer;
+
+		&:hover:not(:disabled) {
+			background: color-mix(in srgb, var(--color-brand) 22%, transparent);
+		}
+
+		&:disabled {
+			opacity: 0.45;
+			cursor: not-allowed;
+		}
+	}
 }
 
 .nav-rail-account {

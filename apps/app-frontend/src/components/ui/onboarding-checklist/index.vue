@@ -8,11 +8,10 @@ import { injectOnboardingChecklist } from '@/providers/onboarding-checklist'
 const emit = defineEmits<{
 	'create-instance': []
 	'login-minecraft': []
-	'login-Lumen': []
 }>()
 
 const { formatMessage } = useVIntl()
-const { hasCreatedInstance, hasLoggedIntoMinecraft, hasLoggedIntoLumen, isReady, showChecklist } =
+const { hasCreatedInstance, hasLoggedIntoMinecraft, isReady, showChecklist } =
 	injectOnboardingChecklist()
 const collapsedCornersVisible = ref(false)
 let collapseTimer: ReturnType<typeof setTimeout> | undefined
@@ -30,10 +29,6 @@ const messages = defineMessages({
 		id: 'onboarding-checklist.login-minecraft',
 		defaultMessage: 'Sign in to Minecraft',
 	},
-	loginLumen: {
-		id: 'onboarding-checklist.login-Lumen',
-		defaultMessage: 'Sign in to Lumen account',
-	},
 })
 
 const steps = computed(() => [
@@ -50,13 +45,6 @@ const steps = computed(() => [
 		complete: hasLoggedIntoMinecraft.value,
 		disabled: false,
 		action: () => emit('login-minecraft'),
-	},
-	{
-		id: 'login-Lumen',
-		label: formatMessage(messages.loginLumen),
-		complete: hasLoggedIntoLumen.value,
-		disabled: false,
-		action: () => emit('login-Lumen'),
 	},
 ])
 
@@ -82,7 +70,7 @@ onUnmounted(() => clearTimeout(collapseTimer))
 
 <template>
 	<div
-		v-if="isReady && showChecklist"
+		v-if="isReady && showChecklist && !(hasCreatedInstance && hasLoggedIntoMinecraft)"
 		class="border-0 border-b-[1px] border-solid border-[--brand-gradient-border] px-1 pb-2"
 	>
 		<Accordion

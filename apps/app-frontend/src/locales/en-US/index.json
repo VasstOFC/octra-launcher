@@ -3766,5 +3766,11 @@
   },
   "search.filter.locked.server-environment.title": {
     "message": "Only client-side mods can be added to the server instance"
+  },
+  "app.nav.library-title": {
+    "message": "Library"
+  },
+  "app.nav.profile-ready": {
+    "message": "Ready to play"
   }
 }

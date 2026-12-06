@@ -3619,5 +3619,11 @@
   },
   "search.filter.locked.server-environment.title": {
     "message": "Tylko mody po stronie klienta mogą być dodane do instancji serwera"
+  },
+  "app.nav.library-title": {
+    "message": "Biblioteka"
+  },
+  "app.nav.profile-ready": {
+    "message": "Gotowy do gry"
   }
 }

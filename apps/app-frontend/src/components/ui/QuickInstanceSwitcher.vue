@@ -18,7 +18,7 @@ import {
 import { useQueryClient } from '@tanstack/vue-query'
 import dayjs from 'dayjs'
 import { computed, onMounted, onUnmounted, ref, watch } from 'vue'
-import { useRouter } from 'vue-router'
+import { RouterLink, useRouter } from 'vue-router'
 
 import NavButton from '@/components/ui/NavButton.vue'
 import { useAppEvent } from '@/composables/use-app-event'
@@ -275,6 +275,11 @@ async function checkProcesses() {
 	runningInstances.value = processes.map((process) => process.instance_id)
 }
 
+function loaderLabel(instance) {
+	const loader = instance.loader === 'vanilla' ? 'Vanilla' : `${instance.loader[0].toUpperCase()}${instance.loader.slice(1)}`
+	return `${loader} ${instance.game_version}`
+}
+
 async function playInstance(instance) {
 	if (instance.quarantined || instance.install_stage !== 'installed') return
 	await run(instance.id)
@@ -340,12 +345,6 @@ function openContextMenu(event, instance) {
 		:class="props.expanded ? 'overflow-hidden' : 'items-center'"
 	>
 		<p
-			v-if="props.expanded && recentInstances.length > 0"
-			class="mb-1 shrink-0 px-1 text-[9px] font-bold uppercase tracking-wider text-secondary"
-		>
-			{{ formatMessage(railMessages.quickSwitch) }}
-		</p>
-		<p
 			v-if="props.expanded && totalPlaySeconds > 0"
 			class="mb-2 flex shrink-0 items-center gap-1 px-1 text-[10px] leading-4 text-secondary"
 		>
@@ -377,7 +376,56 @@ function openContextMenu(event, instance) {
 				:class="{ 'w-full': props.expanded }"
 				@contextmenu.prevent.stop="(event) => openContextMenu(event, instance)"
 			>
+				<RouterLink
+					v-if="props.expanded"
+					:to="`/instance/${encodeURIComponent(instance.id)}`"
+					class="malvo-tile group"
+					active-class="malvo-tile--active"
+				>
+					<span class="relative flex shrink-0">
+						<Avatar
+							:src="getInstanceIconUrl(instance.icon_path)"
+							size="36px"
+							:tint-by="instance.id"
+							:class="instance.install_stage !== 'installed' ? 'brightness-[0.25]' : ''"
+							pad-transparent-corners
+						/>
+						<span
+							v-if="instance.install_stage !== 'installed'"
+							class="absolute inset-0 flex items-center justify-center pointer-events-none"
+						>
+							<SpinnerIcon class="animate-spin size-4" />
+						</span>
+					</span>
+					<span class="flex min-w-0 flex-1 flex-col gap-0.5">
+						<span class="malvo-tile__name truncate">{{ instance.name }}</span>
+						<span class="malvo-tile__sub truncate">
+							<span v-if="runningInstances.includes(instance.id)" class="malvo-tile__live" />
+							{{ runningInstances.includes(instance.id) ? 'W grze' : loaderLabel(instance) }}
+						</span>
+					</span>
+					<button
+						type="button"
+						class="malvo-tile__action"
+						:class="{ 'malvo-tile__action--live': runningInstances.includes(instance.id) }"
+						:aria-label="
+							formatMessage(
+								runningInstances.includes(instance.id)
+									? commonMessages.stopButton
+									: commonMessages.playButton,
+							)
+						"
+						:disabled="instance.quarantined || instance.install_stage !== 'installed'"
+						@click.prevent.stop="
+							runningInstances.includes(instance.id) ? stopInstance(instance) : playInstance(instance)
+						"
+					>
+						<StopCircleIcon v-if="runningInstances.includes(instance.id)" class="size-4" />
+						<PlayIcon v-else class="size-4" />
+					</button>
+				</RouterLink>
 				<NavButton
+					v-else
 					:to="`/instance/${encodeURIComponent(instance.id)}`"
 					class="relative"
 					:expanded="props.expanded"
@@ -456,6 +504,78 @@ function openContextMenu(event, instance) {
 	& + & {
 		margin-top: 0;
 		border-top: 1px solid color-mix(in srgb, var(--surface-5) 70%, transparent);
+	}
+}
+
+.malvo-tile {
+	display: flex;
+	align-items: center;
+	gap: 0.625rem;
+	height: 100%;
+	padding: 0 0.5rem;
+	border-radius: 0.75rem;
+	color: var(--color-text);
+
+	&:hover {
+		background: var(--surface-3);
+	}
+
+	&--active {
+		background: color-mix(in srgb, var(--color-brand) 14%, transparent);
+		box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--color-brand) 35%, transparent);
+	}
+
+	&__name {
+		font-size: 13px;
+		font-weight: 600;
+		line-height: 1.1;
+	}
+
+	&__sub {
+		display: flex;
+		align-items: center;
+		gap: 0.3rem;
+		font-size: 11px;
+		line-height: 1.1;
+		color: var(--color-secondary);
+	}
+
+	&__live {
+		width: 6px;
+		height: 6px;
+		border-radius: 9999px;
+		background: #7fc4a8;
+	}
+
+	&__action {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		width: 1.75rem;
+		height: 1.75rem;
+		flex-shrink: 0;
+		border: 0;
+		border-radius: 0.5rem;
+		background: var(--emerus-primary);
+		color: #fff;
+		cursor: pointer;
+		opacity: 0;
+		transition: opacity 0.15s ease;
+
+		&--live {
+			background: var(--surface-5);
+			opacity: 1;
+		}
+
+		&:disabled {
+			cursor: not-allowed;
+			background: var(--surface-4);
+		}
+	}
+
+	&:hover &__action,
+	&:focus-within &__action {
+		opacity: 1;
 	}
 }
 
