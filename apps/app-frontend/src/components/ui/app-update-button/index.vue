@@ -56,7 +56,6 @@ const {
 	downloadProgress,
 	finishedDownloading,
 	isVisible: isUpdateVisible,
-	metered,
 	restarting,
 } = appUpdateState
 
@@ -65,9 +64,8 @@ const isUpdateDownloading = computed(
 		downloading.value ||
 		(downloadProgress.value > 0 && downloadProgress.value < 1 && !finishedDownloading.value),
 )
-const showUpdatePill = computed(
-	() => isUpdateVisible.value && (finishedDownloading.value || metered.value),
-)
+const showUpdatePill = computed(() => isUpdateVisible.value)
+const installWhenReady = ref(false)
 const animateReadyPill = ref(false)
 const updateLabel = computed(() => {
 	if (isUpdateDownloading.value) {
@@ -111,9 +109,18 @@ async function handleUpdateClick() {
 	if (finishedDownloading.value) {
 		await installAvailableAppUpdate()
 	} else {
+		// One click: download, then restart into the new version as soon as it is ready.
+		installWhenReady.value = true
 		await downloadAvailableAppUpdate()
 	}
 }
+
+watch(finishedDownloading, async (ready) => {
+	if (ready && installWhenReady.value) {
+		installWhenReady.value = false
+		await installAvailableAppUpdate()
+	}
+})
 
 onBeforeUnmount(() => {
 	if (readyPillAnimationFrame !== null) {

@@ -1753,6 +1753,16 @@ async function performUpdateCheck() {
 
 	if (isExistingUpdate) {
 		console.log('Update is already known')
+		// Each check creates a fresh update handle, so keep the newest one and retry the
+		// download if the earlier attempt failed or never started.
+		availableUpdate.value = update
+		if (!downloading.value && !finishedDownloading.value && !setupUpdateInfo.value) {
+			appUpdateDownload.progress.value = 0
+			metered.value = await isNetworkMetered()
+			if (!metered.value) {
+				downloadUpdate(update)
+			}
+		}
 		scheduleDelayedUpdatePopup()
 		return true
 	}
