@@ -1,7 +1,7 @@
 <template>
-	<span class="inline-flex items-center gap-2 text-contrast" aria-label="Lumen App">
+	<span class="inline-flex items-center gap-2 text-contrast" aria-label="Malvo App">
 		<LumenMark class="h-7 w-7 shrink-0" />
-		<span class="text-lg font-extrabold leading-none tracking-tight">Lumen App</span>
+		<span class="text-lg font-extrabold leading-none tracking-tight">Malvo App</span>
 	</span>
 </template>
 

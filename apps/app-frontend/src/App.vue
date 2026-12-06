@@ -2116,13 +2116,6 @@ provideAppUpdateDownloadProgress(appUpdateDownload)
 			class="app-grid-navbar library-dock flex flex-col overflow-hidden"
 			:class="railExpanded ? 'items-stretch p-3 gap-2' : 'items-center p-2 gap-1'"
 		>
-			<div
-				class="library-dock__brand flex shrink-0 items-center"
-				:class="railExpanded ? 'gap-2.5 px-1 py-1' : 'justify-center py-1'"
-			>
-				<LumenMark v-if="!railExpanded" class="size-8 shrink-0" />
-				<LumenWordmark v-else class="h-5 w-auto min-w-0 pointer-events-none" />
-			</div>
 			<NavButton
 				v-tooltip.right="railExpanded ? undefined : formatMessage(messages.createNewInstance)"
 				:to="() => installationModal?.show()"
@@ -2252,6 +2245,7 @@ provideAppUpdateDownloadProgress(appUpdateDownload)
 				class="stage-destinations flex shrink-0 items-center gap-0.5 p-2 pr-1"
 				:aria-label="formatMessage(messages.home)"
 			>
+				<LumenWordmark class="mr-4 ml-2 shrink-0 pointer-events-none" />
 				<NavButton
 					to="/"
 					:is-primary="(r) => r.path === '/'"

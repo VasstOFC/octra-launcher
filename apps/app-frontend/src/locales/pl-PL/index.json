@@ -3,7 +3,7 @@
     "message": "Dodaj konto Microsoft lub offline, aby zacząć grać."
   },
   "account-manager.tab.lumen": {
-    "message": "Lumen"
+    "message": "Malvo"
   },
   "account-manager.tab.minecraft": {
     "message": "Minecraft"
@@ -90,7 +90,7 @@
     "message": "Ustawianie Minecraft nie powiodło się"
   },
   "app.action-bar.install.summary.Lumen-unreachable": {
-    "message": "Nie udało się połączyć z serwerami Lumen"
+    "message": "Nie udało się połączyć z serwerami Malvo"
   },
   "app.action-bar.install.summary.no-write-permission": {
     "message": "Brak permisji, aby zapisać pliki"
@@ -150,7 +150,7 @@
     "message": "Zarządzaj preferencjami"
   },
   "app.ads-consent.title": {
-    "message": "Twoja prywatność i jak reklamy wspierają Lumen"
+    "message": "Twoja prywatność i jak reklamy wspierają Malvo"
   },
   "app.appearance-settings.compact-mode.description": {
     "message": "Wyświetlaj instancje w bibliotece w zwartym układzie wierszy."
@@ -171,7 +171,7 @@
     "message": "Wskakuj do światów lub instancji"
   },
   "app.appearance-settings.minimize-launcher.description": {
-    "message": "Minimalizuj Lumen App po uruchomieniu Minecrafta."
+    "message": "Minimalizuj Malvo App po uruchomieniu Minecrafta."
   },
   "app.appearance-settings.minimize-launcher.title": {
     "message": "Minimalizuj aplikację"
@@ -189,7 +189,7 @@
     "message": "Pomiń mało znaczące ostrzeżenia"
   },
   "app.appearance-settings.unknown-pack-warning.description": {
-    "message": "Pokaż ostrzeżenie o bezpieczeństwie przed zainstalowaniem Pakietu Lumen (.mrpack), które nie jest hostowane na Lumen."
+    "message": "Pokaż ostrzeżenie o bezpieczeństwie przed zainstalowaniem Pakietu Malvo (.mrpack), które nie jest hostowane na Malvo."
   },
   "app.appearance-settings.unknown-pack-warning.title": {
     "message": "Ostrzegaj mnie przed instalowaniem nieznanych paczek modów"
@@ -213,7 +213,7 @@
     "message": "Używaj tych ustawień zachowania na wszystkich urządzeniach, na których jesteś zalogowany. Wyłącz, aby zachować osobne ustawienia na tym urządzeniu."
   },
   "app.behavior-settings.sync-across-devices.signed-out-tooltip": {
-    "message": "Konta Lumen pojawią się później. Wtedy będzie można synchronizować ustawienia."
+    "message": "Konta Malvo pojawią się później. Wtedy będzie można synchronizować ustawienia."
   },
   "app.behavior-settings.sync-across-devices.title": {
     "message": "Synchronizuj zachowanie między urządzeniami"
@@ -321,10 +321,10 @@
     "message": "Instalowanie…"
   },
   "app.featured-pack.kicker": {
-    "message": "Wybór Lumen"
+    "message": "Wybór Malvo"
   },
   "app.featured-pack.title": {
-    "message": "Lumen Pack 26.2"
+    "message": "Malvo Pack 26.2"
   },
   "app.home.continue.empty": {
     "message": "Utwórz instancję, aby zacząć grać."
@@ -378,16 +378,16 @@
     "message": "Pokaż instancję"
   },
   "app.hosting.update-required.description": {
-    "message": "Aby korzystać z Lumen Hosting w Lumen App, musisz zaktualizować aplikację"
+    "message": "Aby korzystać z Malvo Hosting w Malvo App, musisz zaktualizować aplikację"
   },
   "app.hosting.update-required.download": {
     "message": "Pobierz aktualizację"
   },
   "app.hosting.update-required.rinthbot-alt": {
-    "message": "Podekscytowany bot Lumen"
+    "message": "Podekscytowany bot Malvo"
   },
   "app.hosting.update-required.title": {
-    "message": "Wymagana aktualizacja Lumen App"
+    "message": "Wymagana aktualizacja Malvo App"
   },
   "app.icon-editor.apply-icons-modal.apply-error": {
     "message": "Nie udało się zastosować losowych ikon do instancji."
@@ -402,7 +402,7 @@
     "message": "Zamknij"
   },
   "app.icon-editor.apply-icons-modal.description": {
-    "message": "Twórz własne ikony instancji bezpośrednio w Lumen App. Łącz tła z symbolami z Minecrafta i popularnych modów!"
+    "message": "Twórz własne ikony instancji bezpośrednio w Malvo App. Łącz tła z symbolami z Minecrafta i popularnych modów!"
   },
   "app.icon-editor.apply-icons-modal.instances-without-icons": {
     "message": "{count, plural, one {# instancja nie ma jeszcze ikony} few {# instancje nie mają jeszcze ikon} many {# instancji nie ma jeszcze ikon} other {# instancji nie ma jeszcze ikon}}. Chcesz, żebyśmy na start nadali {count, plural, one {jej} other {im}} losowe?"
@@ -762,13 +762,13 @@
     "message": "Zaloguj się jako"
   },
   "app.instance.shared-instance-wrong-account.signed-out-header": {
-    "message": "Musisz zalogować się na Lumen"
+    "message": "Musisz zalogować się na Malvo"
   },
   "app.instance.shared-instance-wrong-account.user-admonition-body-v2": {
     "message": ", by otrzymywać aktualizacje dla tej udostępnionej instancji."
   },
   "app.instance.shared-instance-wrong-account.warning-header": {
-    "message": "Korzystasz z niewłaściwego konta Lumen"
+    "message": "Korzystasz z niewłaściwego konta Malvo"
   },
   "app.instance.shortcut.created": {
     "message": "Utworzono skrót"
@@ -1191,10 +1191,10 @@
     "message": "Zainstaluj"
   },
   "app.modal.install-to-play.invite-warning": {
-    "message": "To zaproszenie zostało utworzone przez innego użytkownika Lumen, nie przez firmę Lumen. Tylko akceptuj zaproszenia od osób, którym ufasz."
+    "message": "To zaproszenie zostało utworzone przez innego użytkownika Malvo, nie przez firmę Malvo. Tylko akceptuj zaproszenia od osób, którym ufasz."
   },
   "app.modal.install-to-play.invite-warning-with-creator": {
-    "message": "To zaproszenie zostało utworzone przez <creator>{username}</creator>, nie przez firmę Lumen. Akceptuj zaproszenia tylko od osób, którym ufasz."
+    "message": "To zaproszenie zostało utworzone przez <creator>{username}</creator>, nie przez firmę Malvo. Akceptuj zaproszenia tylko od osób, którym ufasz."
   },
   "app.modal.install-to-play.managed-content.modpack-header": {
     "message": "Zawartość modpacka"
@@ -1227,7 +1227,7 @@
     "message": "W przypadku pytań technicznych prosimy o kontakt z <support-link>Zespołem Obsługi Klienta</support-link>. Aby, zgłosić błąd wejdź na <github-link>GitHub issue</github-link>."
   },
   "app.modal.install-to-play.reviewed-files": {
-    "message": "Pliki nieopublikowane w Lumen nie są sprawdzane."
+    "message": "Pliki nieopublikowane w Malvo nie są sprawdzane."
   },
   "app.modal.install-to-play.shared-instance": {
     "message": "Przesłana Instalacja"
@@ -1236,10 +1236,10 @@
     "message": "Treści w przesłanej ci instalacji"
   },
   "app.modal.install-to-play.shared-instance-unknown-files-description": {
-    "message": "Ta udostępniona instancja zawiera pliki, które nie zostały opublikowane na Lumen. Zalecamy instalowanie plików tylko ze źródeł, którym ufasz."
+    "message": "Ta udostępniona instancja zawiera pliki, które nie zostały opublikowane na Malvo. Zalecamy instalowanie plików tylko ze źródeł, którym ufasz."
   },
   "app.modal.install-to-play.unknown-files-description": {
-    "message": "Ta serwerowa paczka modów zawiera pliki, które nie zostały opublikowane na Lumen. Zalecamy instalowanie plików tylko ze źródeł, którym ufasz."
+    "message": "Ta serwerowa paczka modów zawiera pliki, które nie zostały opublikowane na Malvo. Zalecamy instalowanie plików tylko ze źródeł, którym ufasz."
   },
   "app.modal.install-to-play.unknown-files-warning": {
     "message": "Ostrzeżenie o nieznanych plikach"
@@ -1260,7 +1260,7 @@
     "message": "Usunięto"
   },
   "app.modal.update-to-play.server-modpack-unknown-files-description": {
-    "message": "Ta aktualizacja modpacka serwerowego zawiera pliki, które nie są opublikowane na Lumen. Zalecamy instalować pliki tylko z zaufanych źródeł."
+    "message": "Ta aktualizacja modpacka serwerowego zawiera pliki, które nie są opublikowane na Malvo. Zalecamy instalować pliki tylko z zaufanych źródeł."
   },
   "app.modal.update-to-play.shared-instance-added-label": {
     "message": "Dodano"
@@ -1269,7 +1269,7 @@
     "message": "Usunięto"
   },
   "app.modal.update-to-play.shared-instance-unknown-files-description": {
-    "message": "Ta aktualizacja udostępnionej instancji zawiera pliki, które nie zostały opublikowane na Lumen. Zalecamy instalowanie plików tylko ze źródeł, którym ufasz."
+    "message": "Ta aktualizacja udostępnionej instancji zawiera pliki, które nie zostały opublikowane na Malvo. Zalecamy instalowanie plików tylko ze źródeł, którym ufasz."
   },
   "app.modal.update-to-play.update-required": {
     "message": "Wymagana jest aktualizacja"
@@ -1308,16 +1308,16 @@
     "message": "Minecraft"
   },
   "app.nav.identity-lumen-row": {
-    "message": "Lumen · {name}"
+    "message": "Malvo · {name}"
   },
   "app.nav.identity-lumen-section": {
-    "message": "Lumen"
+    "message": "Malvo"
   },
   "app.nav.identity-lumen-sign-in": {
-    "message": "Zaloguj do Lumen"
+    "message": "Zaloguj do Malvo"
   },
   "app.nav.identity-tooltip": {
-    "message": "MC · {minecraft} · Lumen · {Lumen}"
+    "message": "MC · {minecraft} · Malvo · {Malvo}"
   },
   "app.nav.library-empty": {
     "message": "Brak instancji"
@@ -1329,7 +1329,7 @@
     "message": "Szafka"
   },
   "app.nav.Lumen-account": {
-    "message": "Konto Lumen"
+    "message": "Konto Malvo"
   },
   "app.nav.pack-gallery": {
     "message": "Galeria paczek"
@@ -1362,7 +1362,7 @@
     "message": "Serwery"
   },
   "app.nav.sign-in-to-Lumen-account": {
-    "message": "Zaloguj się do Lumen"
+    "message": "Zaloguj się do Malvo"
   },
   "app.nav.start": {
     "message": "Start"
@@ -1371,7 +1371,7 @@
     "message": "Przełącz konto"
   },
   "app.nav.upgrade-to-Lumen-plus": {
-    "message": "Połącz konto Lumen"
+    "message": "Połącz konto Malvo"
   },
   "app.nav.view-profile": {
     "message": "Zobacz profil"
@@ -1584,7 +1584,7 @@
     "message": "Eksportuj ZIP"
   },
   "app.screenshots.selection.global-export-filename": {
-    "message": "Lumen zrzuty ekranu.zip"
+    "message": "Malvo zrzuty ekranu.zip"
   },
   "app.screenshots.selection.instance-export-filename": {
     "message": "{instance} zrzuty ekranu.zip"
@@ -1608,10 +1608,10 @@
     "message": "Brak znajomych."
   },
   "app.screenshots.share.hint": {
-    "message": "Wybierz osobę, której wyślesz ten zrzut na czacie Lumen."
+    "message": "Wybierz osobę, której wyślesz ten zrzut na czacie Malvo."
   },
   "app.screenshots.share.sign-in": {
-    "message": "Zaloguj się do Lumen, aby udostępniać zrzuty znajomym."
+    "message": "Zaloguj się do Malvo, aby udostępniać zrzuty znajomym."
   },
   "app.screenshots.share.success": {
     "message": "Zrzut udostępniony użytkownikowi {nick}"
@@ -1638,7 +1638,7 @@
     "message": "Kopiuj adres"
   },
   "app.servers.friends-ingame.empty": {
-    "message": "Nikt z Lumen nie jest teraz w grze z adresem do dołączenia."
+    "message": "Nikt z Malvo nie jest teraz w grze z adresem do dołączenia."
   },
   "app.servers.friends-ingame.play-with": {
     "message": "Dołącz"
@@ -1650,7 +1650,7 @@
     "message": "W grze"
   },
   "app.servers.friends-ingame.sign-in": {
-    "message": "Zaloguj się do Lumen w panelu znajomych, żeby zobaczyć kto gra."
+    "message": "Zaloguj się do Malvo w panelu znajomych, żeby zobaczyć kto gra."
   },
   "app.servers.friends-ingame.title": {
     "message": "Znajomi w grze"
@@ -1737,7 +1737,7 @@
     "message": "Brak współdzielonych serwerów. Udostępnij adres poniżej, żeby znajomi mogli dołączyć."
   },
   "app.servers.shared.empty-signed-out": {
-    "message": "Zaloguj się do Lumen, żeby udostępniać serwery znajomym."
+    "message": "Zaloguj się do Malvo, żeby udostępniać serwery znajomym."
   },
   "app.servers.shared.name-placeholder": {
     "message": "Nazwa serwera"
@@ -1770,13 +1770,13 @@
     "message": "Zarządzaj"
   },
   "app.settings.account.panel.description": {
-    "message": "Zaloguj się do Lumen, aby korzystać ze skinów, społeczności i czatu."
+    "message": "Zaloguj się do Malvo, aby korzystać ze skinów, społeczności i czatu."
   },
   "app.settings.account.panel.title": {
     "message": "Konto"
   },
   "app.settings.account.session.group": {
-    "message": "Sesja Lumen"
+    "message": "Sesja Malvo"
   },
   "app.settings.account.session.signed-in": {
     "message": "Zalogowano"
@@ -1788,7 +1788,7 @@
     "message": "Niezalogowano"
   },
   "app.settings.app-version": {
-    "message": "Lumen App {version}"
+    "message": "Malvo App {version}"
   },
   "app.settings.appearance.panel.description": {
     "message": "Motyw i wygląd okna."
@@ -1929,7 +1929,7 @@
     "message": "Windows 11"
   },
   "app.settings.privacy.ads-consent.intro": {
-    "message": "Reklamy pozwalają na dalsze działanie Lumen i finansują dochody dla twórców. Nasi partnerzy mogą gromadzić albo uzyskiwać dostęp do plików cookies w celu personalizacji reklam i mierzenia skuteczności."
+    "message": "Reklamy pozwalają na dalsze działanie Malvo i finansują dochody dla twórców. Nasi partnerzy mogą gromadzić albo uzyskiwać dostęp do plików cookies w celu personalizacji reklam i mierzenia skuteczności."
   },
   "app.settings.privacy.ads.group": {
     "message": "Reklamy"
@@ -1938,7 +1938,7 @@
     "message": "Dane"
   },
   "app.settings.privacy.discord-rich-presence.description": {
-    "message": "Pokazuj Lumen App jako aktywność na Discordzie. Nie wpływa to na Rich Presence dodane do instancji przez mody. Wymaga ponownego uruchomienia aplikacji."
+    "message": "Pokazuj Malvo App jako aktywność na Discordzie. Nie wpływa to na Rich Presence dodane do instancji przez mody. Wymaga ponownego uruchomienia aplikacji."
   },
   "app.settings.privacy.discord-rich-presence.title": {
     "message": "Discord Rich Presence"
@@ -1950,7 +1950,7 @@
     "message": "Prywatność"
   },
   "app.settings.privacy.telemetry.description": {
-    "message": "Analityka użycia pozostaje wyłączona w Lumen App."
+    "message": "Analityka użycia pozostaje wyłączona w Malvo App."
   },
   "app.settings.privacy.telemetry.title": {
     "message": "Telemetria"
@@ -1968,7 +1968,7 @@
     "message": "Wyczyścić pamięć podręczną aplikacji?"
   },
   "app.settings.resource-management.app-cache.description": {
-    "message": "Wyczyść dane z pamięci podręcznej i pobierz je ponownie z Lumen. Aplikacja może działać wolniej, dopóki pamięć podręczna nie zostanie odbudowana."
+    "message": "Wyczyść dane z pamięci podręcznej i pobierz je ponownie z Malvo. Aplikacja może działać wolniej, dopóki pamięć podręczna nie zostanie odbudowana."
   },
   "app.settings.resource-management.app-cache.purge": {
     "message": "Wyczyść pamięć podręczną"
@@ -1989,7 +1989,7 @@
     "message": "Przeglądaj lokalizację aplikacji"
   },
   "app.settings.resource-management.app-directory.description": {
-    "message": "Gdzie Lumen App przechowuje instancje i inne pliki. Zmiany zaczną obowiązywać po ponownym uruchomieniu aplikacji."
+    "message": "Gdzie Malvo App przechowuje instancje i inne pliki. Zmiany zaczną obowiązywać po ponownym uruchomieniu aplikacji."
   },
   "app.settings.resource-management.app-directory.select": {
     "message": "Wybierz nową lokalizację aplikacji"
@@ -2250,13 +2250,13 @@
     "message": "MINECON Earth 2017"
   },
   "app.skins.section.Lumen": {
-    "message": "Lumen"
+    "message": "Malvo"
   },
   "app.skins.section.Lumen-pride": {
-    "message": "Duma Lumen"
+    "message": "Duma Malvo"
   },
   "app.skins.section.Lumen-pride.tooltip": {
-    "message": "Zdobyłeś te skórki poprzez dotację na zbiórkę Dumy Lumen w okresie Miesiąca Dumy."
+    "message": "Zdobyłeś te skórki poprzez dotację na zbiórkę Dumy Malvo w okresie Miesiąca Dumy."
   },
   "app.skins.section.mounts-of-mayhem": {
     "message": "Mounts of Mayhem"
@@ -2277,7 +2277,7 @@
     "message": "Tiny Takeover"
   },
   "app.skins.sign-in.button": {
-    "message": "Logowanie do Lumen"
+    "message": "Logowanie do Malvo"
   },
   "app.skins.title": {
     "message": "Wybór skórki"
@@ -2292,10 +2292,10 @@
     "message": "Gotowe, kiedy Ty jesteś"
   },
   "app.survey.body": {
-    "message": "Czy chcesz odpowiedzieć na kilka pytań o doświadczenia z Lumen App?"
+    "message": "Czy chcesz odpowiedzieć na kilka pytań o doświadczenia z Malvo App?"
   },
   "app.survey.footer": {
-    "message": "Ta opinia trafi bezpośrednio do zespołu Lumen i pomoże w przygotowaniu przyszłych aktualizacji!"
+    "message": "Ta opinia trafi bezpośrednio do zespołu Malvo i pomoże w przygotowaniu przyszłych aktualizacji!"
   },
   "app.survey.no-thanks": {
     "message": "Nie, dziękuję"
@@ -2304,16 +2304,16 @@
     "message": "Weź udział w ankiecie"
   },
   "app.survey.title": {
-    "message": "Cześć, użytkowniku Lumen!"
+    "message": "Cześć, użytkowniku Malvo!"
   },
   "app.update-popup.body.download-complete": {
-    "message": "Lumen App v{version} została pobrana. Odśwież, żeby zaktualizować teraz, albo automatycznie, gdy zamkniesz Lumen App."
+    "message": "Malvo App v{version} została pobrana. Odśwież, żeby zaktualizować teraz, albo automatycznie, gdy zamkniesz Malvo App."
   },
   "app.update-popup.body.linux": {
-    "message": "Lumen App v{version} jest dostępna. Pobierz aktualizację przez menedżer pakietów, by uzyskać najnowsze funkcje i poprawki!"
+    "message": "Malvo App v{version} jest dostępna. Pobierz aktualizację przez menedżer pakietów, by uzyskać najnowsze funkcje i poprawki!"
   },
   "app.update-popup.body.metered": {
-    "message": "Lumen App v{version} jest dostępna! Ponieważ korzystasz z sieci taryfowej, nie pobraliśmy jej automatycznie."
+    "message": "Malvo App v{version} jest dostępna! Ponieważ korzystasz z sieci taryfowej, nie pobraliśmy jej automatycznie."
   },
   "app.update-popup.changelog": {
     "message": "Dziennik zmian"
@@ -2358,10 +2358,10 @@
     "message": "Naciśnij <shortcut>N</shortcut>, aby szybko utworzyć instancję"
   },
   "app.welcome-screen.title": {
-    "message": "Witaj w Lumen App"
+    "message": "Witaj w Malvo App"
   },
   "app.world.server-modal.placeholder-address": {
-    "message": "example.Lumen.gg"
+    "message": "example.Malvo.gg"
   },
   "app.world.server-modal.select-an-option": {
     "message": "Wybierz opcję"
@@ -2427,7 +2427,7 @@
     "message": "Może różnić się od nazwy użytkownika Minecraft!"
   },
   "friends.add-friend.username.placeholder": {
-    "message": "Wprowadź nazwę użytkownika Lumen..."
+    "message": "Wprowadź nazwę użytkownika Malvo..."
   },
   "friends.add-friend.username.title": {
     "message": "Jaka jest nazwa użytkownika Twojego znajomego?"
@@ -2475,7 +2475,7 @@
     "message": "{title} - {count}"
   },
   "friends.sign-in-to-add-friends": {
-    "message": "Konta Lumen pojawią się później. Znajomi będą wtedy dostępni."
+    "message": "Konta Malvo pojawią się później. Znajomi będą wtedy dostępni."
   },
   "installation-settings.shared-instance.linked-title": {
     "message": "Powiązana udostępniona instancja"
@@ -2496,7 +2496,7 @@
     "message": "Wycofaj udostępnioną instancję"
   },
   "installation-settings.shared-instance.unpublish-description": {
-    "message": "Usuń tę udostępnioną instancję z Lumen i przestań wysyłać aktualizacje do użytkowników, którym jest udostępniona. Nie wpłynie to na twoją lokalną instancję."
+    "message": "Usuń tę udostępnioną instancję z Malvo i przestań wysyłać aktualizacje do użytkowników, którym jest udostępniona. Nie wpłynie to na twoją lokalną instancję."
   },
   "installation-settings.shared-instance.unpublishing-button": {
     "message": "Anulowanie publikacji..."
@@ -2511,7 +2511,7 @@
     "message": "Odłącz udostępnioną instancję"
   },
   "installation-settings.unpublish-shared-instance.modal.admonition-body": {
-    "message": "Spowoduje to usunięcie przesyłanej instalacji z serwerów Lumen. Użytkownicy korzystający z niej na Lumen App przestaną otrzymywać aktualizacje, ale twoja lokalna instalacja zostanie na tym urządzeniu."
+    "message": "Spowoduje to usunięcie przesyłanej instalacji z serwerów Malvo. Użytkownicy korzystający z niej na Malvo App przestaną otrzymywać aktualizacje, ale twoja lokalna instalacja zostanie na tym urządzeniu."
   },
   "installation-settings.unpublish-shared-instance.modal.admonition-header": {
     "message": "Wycofywanie udostępnionej instancji"
@@ -2805,7 +2805,7 @@
     "message": "TNT"
   },
   "instance.icon-editor.symbol.wrenth-rinth": {
-    "message": "Klucz Lumen"
+    "message": "Klucz Malvo"
   },
   "instance.icon-editor.symbol.zombie": {
     "message": "Zombie"
@@ -3204,7 +3204,7 @@
     "message": "Instancja źródłowa została usunięta. Instancja jest nadal dostępna, ale nie jest już połączona i nie będzie otrzymywać aktualizacji."
   },
   "instance.shared-instance.unavailable.locked-text": {
-    "message": "Ta udostępniona instancja została zablokowana przez zespół moderacyjny Lumen. Nie będzie otrzymywać dalszych aktualizacji z instancji źródłowej."
+    "message": "Ta udostępniona instancja została zablokowana przez zespół moderacyjny Malvo. Nie będzie otrzymywać dalszych aktualizacji z instancji źródłowej."
   },
   "instance.shared-instance.unavailable.locked-title": {
     "message": "Instancja zablokowana"
@@ -3327,13 +3327,13 @@
     "message": "Wybierz konto"
   },
   "minecraft-account.sign-in": {
-    "message": "Logowanie do Lumen"
+    "message": "Logowanie do Malvo"
   },
   "minecraft-required.description": {
-    "message": "Zaloguj się kontem Microsoft albo graj offline z nickiem. Skin jest publikowany w chmurze Lumen — Ty i znajomi zobaczycie go w grze bez dodatkowych modów. SkinsRestorer pozostaje opcjonalny na serwerach dedykowanych."
+    "message": "Zaloguj się kontem Microsoft albo graj offline z nickiem. Skin jest publikowany w chmurze Malvo — Ty i znajomi zobaczycie go w grze bez dodatkowych modów. SkinsRestorer pozostaje opcjonalny na serwerach dedykowanych."
   },
   "minecraft-required.description-header": {
-    "message": "Logowanie do Lumen"
+    "message": "Logowanie do Malvo"
   },
   "minecraft-required.dont-have-account": {
     "message": "Nie masz konta Microsoft?"
@@ -3342,7 +3342,7 @@
     "message": "Zdobądź Minecraft"
   },
   "minecraft-required.header": {
-    "message": "Logowanie do Lumen"
+    "message": "Logowanie do Malvo"
   },
   "minecraft-required.offline-nick": {
     "message": "Nick offline"
@@ -3366,7 +3366,7 @@
     "message": "Utwórz konto"
   },
   "modal.Lumen-account-required.description": {
-    "message": "Konta Lumen pojawią się później. Ta funkcja będzie wtedy dostępna."
+    "message": "Konta Malvo pojawią się później. Ta funkcja będzie wtedy dostępna."
   },
   "modal.Lumen-account-required.header": {
     "message": "Konto wymagane"
@@ -3375,10 +3375,10 @@
     "message": "Otwórz ponownie przeglądarkę"
   },
   "modal.Lumen-account-required.sign-in-button": {
-    "message": "Konto Lumen — wkrótce"
+    "message": "Konto Malvo — wkrótce"
   },
   "modal.Lumen-account-required.sign-in-heading": {
-    "message": "Konto Lumen — wkrótce"
+    "message": "Konto Malvo — wkrótce"
   },
   "modal.Lumen-account-required.signing-in-header": {
     "message": "Trwa logowanie"
@@ -3390,10 +3390,10 @@
     "message": "Oczekiwanie na twoje potwierdzenie..."
   },
   "lumen-account.hint": {
-    "message": "Lumen łączy skiny z kontem Minecraft — nie tworzy konta MC. Najpierw dodaj Microsoft lub offline."
+    "message": "Malvo łączy skiny z kontem Minecraft — nie tworzy konta MC. Najpierw dodaj Microsoft lub offline."
   },
   "lumen-account.label": {
-    "message": "Konto Lumen"
+    "message": "Konto Malvo"
   },
   "lumen-account.linked-minecraft": {
     "message": "Konto Minecraft"
@@ -3402,7 +3402,7 @@
     "message": "Zaloguj się"
   },
   "lumen-account.login-success": {
-    "message": "Zalogowano do Lumen"
+    "message": "Zalogowano do Malvo"
   },
   "lumen-account.logout": {
     "message": "Wyloguj się"
@@ -3417,13 +3417,13 @@
     "message": "Połącz"
   },
   "lumen-account.register-hint": {
-    "message": "Lumen łączy się z aktualnym kontem Minecraft do skinów. Nie tworzy konta Minecraft."
+    "message": "Malvo łączy się z aktualnym kontem Minecraft do skinów. Nie tworzy konta Minecraft."
   },
   "lumen-account.register-success": {
-    "message": "Połączono konto Lumen"
+    "message": "Połączono konto Malvo"
   },
   "lumen-account.title": {
-    "message": "Konto Lumen"
+    "message": "Konto Malvo"
   },
   "lumen-account.username": {
     "message": "Nick Minecraft"
@@ -3534,7 +3534,7 @@
     "message": "Szukaj znajomych..."
   },
   "lumen.community.sign-in": {
-    "message": "Zaloguj się na Lumen, żeby zobaczyć wszystkich z tego launchera."
+    "message": "Zaloguj się na Malvo, żeby zobaczyć wszystkich z tego launchera."
   },
   "lumen.community.sign-in-action": {
     "message": "Zaloguj się"
@@ -3591,7 +3591,7 @@
     "message": "Rozumiem"
   },
   "lumen.whats-new.title": {
-    "message": "Nowości w Lumen {version}"
+    "message": "Nowości w Malvo {version}"
   },
   "onboarding-checklist.create-instance": {
     "message": "Utwórz pierwszą instancję"
@@ -3600,7 +3600,7 @@
     "message": "Zaloguj się do Minecraft"
   },
   "onboarding-checklist.login-Lumen": {
-    "message": "Zaloguj się na konto Lumen"
+    "message": "Zaloguj się na konto Malvo"
   },
   "onboarding-checklist.title": {
     "message": "Pierwsze kroki"

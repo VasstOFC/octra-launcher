@@ -750,3 +750,47 @@ html.retro-mode {
 		transform: none;
 	}
 }
+
+/* Malvo App — granite surfaces, lavender accents, bottle-green primary action */
+html.dark-mode {
+	--surface-1: #17181c;
+	--surface-1-5: #1a1b20;
+	--surface-2: #1d1e23;
+	--surface-2-5: #212228;
+	--surface-3: #25262c;
+	--surface-4: #2b2c33;
+	--surface-5: #34363e;
+
+	--emerus-bg-0: #17181c;
+	--emerus-bg-1: #1b1c21;
+	--emerus-surface: #1f2025;
+	--emerus-surface-2: #25262c;
+	--emerus-surface-3: #2b2c33;
+	--emerus-border-subtle: rgba(255, 255, 255, 0.06);
+	--emerus-border: rgba(255, 255, 255, 0.1);
+	--emerus-text: #eceaf2;
+	--emerus-text-secondary: #a9a7b5;
+	--emerus-text-muted: #7f7d8c;
+
+	--emerus-primary: #1f6149;
+	--emerus-primary-hover: #277a5c;
+	--emerus-primary-active: #194e3b;
+	--emerus-primary-subtle: rgba(31, 97, 73, 0.18);
+	--emerus-primary-glow: rgba(31, 97, 73, 0.3);
+	--emerus-accent-bright: #c3b5f0;
+	--emerus-accent-text: #b4a0ea;
+
+	--color-brand: #b4a0ea;
+	--color-brand-highlight: rgba(180, 160, 234, 0.16);
+	--color-brand-shadow: rgba(180, 160, 234, 0.3);
+	--splash-tint-top: rgba(140, 122, 196, 0.16);
+	--splash-tint-bottom: rgba(23, 24, 28, 0.5);
+	--splash-overlay: rgba(23, 24, 28, 0.64);
+
+	--shell-bg: #17181c;
+	--shell-panel: #1d1e23;
+	--shell-panel-strong: #212228;
+	--shell-card: #1f2025;
+	--shell-border: #2e3037;
+	--shell-shadow: 0 8px 28px rgba(0, 0, 0, 0.35);
+}
