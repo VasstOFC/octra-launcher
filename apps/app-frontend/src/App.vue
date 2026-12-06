@@ -51,6 +51,7 @@ import {
 import { renderString } from '@lumen/utils'
 import { useQuery, useQueryClient } from '@tanstack/vue-query'
 import { getVersion } from '@tauri-apps/api/app'
+import { getUpdateChannel } from '@/helpers/update-channel'
 import { convertFileSrc, invoke } from '@tauri-apps/api/core'
 import { listen } from '@tauri-apps/api/event'
 import { getCurrentWindow } from '@tauri-apps/api/window'
@@ -1742,7 +1743,7 @@ async function checkUpdates() {
 }
 
 async function performUpdateCheck() {
-	const update = await invoke('plugin:updater|check')
+	const update = await invoke('check_app_update', { channel: await getUpdateChannel() })
 	if (!update) {
 		console.log('No update available')
 		return false

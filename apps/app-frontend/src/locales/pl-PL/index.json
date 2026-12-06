@@ -3625,5 +3625,20 @@
   },
   "app.nav.profile-ready": {
     "message": "Gotowy do gry"
+  },
+  "app.behavior-settings.group.updates": {
+    "message": "Aktualizacje"
+  },
+  "app.behavior-settings.update-channel.title": {
+    "message": "Kanał aktualizacji"
+  },
+  "app.behavior-settings.update-channel.description": {
+    "message": "Stabilny dostaje przetestowane wydania. Insider dostaje każdy nowy build jako pierwszy, ale może być niedokończony lub niestabilny. Zmiana zadziała przy następnym sprawdzeniu aktualizacji."
+  },
+  "app.behavior-settings.update-channel.stable": {
+    "message": "Stabilny"
+  },
+  "app.behavior-settings.update-channel.insider": {
+    "message": "Insider"
   }
 }

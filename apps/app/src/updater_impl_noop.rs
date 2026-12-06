@@ -24,3 +24,8 @@ fn updates_are_disabled() -> Result<()> {
 
 #[tauri::command]
 pub fn remove_enqueued_update() {}
+
+#[tauri::command]
+pub fn check_app_update(_channel: String) -> Result<Option<serde_json::Value>> {
+    Ok(None)
+}

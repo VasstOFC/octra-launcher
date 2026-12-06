@@ -2,7 +2,8 @@ use crate::api::Result;
 use std::sync::{Arc, Mutex};
 use tauri::http::HeaderValue;
 use tauri::http::header::ACCEPT;
-use tauri::{Manager, ResourceId, Runtime, Webview};
+use tauri::{AppHandle, Manager, ResourceId, Runtime, Webview};
+use tauri_plugin_updater::UpdaterExt;
 use tauri_plugin_http::reqwest;
 use tauri_plugin_http::reqwest::ClientBuilder;
 use tauri_plugin_updater::Error;
@@ -118,4 +119,53 @@ pub async fn enqueue_update_for_installation<R: Runtime>(
 pub fn remove_enqueued_update<R: Runtime>(webview: Webview<R>) {
     let pending_data = webview.state::<PendingUpdateData>().inner();
     pending_data.0.lock().unwrap().take();
+}
+
+const STABLE_ENDPOINT: &str =
+    "https://github.com/VasstOFC/octra-launcher/releases/latest/download/latest.json";
+const INSIDER_ENDPOINT: &str =
+    "https://github.com/VasstOFC/octra-launcher/releases/download/malvo-dev/latest.json";
+
+/// Sprawdza aktualizacje na wybranym kanale ("stable" albo "insider").
+/// Zwraca dane w tym samym kształcie co `plugin:updater|check`, więc reszta
+/// frontendu (pobieranie, instalacja) działa bez zmian.
+#[tauri::command]
+pub async fn check_app_update<R: Runtime>(
+    app: AppHandle<R>,
+    webview: Webview<R>,
+    channel: String,
+) -> Result<Option<serde_json::Value>> {
+    let endpoint = if channel == "insider" {
+        INSIDER_ENDPOINT
+    } else {
+        STABLE_ENDPOINT
+    };
+    let url = endpoint.parse::<url::Url>().map_err(|e| {
+        theseus::Error::from(theseus::ErrorKind::OtherError(e.to_string()))
+    })?;
+
+    let update = app
+        .updater_builder()
+        .endpoints(vec![url])?
+        .build()?
+        .check()
+        .await?;
+
+    Ok(update.map(|update| {
+        let current_version = update.current_version.clone();
+        let version = update.version.clone();
+        let date = update.date.map(|d| d.to_string());
+        let body = update.body.clone();
+        let raw_json = update.raw_json.clone();
+        let rid = webview.resources_table().add(update);
+        serde_json::json!({
+            "rid": rid,
+            "available": true,
+            "currentVersion": current_version,
+            "version": version,
+            "date": date,
+            "body": body,
+            "rawJson": raw_json,
+        })
+    }))
 }

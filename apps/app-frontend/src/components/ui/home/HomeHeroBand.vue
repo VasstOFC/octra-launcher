@@ -1,11 +1,9 @@
 <script setup lang="ts">
 import { PlayIcon, SpinnerIcon, StopCircleIcon } from '@lumen/assets'
 import {
-	Avatar,
 	Button,
 	defineMessages,
 	injectNotificationManager,
-	TagItem,
 	useRelativeTime,
 	useVIntl,
 } from '@lumen/ui'
@@ -166,79 +164,63 @@ onMounted(() => {
 </script>
 
 <template>
-	<section class="continue-band" :aria-label="formatMessage(messages.continue)">
-		<div v-if="iconSrc" aria-hidden="true" class="continue-band__ambient">
-			<img :src="iconSrc" alt="" />
-		</div>
-		<div v-if="instance" class="continue-band__row">
-			<button
-				type="button"
-				class="continue-band__identity"
-				:aria-label="formatMessage(messages.openInstance, { name: instance.name })"
-				@click="openInstance"
-			>
-				<Avatar
-					class="!rounded-lg shrink-0"
-					size="64px"
-					:src="iconSrc"
-					:tint-by="instance.id"
-					alt=""
-					no-shadow
-					pad-transparent-corners
-				/>
-				<div class="min-w-0 flex flex-col gap-1 text-left">
-					<p
-						class="continue-band__kicker m-0 truncate text-xs font-semibold uppercase tracking-wide"
-					>
-						{{ formatMessage(messages.continue) }}
-					</p>
-					<h2 class="m-0 truncate text-2xl font-semibold leading-7 text-contrast">
-						{{ instance.name }}
-					</h2>
-					<p class="m-0 truncate text-sm leading-5 text-secondary">
-						{{ statusLine }}
-					</p>
-					<div class="mt-1.5 flex max-w-full flex-wrap items-center gap-1.5">
-						<TagItem class="band-tag capitalize">{{ metaLine }}</TagItem>
-						<TagItem v-if="playtimeTag" class="band-tag">{{ playtimeTag }}</TagItem>
-					</div>
+	<section class="hero" :aria-label="formatMessage(messages.continue)">
+		<div v-if="instance" class="hero__body">
+			<div aria-hidden="true" class="hero__art">
+				<img v-if="iconSrc" :src="iconSrc" alt="" />
+				<span v-else class="hero__art-fallback" />
+			</div>
+			<div class="hero__content">
+				<p class="hero__kicker">{{ formatMessage(messages.continue) }}</p>
+				<button
+					type="button"
+					class="hero__title"
+					:aria-label="formatMessage(messages.openInstance, { name: instance.name })"
+					@click="openInstance"
+				>
+					{{ instance.name }}
+				</button>
+				<p class="hero__status">{{ statusLine }}</p>
+				<div class="hero__tags">
+					<span class="hero__tag capitalize">{{ metaLine }}</span>
+					<span v-if="playtimeTag" class="hero__tag">{{ playtimeTag }}</span>
 				</div>
-			</button>
-			<div class="continue-band__actions">
-				<Button
-					v-if="playing"
-					type="colored"
-					color="red"
-					size="lg"
-					class="!shadow-none"
-					@click="stop"
-				>
-					<StopCircleIcon />
-					{{ formatMessage(messages.stop) }}
-				</Button>
-				<Button
-					v-else-if="modLoading || installing"
-					type="colored"
-					color="brand"
-					size="lg"
-					class="!shadow-none"
-					disabled
-				>
-					<SpinnerIcon class="animate-spin" />
-					{{ formatMessage(messages.loading) }}
-				</Button>
-				<Button
-					v-else-if="!instance.quarantined"
-					type="colored"
-					color="brand"
-					size="lg"
-					class="!shadow-none"
-					@click="play"
-					@mouseenter="checkProcess"
-				>
-					<PlayIcon class="translate-x-px" />
-					{{ formatMessage(messages.play) }}
-				</Button>
+				<div class="hero__actions">
+					<Button
+						v-if="playing"
+						type="colored"
+						color="red"
+						size="lg"
+						class="!shadow-none"
+						@click="stop"
+					>
+						<StopCircleIcon />
+						{{ formatMessage(messages.stop) }}
+					</Button>
+					<Button
+						v-else-if="modLoading || installing"
+						type="colored"
+						color="brand"
+						size="lg"
+						class="!shadow-none"
+						disabled
+					>
+						<SpinnerIcon class="animate-spin" />
+						{{ formatMessage(messages.loading) }}
+					</Button>
+					<Button
+						v-else-if="!instance.quarantined"
+						type="colored"
+						color="brand"
+						size="lg"
+						class="!shadow-none"
+						@click="play"
+						@mouseenter="checkProcess"
+					>
+						<PlayIcon class="translate-x-px" />
+						{{ formatMessage(messages.play) }}
+					</Button>
+				</div>
 			</div>
 		</div>
 		<p v-else class="m-0 flex flex-wrap items-center gap-3 text-sm text-secondary">
@@ -257,144 +239,123 @@ onMounted(() => {
 </template>
 
 <style scoped lang="scss">
-.continue-band {
+.hero {
 	position: relative;
-	border-radius: var(--radius-lg);
-	margin: 0;
-	padding: 2rem;
-	backdrop-filter: blur(20px);
-	-webkit-backdrop-filter: blur(20px);
 	overflow: hidden;
-	transition: all 0.3s ease;
+	border-radius: 20px;
+	border: 1px solid var(--color-divider);
+	background: var(--color-raised-bg, #222329);
+	min-height: 220px;
 }
 
-html.dark-mode,
-html.oled-mode,
-html.retro-mode {
-	.continue-band {
-		border: 1px solid var(--emerus-border-subtle);
-		background:
-			linear-gradient(
-				120deg,
-				var(--emerus-primary-subtle) 0%,
-				transparent 52%
-			),
-			rgba(21, 25, 23, 0.85);
-		box-shadow: var(--emerus-shadow-soft);
-
-		&::before {
-			content: '';
-			position: absolute;
-			inset: 0;
-			background: radial-gradient(
-				ellipse at 20% 50%,
-				rgba(31, 107, 79, 0.08) 0%,
-				transparent 60%
-			);
-			pointer-events: none;
-		}
-
-		&:hover {
-			border-color: var(--emerus-border-strong);
-		}
-	}
-}
-
-html.light-mode,
-html.light {
-	.continue-band {
-		border: 1px solid rgba(20, 30, 50, 0.1);
-		background:
-			linear-gradient(
-				120deg,
-				color-mix(in srgb, var(--color-brand) 8%, transparent) 0%,
-				transparent 52%
-			),
-			rgba(255, 255, 255, 0.75);
-		box-shadow: 0 20px 40px -15px rgba(30, 40, 70, 0.18);
-
-		&:hover {
-			border-color: color-mix(in srgb, var(--color-brand) 30%, transparent);
-			box-shadow: 0 25px 50px -15px rgba(30, 40, 70, 0.25);
-		}
-	}
-}
-
-.continue-band__kicker {
-	color: var(--color-brand);
-	text-shadow: 0 0 10px color-mix(in srgb, var(--color-brand) 40%, transparent);
-	letter-spacing: 0.08em;
-}
-
-.continue-band__row {
-	align-items: center;
+.hero__body {
+	position: relative;
 	display: flex;
-	flex-wrap: wrap;
-	gap: 1.25rem;
-	justify-content: space-between;
-	min-width: 0;
-	position: relative;
-	z-index: 1;
+	min-height: 220px;
 }
 
-.continue-band__ambient {
+.hero__art {
 	position: absolute;
-	top: 0;
-	right: 0;
-	bottom: 0;
-	width: 45%;
-	pointer-events: none;
+	inset: 0 0 0 38%;
 	overflow: hidden;
-	opacity: 0.35;
-	mask-image: linear-gradient(to left, black 30%, transparent 100%);
-	-webkit-mask-image: linear-gradient(to left, black 30%, transparent 100%);
+	mask-image: linear-gradient(to right, transparent 0%, black 55%);
+	-webkit-mask-image: linear-gradient(to right, transparent 0%, black 55%);
 
 	img {
 		width: 100%;
 		height: 100%;
 		object-fit: cover;
-		filter: blur(50px) saturate(1.2);
-		transform: scale(1.2);
+		filter: saturate(0.9) brightness(0.8);
 	}
 }
 
-.band-tag {
-	border-color: color-mix(in srgb, var(--color-brand) 30%, transparent) !important;
-	background: color-mix(in srgb, var(--color-brand) 10%, transparent) !important;
+.hero__art-fallback {
+	display: block;
+	width: 100%;
+	height: 100%;
+	background: linear-gradient(135deg, #332c47 0%, #1f6149 100%);
 }
 
-.continue-band__identity {
-	align-items: center;
-	background: transparent;
-	border: 0;
-	cursor: pointer;
+.hero__content {
+	position: relative;
+	z-index: 1;
 	display: flex;
-	gap: 1rem;
-	min-width: 0;
+	flex-direction: column;
+	align-items: flex-start;
+	justify-content: flex-end;
+	gap: 6px;
+	padding: 28px 32px;
+	max-width: 62%;
+}
+
+.hero__kicker {
+	margin: 0;
+	font-size: 12px;
+	font-weight: 600;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+	color: var(--color-brand);
+}
+
+.hero__title {
+	margin: 0;
 	padding: 0;
+	border: 0;
+	background: transparent;
+	cursor: pointer;
 	text-align: left;
-	transition: transform 0.2s ease;
+	font: inherit;
+	font-size: 32px;
+	font-weight: 700;
+	letter-spacing: -0.02em;
+	line-height: 1.1;
+	color: var(--color-contrast);
 
 	&:hover {
-		transform: translateX(4px);
+		text-decoration: underline;
+		text-underline-offset: 4px;
 	}
 
 	&:focus-visible {
-		outline: 2px solid var(--emerus-primary);
-		outline-offset: 2px;
-		border-radius: var(--radius-sm);
+		outline: 2px solid var(--color-brand);
+		outline-offset: 4px;
+		border-radius: 6px;
 	}
 }
 
-.continue-band__actions {
+.hero__status {
+	margin: 0;
+	font-size: 14px;
+	color: var(--color-secondary);
+}
+
+.hero__tags {
 	display: flex;
-	flex-shrink: 0;
-	gap: 0.5rem;
+	flex-wrap: wrap;
+	gap: 6px;
+	margin-top: 4px;
 }
 
-.continue-band__actions :deep(.btn) {
-	min-width: 7.5rem;
+.hero__tag {
+	border-radius: 999px;
+	border: 1px solid var(--color-divider);
+	padding: 2px 10px;
+	font-size: 12px;
+	color: var(--color-secondary);
 }
 
+.hero__actions {
+	display: flex;
+	margin-top: 14px;
+}
 
+.hero__actions :deep(.btn) {
+	min-width: 9rem;
+}
+
+@media (max-width: 720px) {
+	.hero__content {
+		max-width: 100%;
+	}
+}
 </style>

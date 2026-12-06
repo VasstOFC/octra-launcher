@@ -6,6 +6,7 @@ import { computed, inject, onActivated, ref } from 'vue'
 
 import FeaturedPackCard from '@/components/ui/FeaturedPackCard.vue'
 import HomeHeroBand from '@/components/ui/home/HomeHeroBand.vue'
+import HomeRecents from '@/components/ui/home/HomeRecents.vue'
 import LibrarySection from '@/components/ui/library/index.vue'
 import WelcomeScreen from '@/components/ui/WelcomeScreen.vue'
 import { useAppEvent } from '@/composables/use-app-event'
@@ -58,6 +59,13 @@ const continueInstance = computed(() => {
 		.slice()
 		.sort((a, b) => dayjs(b.last_played ?? b.created).diff(dayjs(a.last_played ?? a.created)))[0]
 })
+
+const recentInstances = computed(() =>
+	instances.value
+		.filter((instance) => instance.id !== continueInstance.value?.id && instance.last_played)
+		.sort((a, b) => dayjs(b.last_played).diff(dayjs(a.last_played)))
+		.slice(0, 3),
+)
 
 const hasFeaturedPack = computed(() =>
 	instances.value.some((instance) => instance.name.toLowerCase() === 'lumen pack 26.2'),
@@ -114,6 +122,7 @@ function openPageContextMenu(event: MouseEvent) {
 		@contextmenu="openPageContextMenu"
 	>
 		<HomeHeroBand :instance="continueInstance" />
+		<HomeRecents :instances="recentInstances" />
 		<section class="home-stage__library">
 			<LibrarySection :instances="instances">
 				<template #promo>
@@ -131,7 +140,6 @@ function openPageContextMenu(event: MouseEvent) {
 }
 
 .home-stage__library {
-	border-top: 1px solid var(--color-divider);
-	padding-top: 1rem;
+	padding-top: 0.5rem;
 }
 </style>

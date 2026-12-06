@@ -3772,5 +3772,20 @@
   },
   "app.nav.profile-ready": {
     "message": "Ready to play"
+  },
+  "app.behavior-settings.group.updates": {
+    "message": "Updates"
+  },
+  "app.behavior-settings.update-channel.title": {
+    "message": "Update channel"
+  },
+  "app.behavior-settings.update-channel.description": {
+    "message": "Stable gets tested releases. Insider gets every new build first, but may be unfinished or unstable. The change applies at the next update check."
+  },
+  "app.behavior-settings.update-channel.stable": {
+    "message": "Stable"
+  },
+  "app.behavior-settings.update-channel.insider": {
+    "message": "Insider"
   }
 }
