@@ -3787,5 +3787,11 @@
   },
   "app.behavior-settings.update-channel.insider": {
     "message": "Insider"
+  },
+  "account-manager.recommended": {
+    "message": "Recommended"
+  },
+  "account-manager.microsoft-hint": {
+    "message": "A Microsoft account unlocks your skin, online servers and multiplayer. You can always play offline, but only locally and on servers that do not verify accounts."
   }
 }

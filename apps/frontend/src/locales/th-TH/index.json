@@ -309,7 +309,7 @@
     "message": "ตัวเลือกการดาวน์โหลด"
   },
   "app-marketing.download.terms": {
-    "message": "การดาวน์โหลด Lumen App ถือว่าคุณยอมรับ <terms-link>ข้อกำหนดการใช้งาน</terms-link> และ <privacy-link>นโยบายความเป็นส่วนตัว</privacy-link> ของเรา"
+    "message": "การดาวน์โหลด Malvo App ถือว่าคุณยอมรับ <terms-link>ข้อกำหนดการใช้งาน</terms-link> และ <privacy-link>นโยบายความเป็นส่วนตัว</privacy-link> ของเรา"
   },
   "app-marketing.download.title": {
     "message": "ดาวน์โหลดแอปพลิเคชัน Lumen (Beta)"
@@ -324,7 +324,7 @@
     "message": "ติดตามโปรเจค"
   },
   "app-marketing.features.importing.description": {
-    "message": "นำเข้าโปรไฟล์โปรดทั้งหมดของคุณจากลอนเชอร์ที่คุณเคยใช้ก่อนหน้านี้ และเริ่มต้นใช้งาน Lumen App ได้ภายในไม่กี่วินาที!"
+    "message": "นำเข้าโปรไฟล์โปรดทั้งหมดของคุณจากลอนเชอร์ที่คุณเคยใช้ก่อนหน้านี้ และเริ่มต้นใช้งาน Malvo App ได้ภายในไม่กี่วินาที!"
   },
   "app-marketing.features.importing.gdlauncher-alt": {
     "message": "GDLauncher"

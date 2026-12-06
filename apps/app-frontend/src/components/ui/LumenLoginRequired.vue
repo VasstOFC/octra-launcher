@@ -9,7 +9,7 @@
 		<div class="relative flex flex-col items-center gap-6 w-full max-w-sm px-6 login-card">
 			<div class="flex items-center gap-3" data-tauri-drag-region>
 				<img src="@/assets/brand/lumen-mark.png" alt="" class="h-8 w-8" />
-				<span class="text-lg font-bold text-contrast">Lumen App</span>
+				<span class="text-lg font-bold text-contrast">Malvo App</span>
 			</div>
 
 			<p class="text-center text-secondary text-sm m-0">
@@ -155,7 +155,7 @@ const messages = defineMessages({
 	},
 	footer: {
 		id: 'Lumen-login-required.footer',
-		defaultMessage: 'Lumen App - Launcher do Minecrafta',
+		defaultMessage: 'Malvo App - Launcher do Minecrafta',
 	},
 })
 

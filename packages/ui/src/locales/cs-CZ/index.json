@@ -2274,16 +2274,16 @@
     "defaultMessage": "Přidávání platební metody"
   },
   "modal.open-in-app.get-app": {
-    "defaultMessage": "Získat Lumen App"
+    "defaultMessage": "Získat Malvo App"
   },
   "modal.open-in-app.opening-automatically": {
-    "defaultMessage": "Lumen App se otevře automaticky..."
+    "defaultMessage": "Malvo App se otevře automaticky..."
   },
   "modal.open-in-app.title": {
-    "defaultMessage": "Otevírání Lumen App"
+    "defaultMessage": "Otevírání Malvo App"
   },
   "modal.open-in-app.why-use": {
-    "defaultMessage": "Proč používat Lumen App"
+    "defaultMessage": "Proč používat Malvo App"
   },
   "notification.error.title": {
     "defaultMessage": "Došlo k chybě"
@@ -3654,7 +3654,7 @@
     "defaultMessage": "Nový server"
   },
   "servers.list-empty.no-servers-description": {
-    "defaultMessage": "Instalujte mody, zvěte přátele a hrajte společně, to vše z Lumen App."
+    "defaultMessage": "Instalujte mody, zvěte přátele a hrajte společně, to vše z Malvo App."
   },
   "servers.list-empty.one-click-mod-installs-description": {
     "defaultMessage": "Vyberte si své oblíbené mody a o zbytek se postaráme."

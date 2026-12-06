@@ -465,7 +465,7 @@
     "message": "Linux"
   },
   "app-marketing.download.linux-disclaimer": {
-    "message": "Poznato je da Linux verzije Lumen aplikacije imaju <issues-link>problema</issues-link> na određenim sistemima i konfiguracijama. Ako Lumen App radi nestabilno na tvojem sistemu, preporučujemo ti da isprobaš druge aplikacije, kao što je <prism-link>Prism Launcher</prism-link>, kako bi lako instalirao Lumen sadržaj."
+    "message": "Poznato je da Linux verzije Lumen aplikacije imaju <issues-link>problema</issues-link> na određenim sistemima i konfiguracijama. Ako Malvo App radi nestabilno na tvojem sistemu, preporučujemo ti da isprobaš druge aplikacije, kao što je <prism-link>Prism Launcher</prism-link>, kako bi lako instalirao Lumen sadržaj."
   },
   "app-marketing.download.mac": {
     "message": "Mac"
@@ -1116,7 +1116,7 @@
     "message": "Proizvodi"
   },
   "layout.footer.products.app": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "layout.footer.products.plus": {
     "message": "Lumen+"

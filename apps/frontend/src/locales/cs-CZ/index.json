@@ -180,7 +180,7 @@
     "message": "Aktualizace"
   },
   "analytics.download-source.app": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "analytics.download-source.website": {
     "message": "Lumen Stránka"
@@ -465,7 +465,7 @@
     "message": "Linux"
   },
   "app-marketing.download.linux-disclaimer": {
-    "message": "U linuxových verzí Lumen App jsou <issues-link>známé problémy</issues-link> na určitých systémech a konfiguracích. Pokud je aplikace Lumen App ve vašem systému nestabilní, doporučujeme vám vyzkoušet jiné aplikace, například <prism-link>Prism Launcher</prism-link>, které vám umožní snadnou instalaci obsahu Lumen."
+    "message": "U linuxových verzí Malvo App jsou <issues-link>známé problémy</issues-link> na určitých systémech a konfiguracích. Pokud je aplikace Malvo App ve vašem systému nestabilní, doporučujeme vám vyzkoušet jiné aplikace, například <prism-link>Prism Launcher</prism-link>, které vám umožní snadnou instalaci obsahu Lumen."
   },
   "app-marketing.download.mac": {
     "message": "Mac"
@@ -474,10 +474,10 @@
     "message": "Možnosti stažení"
   },
   "app-marketing.download.terms": {
-    "message": "Stažením Lumen App vyjadřujete souhlas s našimi <terms-link>Podmínkami</terms-link> a <privacy-link>Zásadami ochrany osobních údajů</privacy-link>."
+    "message": "Stažením Malvo App vyjadřujete souhlas s našimi <terms-link>Podmínkami</terms-link> a <privacy-link>Zásadami ochrany osobních údajů</privacy-link>."
   },
   "app-marketing.download.title": {
-    "message": "Stáhnout Lumen App (Beta)"
+    "message": "Stáhnout Malvo App (Beta)"
   },
   "app-marketing.download.windows": {
     "message": "Windows"
@@ -489,7 +489,7 @@
     "message": "Sledovat projekty"
   },
   "app-marketing.features.importing.description": {
-    "message": "Importujte všechny své oblíbené profily z launcheru, které jste používali předtím, a začněte s Lumen App během několika sekund!"
+    "message": "Importujte všechny své oblíbené profily z launcheru, které jste používali předtím, a začněte s Malvo App během několika sekund!"
   },
   "app-marketing.features.importing.gdlauncher-alt": {
     "message": "GDLauncher"
@@ -543,7 +543,7 @@
     "message": "% CPU"
   },
   "app-marketing.features.performance.description": {
-    "message": "Lumen App má lepší výkon než mnoho předních správců modů a využívá jen 150 MB RAM!"
+    "message": "Malvo App má lepší výkon než mnoho předních správců modů a využívá jen 150 MB RAM!"
   },
   "app-marketing.features.performance.discord": {
     "message": "Discord"
@@ -564,7 +564,7 @@
     "message": "< 150 MB"
   },
   "app-marketing.features.performance.Lumen-app": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "app-marketing.features.performance.one-billion-percent": {
     "message": "1 miliarda %"
@@ -582,7 +582,7 @@
     "message": "Výkonný"
   },
   "app-marketing.features.play.description": {
-    "message": "Pomocí Lumen App můžete stahovat a hrát své oblíbené módy a modpacky."
+    "message": "Pomocí Malvo App můžete stahovat a hrát své oblíbené módy a modpacky."
   },
   "app-marketing.features.play.title": {
     "message": "Hrajte se svými oblíbenými módy"
@@ -603,7 +603,7 @@
     "message": "Jako žádný jiný launcher"
   },
   "app-marketing.features.website.description": {
-    "message": "Lumen App je plně integrovaný s webovými stránkami, takže máte přístup ke všem svým oblíbeným projektům z aplikace!"
+    "message": "Malvo App je plně integrovaný s webovými stránkami, takže máte přístup ke všem svým oblíbeným projektům z aplikace!"
   },
   "app-marketing.features.website.title": {
     "message": "Integrace s webovou stránkou"
@@ -612,19 +612,19 @@
     "message": "který jste kdy používali"
   },
   "app-marketing.hero.app-screenshot-alt": {
-    "message": "Snímek obrazovky z Lumen App se spuštěnou instancí Cobblemon na stránce \"Obsah\"."
+    "message": "Snímek obrazovky z Malvo App se spuštěnou instancí Cobblemon na stránce \"Obsah\"."
   },
   "app-marketing.hero.description": {
-    "message": "Lumen App je jedinečný open source launcher, který vám umožní přehrávat vaše oblíbené mody a udržovat je aktuální, a to vše v jednom malém úhledném balíčku."
+    "message": "Malvo App je jedinečný open source launcher, který vám umožní přehrávat vaše oblíbené mody a udržovat je aktuální, a to vše v jednom malém úhledném balíčku."
   },
   "app-marketing.hero.download-button": {
-    "message": "Stáhnout Lumen App"
+    "message": "Stáhnout Malvo App"
   },
   "app-marketing.hero.download-Lumen-app": {
-    "message": "Stáhnout Lumen App"
+    "message": "Stáhnout Malvo App"
   },
   "app-marketing.hero.download-Lumen-app-for-os": {
-    "message": "Stáhnout Lumen App pro {os}"
+    "message": "Stáhnout Malvo App pro {os}"
   },
   "app-marketing.hero.minecraft-screenshot-alt": {
     "message": "Snímek obrazovky hlavní nabídky instance Cobblemon."
@@ -1776,7 +1776,7 @@
     "message": "ATLauncher"
   },
   "landing.launcher.Lumen-app-label": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "landing.launcher.prism-launcher-label": {
     "message": "Prism Launcher"
@@ -1911,7 +1911,7 @@
     "message": "Produkty"
   },
   "layout.footer.products.app": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "layout.footer.products.plus": {
     "message": "Lumen+"
@@ -1968,7 +1968,7 @@
     "message": "Objevit"
   },
   "layout.nav.get-Lumen-app": {
-    "message": "Získat Lumen App"
+    "message": "Získat Malvo App"
   },
   "layout.nav.home": {
     "message": "Domů"
@@ -1977,7 +1977,7 @@
     "message": "Hostovat server"
   },
   "layout.nav.Lumen-app": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "layout.nav.Lumen-home-page": {
     "message": "Domovská stránka Lumenu"
@@ -2256,7 +2256,7 @@
     "message": "{title} nepodporuje {gameVersion} pro {platform}"
   },
   "project.download.no-app": {
-    "message": "Nemáte Lumen App?"
+    "message": "Nemáte Malvo App?"
   },
   "project.download.platform-unsupported-tooltip": {
     "message": "{title} nepodporuje {platform} pro {gameVersion}"

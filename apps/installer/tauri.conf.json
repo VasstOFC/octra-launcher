@@ -1,8 +1,8 @@
 {
 	"$schema": "https://schema.tauri.app/config/2",
-	"productName": "Lumen Setup",
+	"productName": "Malvo Setup",
 	"version": "../app-frontend/package.json",
-	"mainBinaryName": "Lumen Setup",
+	"mainBinaryName": "Malvo Setup",
 	"identifier": "pl.lumen.setup",
 	"build": {
 		"beforeDevCommand": "pnpm --filter @lumen/installer-frontend dev",

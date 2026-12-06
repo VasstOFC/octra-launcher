@@ -2475,16 +2475,16 @@
     "defaultMessage": "Tartsd naprakészen a fájlokat, amikor a szerver változik"
   },
   "modal.open-in-app.get-app": {
-    "defaultMessage": "Szerezd meg a Lumen Appot"
+    "defaultMessage": "Szerezd meg a Malvo Appot"
   },
   "modal.open-in-app.opening-automatically": {
-    "defaultMessage": "A Lumen App automatikusan megnyílik..."
+    "defaultMessage": "A Malvo App automatikusan megnyílik..."
   },
   "modal.open-in-app.title": {
-    "defaultMessage": "A Lumen App megnyitása"
+    "defaultMessage": "A Malvo App megnyitása"
   },
   "modal.open-in-app.why-use": {
-    "defaultMessage": "Miért használd a Lumen Appot?"
+    "defaultMessage": "Miért használd a Malvo Appot?"
   },
   "notification.error.title": {
     "defaultMessage": "Hiba történt"
@@ -4149,7 +4149,7 @@
     "defaultMessage": "Új szerver"
   },
   "servers.list-empty.no-servers-description": {
-    "defaultMessage": "Telepíts modokat, hívd meg a barátaidat, és játsszatok együtt, mindezt a Lumen Appban."
+    "defaultMessage": "Telepíts modokat, hívd meg a barátaidat, és játsszatok együtt, mindezt a Malvo Appban."
   },
   "servers.list-empty.one-click-mod-installs-description": {
     "defaultMessage": "Válaszd ki a kedvenc modjaidat, a többit bízd ránk!"

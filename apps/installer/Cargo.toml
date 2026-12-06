@@ -2,7 +2,7 @@
 name = "lumen-installer"
 version = "1.0.0-local"
 edition.workspace = true
-description = "Lumen App custom installer"
+description = "Malvo App custom installer"
 publish = false
 
 [dependencies]

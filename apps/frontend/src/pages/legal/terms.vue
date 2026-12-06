@@ -8,8 +8,8 @@
 			(<strong>"Company"</strong>, <strong>"we"</strong> or <strong>"us"</strong>). The following
 			terms and conditions, together with any documents they expressly incorporate by reference
 			(collectively, these "Terms of Use"), govern your access to and use of www.Lumen.com,
-			api.modrinth.com, or the Lumen App, including any content, functionality and services
-			offered on or through www.Lumen.com, api.modrinth.com, or the Lumen App (the "Service"),
+			api.modrinth.com, or the Malvo App, including any content, functionality and services
+			offered on or through www.Lumen.com, api.modrinth.com, or the Malvo App (the "Service"),
 			whether as a guest or a registered user.
 		</p>
 		<p>

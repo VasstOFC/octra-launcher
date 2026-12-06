@@ -27,7 +27,7 @@
     "message": "Linux"
   },
   "app-marketing.download.linux-disclaimer": {
-    "message": "Versiunea de Linux a Lumen App <issues-link>este cunoscută să aiba probleme</issues-link> pe anumite sisteme și configurări. Dacă Lumen App este instabilă pe sistemul tău, te încurajăm să încerci și alte aplicații precum <prism-link>Prism Launcher</prism-link> pentru a instala ușor conținut de pe Lumen."
+    "message": "Versiunea de Linux a Malvo App <issues-link>este cunoscută să aiba probleme</issues-link> pe anumite sisteme și configurări. Dacă Malvo App este instabilă pe sistemul tău, te încurajăm să încerci și alte aplicații precum <prism-link>Prism Launcher</prism-link> pentru a instala ușor conținut de pe Lumen."
   },
   "app-marketing.download.mac": {
     "message": "Mac"
@@ -36,7 +36,7 @@
     "message": "Opțiuni descărcare"
   },
   "app-marketing.download.title": {
-    "message": "Descarcă Lumen App (Beta)"
+    "message": "Descarcă Malvo App (Beta)"
   },
   "app-marketing.download.windows": {
     "message": "Windows"
@@ -48,7 +48,7 @@
     "message": "Urmărește proiecte"
   },
   "app-marketing.features.importing.description": {
-    "message": "Importă toate profilurile tale favorite de pe aplicația pe care o foloseai înainte, și începe cu Lumen App în secunde!"
+    "message": "Importă toate profilurile tale favorite de pe aplicația pe care o foloseai înainte, și începe cu Malvo App în secunde!"
   },
   "app-marketing.features.importing.gdlauncher-alt": {
     "message": "GDLauncher"
@@ -117,7 +117,7 @@
     "message": "< 150 MB"
   },
   "app-marketing.features.performance.Lumen-app": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "app-marketing.features.performance.one-billion-percent": {
     "message": "1 miliard %"
@@ -135,7 +135,7 @@
     "message": "Performant"
   },
   "app-marketing.features.play.description": {
-    "message": "Folosește Lumen App pentru a descărca și a te juca împreună cu modurile și pachetele de moduri preferate."
+    "message": "Folosește Malvo App pentru a descărca și a te juca împreună cu modurile și pachetele de moduri preferate."
   },
   "app-marketing.features.play.title": {
     "message": "Joacă-te cu modurile tale favorite"
@@ -156,7 +156,7 @@
     "message": "Diferit de orice alt lansator pe care l-ai folosit vreodată"
   },
   "app-marketing.features.website.description": {
-    "message": "Lumen App este complet integrat cu site-ul, astfel că poți accesa toate proiectele tale preferate direct din aplicație!"
+    "message": "Malvo App este complet integrat cu site-ul, astfel că poți accesa toate proiectele tale preferate direct din aplicație!"
   },
   "app-marketing.features.website.title": {
     "message": "Integrare cu site-ul web"
@@ -165,19 +165,19 @@
     "message": "pe care le-ai folosit anterior"
   },
   "app-marketing.hero.app-screenshot-alt": {
-    "message": "Captură de ecran a Lumen App cu o instanță Cobblemon deschisă la pagina 'Conținut'."
+    "message": "Captură de ecran a Malvo App cu o instanță Cobblemon deschisă la pagina 'Conținut'."
   },
   "app-marketing.hero.description": {
-    "message": "Lumen App este un lansator unic, cu sursă deschisă, care îți permite să joci modurile tale preferate și să le menții mereu actualizate, totul într-un pachet mic și ordonat."
+    "message": "Malvo App este un lansator unic, cu sursă deschisă, care îți permite să joci modurile tale preferate și să le menții mereu actualizate, totul într-un pachet mic și ordonat."
   },
   "app-marketing.hero.download-button": {
-    "message": "Descarcă Lumen App"
+    "message": "Descarcă Malvo App"
   },
   "app-marketing.hero.download-Lumen-app": {
-    "message": "Descarcă Lumen App"
+    "message": "Descarcă Malvo App"
   },
   "app-marketing.hero.download-Lumen-app-for-os": {
-    "message": "Descarcă Lumen App pentru {os}"
+    "message": "Descarcă Malvo App pentru {os}"
   },
   "app-marketing.hero.minecraft-screenshot-alt": {
     "message": "Captură de ecran a ecranului principal al meniului instanței Cobblemon."
@@ -894,7 +894,7 @@
     "message": "O reprezentare simplificată a unei ferestre Minecraft, cu logo-ul Mojang Studios în verdele Lumen."
   },
   "landing.launcher.Lumen-app-label": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "landing.launcher.prism-launcher-label": {
     "message": "Prism Launcher"
@@ -1044,7 +1044,7 @@
     "message": "Produse"
   },
   "layout.footer.products.app": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "layout.footer.products.plus": {
     "message": "Lumen+"
@@ -1098,7 +1098,7 @@
     "message": "Descoperă"
   },
   "layout.nav.get-Lumen-app": {
-    "message": "Ia-ți Lumen App"
+    "message": "Ia-ți Malvo App"
   },
   "layout.nav.home": {
     "message": "Acasă"
@@ -1107,7 +1107,7 @@
     "message": "Găzduiește un server"
   },
   "layout.nav.Lumen-app": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "layout.nav.Lumen-home-page": {
     "message": "Pagina de pornire Lumen"
@@ -1332,7 +1332,7 @@
     "message": "{title} nu este compatibil cu {gameVersion} pentru {platform}"
   },
   "project.download.no-app": {
-    "message": "Nu ai Lumen App?"
+    "message": "Nu ai Malvo App?"
   },
   "project.download.platform-unsupported-tooltip": {
     "message": "{title} nu este compatibil cu {platform} pentru {gameVersion}"

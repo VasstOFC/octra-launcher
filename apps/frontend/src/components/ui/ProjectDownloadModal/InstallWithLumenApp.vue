@@ -16,12 +16,12 @@
 			>
 				<LumenIcon aria-hidden="true" />
 				<span class="min-w-0 text-center">
-					{{ formatMessage(messages.installWithLumenApp) }}
+					{{ formatMessage(messages.installWithMalvoApp) }}
 				</span>
 			</ButtonLink>
-			<Accordion ref="getLumenAppAccordion">
+			<Accordion ref="getMalvoAppAccordion">
 				<nuxt-link class="mt-2 flex justify-center text-brand-blue hover:underline" to="/app">
-					{{ formatMessage(messages.dontHaveLumenApp) }}
+					{{ formatMessage(messages.dontHaveMalvoApp) }}
 				</nuxt-link>
 			</Accordion>
 		</div>
@@ -46,7 +46,7 @@ import { ref } from 'vue'
 import Accordion from '~/components/ui/Accordion.vue'
 
 defineOptions({
-	name: 'InstallWithLumenApp',
+	name: 'InstallWithMalvoApp',
 })
 
 type DownloadModalProject = Omit<Labrinth.Projects.v2.Project, 'project_type'> & {
@@ -60,16 +60,16 @@ defineProps<{
 
 const { formatMessage } = useVIntl()
 const tags = useGeneratedState()
-const getLumenAppAccordion = ref<InstanceType<typeof Accordion> | null>(null)
+const getMalvoAppAccordion = ref<InstanceType<typeof Accordion> | null>(null)
 
 const messages = defineMessages({
-	installWithLumenApp: {
+	installWithMalvoApp: {
 		id: 'project.download.install-with-app',
-		defaultMessage: 'Install with Lumen App',
+		defaultMessage: 'Install with Malvo App',
 	},
-	dontHaveLumenApp: {
+	dontHaveMalvoApp: {
 		id: 'project.download.no-app',
-		defaultMessage: "Don't have Lumen App?",
+		defaultMessage: "Don't have Malvo App?",
 	},
 	downloadManually: {
 		id: 'project.download.manually',
@@ -79,7 +79,7 @@ const messages = defineMessages({
 
 function installWithApp() {
 	setTimeout(() => {
-		getLumenAppAccordion.value?.open()
+		getMalvoAppAccordion.value?.open()
 	}, 1500)
 }
 </script>

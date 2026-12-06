@@ -2640,16 +2640,16 @@
     "defaultMessage": "サーバーが変更したときにファイルを更新し続ける"
   },
   "modal.open-in-app.get-app": {
-    "defaultMessage": "Lumen Appを入手する"
+    "defaultMessage": "Malvo Appを入手する"
   },
   "modal.open-in-app.opening-automatically": {
-    "defaultMessage": "Lumen Appが自動で開きます…"
+    "defaultMessage": "Malvo Appが自動で開きます…"
   },
   "modal.open-in-app.title": {
-    "defaultMessage": "Lumen Appを開く"
+    "defaultMessage": "Malvo Appを開く"
   },
   "modal.open-in-app.why-use": {
-    "defaultMessage": "なぜLumen Appを使うのか"
+    "defaultMessage": "なぜMalvo Appを使うのか"
   },
   "notification.error.title": {
     "defaultMessage": "エラーが発生しました"
@@ -4461,7 +4461,7 @@
     "defaultMessage": "新しいサーバー"
   },
   "servers.list-empty.no-servers-description": {
-    "defaultMessage": "Lumen Appを使えば、MODのインストール、友達の招待、そして一緒にプレイすることなど、すべてが可能です。"
+    "defaultMessage": "Malvo Appを使えば、MODのインストール、友達の招待、そして一緒にプレイすることなど、すべてが可能です。"
   },
   "servers.list-empty.one-click-mod-installs-description": {
     "defaultMessage": "お好みのModを選んだら、あとはすべて対応いたします。"

@@ -11,7 +11,7 @@
 		</p>
 		<p>
 			This policy describes the types of information we may collect from you or that you may provide
-			when you use www.Lumen.com, api.modrinth.com, or the Lumen App ("Service" or "Website"),
+			when you use www.Lumen.com, api.modrinth.com, or the Malvo App ("Service" or "Website"),
 			and our practices for collecting, using, maintaining, protecting, and disclosing that
 			information.
 		</p>
@@ -96,7 +96,7 @@
 		<p>This data is used to monitor automated access to our service and deliver statistics.</p>
 
 		<h3>Playtime data</h3>
-		<p>When you use the Lumen App to play Lumen projects, we collect:</p>
+		<p>When you use the Malvo App to play Lumen projects, we collect:</p>
 		<ul>
 			<li>Your IP address</li>
 			<li>Your user ID</li>
@@ -109,7 +109,7 @@
 		<p>This data is used to deliver statistics.</p>
 
 		<h3>Usage data</h3>
-		<p>When you interact with the Lumen App or the Website, we collect through PostHog:</p>
+		<p>When you interact with the Malvo App or the Website, we collect through PostHog:</p>
 		<ul>
 			<li>Your IP address</li>
 			<li>Your anonymized user ID</li>

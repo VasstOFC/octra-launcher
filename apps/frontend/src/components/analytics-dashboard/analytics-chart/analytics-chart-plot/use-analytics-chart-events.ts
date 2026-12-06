@@ -51,7 +51,7 @@ export function useAnalyticsChartEvents(
 			? localAnalyticsChartEvents.value.map((event) => ({
 					...event,
 					markerIcon: 'info' as const,
-					groupKey: 'Lumen',
+					groupKey: 'Malvo',
 				}))
 			: [],
 	)

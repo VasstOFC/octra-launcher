@@ -564,7 +564,7 @@
     "message": "Linux"
   },
   "app-marketing.download.linux-disclaimer": {
-    "message": "Lumen App'in Linux sürümleri bazı sistemlerde <issues-link>sorunlu olabilir</issues-link>. Lumen App sisteminizde stabil değilse, <prism-link>Prism Launcher</prism-link> gibi başka uygulamalarla Lumen içeriklerini indirmenizi tavsiye ediyoruz."
+    "message": "Malvo App'in Linux sürümleri bazı sistemlerde <issues-link>sorunlu olabilir</issues-link>. Malvo App sisteminizde stabil değilse, <prism-link>Prism Launcher</prism-link> gibi başka uygulamalarla Lumen içeriklerini indirmenizi tavsiye ediyoruz."
   },
   "app-marketing.download.mac": {
     "message": "Mac"
@@ -576,7 +576,7 @@
     "message": "Lumen Uygulamasını indirerek <terms-link>Kullanım Şartları</terms-link> ve <privacy-link>Gizlilik Politikamızı</privacy-link> kabul etmiş olursunuz"
   },
   "app-marketing.download.title": {
-    "message": "Lumen App'i İndir (Beta)"
+    "message": "Malvo App'i İndir (Beta)"
   },
   "app-marketing.download.windows": {
     "message": "Windows"
@@ -588,7 +588,7 @@
     "message": "Proje takibi"
   },
   "app-marketing.features.importing.description": {
-    "message": "Sevdiğin profilleri önceden kullandığın başlatıcıdan buraya aktar, saniyeler içinde Lumen App'i kullanmaya başla!"
+    "message": "Sevdiğin profilleri önceden kullandığın başlatıcıdan buraya aktar, saniyeler içinde Malvo App'i kullanmaya başla!"
   },
   "app-marketing.features.importing.gdlauncher-alt": {
     "message": "GDLauncher"
@@ -663,7 +663,7 @@
     "message": "< 150 MB"
   },
   "app-marketing.features.performance.Lumen-app": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "app-marketing.features.performance.one-billion-percent": {
     "message": "% 1 milyar"
@@ -681,7 +681,7 @@
     "message": "Verimli"
   },
   "app-marketing.features.play.description": {
-    "message": "Lumen App ile favori mod ve mod paketlerinizi indirin ve oynayın."
+    "message": "Malvo App ile favori mod ve mod paketlerinizi indirin ve oynayın."
   },
   "app-marketing.features.play.title": {
     "message": "Favori modlarınız ile oynayın"
@@ -702,7 +702,7 @@
     "message": "Daha önce kullandığınız"
   },
   "app-marketing.features.website.description": {
-    "message": "Lumen App, web sitesi ile tamamem bağlantılı, yani uygulamadan favori projelerinizin tamamına erişebilirsiniz!"
+    "message": "Malvo App, web sitesi ile tamamem bağlantılı, yani uygulamadan favori projelerinizin tamamına erişebilirsiniz!"
   },
   "app-marketing.features.website.title": {
     "message": "Website entegrasyonu"
@@ -711,19 +711,19 @@
     "message": "hiç bir başlatıcıya benzemez"
   },
   "app-marketing.hero.app-screenshot-alt": {
-    "message": "Cobblemon kurulumunun ‘İçerik’ sayfasında olduğu Lumen App ekran görüntüsü."
+    "message": "Cobblemon kurulumunun ‘İçerik’ sayfasında olduğu Malvo App ekran görüntüsü."
   },
   "app-marketing.hero.description": {
-    "message": "Lumen App, favori modlarınızı güncel şekilde oynayabileceğiniz özgün ve açık kaynaklı bir başlatıcıdır."
+    "message": "Malvo App, favori modlarınızı güncel şekilde oynayabileceğiniz özgün ve açık kaynaklı bir başlatıcıdır."
   },
   "app-marketing.hero.download-button": {
-    "message": "Lumen App İndir"
+    "message": "Malvo App İndir"
   },
   "app-marketing.hero.download-Lumen-app": {
-    "message": "Lumen App İndir"
+    "message": "Malvo App İndir"
   },
   "app-marketing.hero.download-Lumen-app-for-os": {
-    "message": "{os} için Lumen App İndir"
+    "message": "{os} için Malvo App İndir"
   },
   "app-marketing.hero.minecraft-screenshot-alt": {
     "message": "Cobblemon kurulumunun ana menü ekranının ekran görüntüsü."
@@ -2592,7 +2592,7 @@
     "message": "Basitleştirilmiş bir Minecraft penceresinin temsili, Mojang Studios logosu Lumen yeşilli."
   },
   "landing.launcher.Lumen-app-label": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "landing.launcher.prism-launcher-label": {
     "message": "Prism Launcher"
@@ -2808,7 +2808,7 @@
     "message": "Ürünler"
   },
   "layout.footer.products.app": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "layout.footer.products.plus": {
     "message": "Lumen+"
@@ -2874,7 +2874,7 @@
     "message": "Keşfet"
   },
   "layout.nav.get-Lumen-app": {
-    "message": "Lumen App yükle"
+    "message": "Malvo App yükle"
   },
   "layout.nav.home": {
     "message": "Anasayfa"
@@ -2883,7 +2883,7 @@
     "message": "Sunucu kur"
   },
   "layout.nav.Lumen-app": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "layout.nav.Lumen-home-page": {
     "message": "Lumen ana sayfası"
@@ -2928,19 +2928,19 @@
     "message": "Paylaşılmış içerikler değiştikçe güncel tut"
   },
   "modal.shared-instance.open-in-app.get-app": {
-    "message": "Lumen App'i indir"
+    "message": "Malvo App'i indir"
   },
   "modal.shared-instance.open-in-app.managed-by": {
     "message": "Tarafından yönetiliyor"
   },
   "modal.shared-instance.open-in-app.opening-automatically": {
-    "message": "Lumen App otomatik olarak açılacaktır..."
+    "message": "Malvo App otomatik olarak açılacaktır..."
   },
   "modal.shared-instance.open-in-app.title": {
-    "message": "Lumen App açılıyor"
+    "message": "Malvo App açılıyor"
   },
   "modal.shared-instance.open-in-app.why-use": {
-    "message": "Neden Lumen App'i kullanmalısın"
+    "message": "Neden Malvo App'i kullanmalısın"
   },
   "moderation.exclude-technical-review": {
     "message": "TR Hariç"
@@ -3573,13 +3573,13 @@
     "message": "{title}, {platform} için {gameVersion} sürümünü desteklemiyor"
   },
   "project.download.install-with-app": {
-    "message": "Lumen App'le indir"
+    "message": "Malvo App'le indir"
   },
   "project.download.manually": {
     "message": "Manuel Yükle"
   },
   "project.download.no-app": {
-    "message": "Lumen App Yok Mu?"
+    "message": "Malvo App Yok Mu?"
   },
   "project.download.no-game-versions-found": {
     "message": "Oyun sürümleri bulunamadı"
@@ -4911,7 +4911,7 @@
     "message": "yıl"
   },
   "settings.billing.midas.benefits.ad-free": {
-    "message": "Lumen App ve Lumen.com'da reklamsız gezinme"
+    "message": "Malvo App ve Lumen.com'da reklamsız gezinme"
   },
   "settings.billing.midas.benefits.badge": {
     "message": "Profilinde Lumen+ rozeti"

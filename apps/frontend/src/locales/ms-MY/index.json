@@ -189,7 +189,7 @@
     "message": "Kemas kini"
   },
   "analytics.download-source.app": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "analytics.download-source.website": {
     "message": "Laman sesawang Lumen"
@@ -345,7 +345,7 @@
     "message": "Muat turun"
   },
   "analytics.stat.monetization-banner.body": {
-    "message": "Hanya tontonan dan muat turun yang dibuat melalui Lumen layak untuk pengewangan dan mesti melepasi penapisan pencegahan penipuan. Muat turun melalui Lumen App juga memerlukan pengguna log masuk ke akaun mereka. Oleh sebab semua projek mempunyai nisbah muat turun yang layak untuk pengewangan yang hampir sama, pendapatan anda tidak akan berubah secara ketara walaupun semua muat turun diambil kira."
+    "message": "Hanya tontonan dan muat turun yang dibuat melalui Lumen layak untuk pengewangan dan mesti melepasi penapisan pencegahan penipuan. Muat turun melalui Malvo App juga memerlukan pengguna log masuk ke akaun mereka. Oleh sebab semua projek mempunyai nisbah muat turun yang layak untuk pengewangan yang hampir sama, pendapatan anda tidak akan berubah secara ketara walaupun semua muat turun diambil kira."
   },
   "analytics.stat.monetization-banner.learn-more": {
     "message": "Ketahui lebih lanjut"
@@ -444,7 +444,7 @@
     "message": "Linux"
   },
   "app-marketing.download.linux-disclaimer": {
-    "message": "Versi Linux Lumen App <issues-link>diketahui mempunyai isu</issues-link> pada sistem dan konfigurasi tertentu. Jika Lumen App tidak stabil pada sistem anda, kami menggalakkan anda mencuba aplikasi lain seperti <prism-link>Prism Launcher</prism-link> untuk memasang kandungan Lumen dengan mudah."
+    "message": "Versi Linux Malvo App <issues-link>diketahui mempunyai isu</issues-link> pada sistem dan konfigurasi tertentu. Jika Malvo App tidak stabil pada sistem anda, kami menggalakkan anda mencuba aplikasi lain seperti <prism-link>Prism Launcher</prism-link> untuk memasang kandungan Lumen dengan mudah."
   },
   "app-marketing.download.mac": {
     "message": "Mac"
@@ -453,10 +453,10 @@
     "message": "Pilihan muat turun"
   },
   "app-marketing.download.terms": {
-    "message": "Dengan memuat turun Lumen App, anda bersetuju dengan <terms-link>Terma</terms-link> dan <privacy-link>Dasar Privasi</privacy-link> kami."
+    "message": "Dengan memuat turun Malvo App, anda bersetuju dengan <terms-link>Terma</terms-link> dan <privacy-link>Dasar Privasi</privacy-link> kami."
   },
   "app-marketing.download.title": {
-    "message": "Muat Turun Lumen App (Beta)"
+    "message": "Muat Turun Malvo App (Beta)"
   },
   "app-marketing.download.windows": {
     "message": "Windows"
@@ -468,7 +468,7 @@
     "message": "Ikuti projek"
   },
   "app-marketing.features.importing.description": {
-    "message": "Import semua profil kegemaran anda daripada pelancar yang anda gunakan sebelum ini, dan mula gunakan Lumen App dalam beberapa saat!"
+    "message": "Import semua profil kegemaran anda daripada pelancar yang anda gunakan sebelum ini, dan mula gunakan Malvo App dalam beberapa saat!"
   },
   "app-marketing.features.importing.gdlauncher-alt": {
     "message": "GDLauncher"
@@ -522,7 +522,7 @@
     "message": "% CPU"
   },
   "app-marketing.features.performance.description": {
-    "message": "Lumen App berprestasi lebih baik daripada kebanyakan pengurus mod terkemuka, menggunakan hanya 150 MB RAM!"
+    "message": "Malvo App berprestasi lebih baik daripada kebanyakan pengurus mod terkemuka, menggunakan hanya 150 MB RAM!"
   },
   "app-marketing.features.performance.discord": {
     "message": "Discord"
@@ -543,7 +543,7 @@
     "message": "< 150 MB"
   },
   "app-marketing.features.performance.Lumen-app": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "app-marketing.features.performance.one-billion-percent": {
     "message": "1 bilion %"
@@ -561,7 +561,7 @@
     "message": "Cekap"
   },
   "app-marketing.features.play.description": {
-    "message": "Gunakan Lumen App untuk memuat turun dan memainkan mod dan pek mod kegemaran anda."
+    "message": "Gunakan Malvo App untuk memuat turun dan memainkan mod dan pek mod kegemaran anda."
   },
   "app-marketing.features.play.title": {
     "message": "Mainkan mod kegemaran anda"
@@ -582,7 +582,7 @@
     "message": "Tidak seperti pelancar yang"
   },
   "app-marketing.features.website.description": {
-    "message": "Lumen App disepadukan sepenuhnya dengan laman sesawang, jadi anda boleh mengakses semua projek kegemaran anda dari dalam aplikasi!"
+    "message": "Malvo App disepadukan sepenuhnya dengan laman sesawang, jadi anda boleh mengakses semua projek kegemaran anda dari dalam aplikasi!"
   },
   "app-marketing.features.website.title": {
     "message": "Penyepaduan laman sesawang"
@@ -591,19 +591,19 @@
     "message": "anda gunakan sebelum ini"
   },
   "app-marketing.hero.app-screenshot-alt": {
-    "message": "Petikan skrin Lumen App dengan pemasangan Cobblemon dibuka ke laman 'Kandungan'."
+    "message": "Petikan skrin Malvo App dengan pemasangan Cobblemon dibuka ke laman 'Kandungan'."
   },
   "app-marketing.hero.description": {
-    "message": "Lumen App ialah sebuah pelancar sumber terbuka unik yang membolehkan anda memainkan mod kegemaran anda dan memastikannya dikemas kini, semuanya dalam satu pakej kecil yang kemas."
+    "message": "Malvo App ialah sebuah pelancar sumber terbuka unik yang membolehkan anda memainkan mod kegemaran anda dan memastikannya dikemas kini, semuanya dalam satu pakej kecil yang kemas."
   },
   "app-marketing.hero.download-button": {
-    "message": "Muat Turun Lumen App"
+    "message": "Muat Turun Malvo App"
   },
   "app-marketing.hero.download-Lumen-app": {
-    "message": "Muat Turun Lumen App"
+    "message": "Muat Turun Malvo App"
   },
   "app-marketing.hero.download-Lumen-app-for-os": {
-    "message": "Muat Turun Lumen App untuk {os}"
+    "message": "Muat Turun Malvo App untuk {os}"
   },
   "app-marketing.hero.minecraft-screenshot-alt": {
     "message": "Petikan skrin menu utama pemasangan Cobblemon."
@@ -2100,7 +2100,7 @@
     "message": "Perwakilan ringkas tetingkap Minecraft, dengan logo Mojang Studios dalam warna hijau Lumen."
   },
   "landing.launcher.Lumen-app-label": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "landing.launcher.prism-launcher-label": {
     "message": "Prism Launcher"
@@ -2298,7 +2298,7 @@
     "message": "Produk"
   },
   "layout.footer.products.app": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "layout.footer.products.plus": {
     "message": "Lumen+"
@@ -2355,7 +2355,7 @@
     "message": "Temui"
   },
   "layout.nav.get-Lumen-app": {
-    "message": "Dapatkan Lumen App"
+    "message": "Dapatkan Malvo App"
   },
   "layout.nav.home": {
     "message": "Laman Utama"
@@ -2364,7 +2364,7 @@
     "message": "Hos sebuah pelayan"
   },
   "layout.nav.Lumen-app": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "layout.nav.Lumen-home-page": {
     "message": "Laman utama Lumen"
@@ -2838,7 +2838,7 @@
     "message": "{title} tidak menyokong {gameVersion} untuk {platform}"
   },
   "project.download.no-app": {
-    "message": "Tidak ada Lumen App?"
+    "message": "Tidak ada Malvo App?"
   },
   "project.download.platform-unsupported-tooltip": {
     "message": "{title} tidak menyokong {platform} untuk {gameVersion}"
@@ -3783,7 +3783,7 @@
     "message": "tahun"
   },
   "settings.billing.midas.benefits.ad-free": {
-    "message": "Pelayaran bebas iklan di Lumen.com dan Lumen App"
+    "message": "Pelayaran bebas iklan di Lumen.com dan Malvo App"
   },
   "settings.billing.midas.benefits.badge": {
     "message": "Lencana Lumen+ pada profil anda"

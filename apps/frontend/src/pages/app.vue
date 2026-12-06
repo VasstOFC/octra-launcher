@@ -241,22 +241,22 @@ const scrollToSection = () => {
 const { formatMessage } = useVIntl()
 
 const messages = defineMessages({
-	downloadLumenApp: {
+	downloadMalvoApp: {
 		id: 'app-marketing.hero.download-Lumen-app',
-		defaultMessage: 'Download Lumen App',
+		defaultMessage: 'Download Malvo App',
 	},
-	downloadLumenAppForOs: {
+	downloadMalvoAppForOs: {
 		id: 'app-marketing.hero.download-Lumen-app-for-os',
-		defaultMessage: 'Download Lumen App for {os}',
+		defaultMessage: 'Download Malvo App for {os}',
 	},
 	description: {
 		id: 'app-marketing.hero.description',
 		defaultMessage:
-			'Lumen App is a unique, open source launcher that allows you to play your favorite mods, and keep them up to date, all in one neat little package.',
+			'Malvo App is a unique, open source launcher that allows you to play your favorite mods, and keep them up to date, all in one neat little package.',
 	},
-	downloadLumenAppButton: {
+	downloadMalvoAppButton: {
 		id: 'app-marketing.hero.download-button',
-		defaultMessage: 'Download Lumen App',
+		defaultMessage: 'Download Malvo App',
 	},
 	moreDownloadOptions: {
 		id: 'app-marketing.hero.more-download-options',
@@ -309,7 +309,7 @@ const messages = defineMessages({
 	},
 	playWithFavoriteModsDescription: {
 		id: 'app-marketing.features.play.description',
-		defaultMessage: 'Use Lumen App to download and play with your favorite mods and modpacks.',
+		defaultMessage: 'Use Malvo App to download and play with your favorite mods and modpacks.',
 	},
 	shareModpacks: {
 		id: 'app-marketing.features.sharing.title',
@@ -348,9 +348,9 @@ const messages = defineMessages({
 		id: 'app-marketing.features.performance.ram',
 		defaultMessage: 'RAM',
 	},
-	LumenApp: {
+	MalvoApp: {
 		id: 'app-marketing.features.performance.Lumen-app',
-		defaultMessage: 'Lumen App',
+		defaultMessage: 'Malvo App',
 	},
 	small: {
 		id: 'app-marketing.features.performance.small',
@@ -387,7 +387,7 @@ const messages = defineMessages({
 	performantDescription: {
 		id: 'app-marketing.features.performance.description',
 		defaultMessage:
-			'Lumen App performs better than many of the leading mod managers, using just 150 MB of RAM!',
+			'Malvo App performs better than many of the leading mod managers, using just 150 MB of RAM!',
 	},
 	websiteIntegration: {
 		id: 'app-marketing.features.website.title',
@@ -396,7 +396,7 @@ const messages = defineMessages({
 	websiteIntegrationDescription: {
 		id: 'app-marketing.features.website.description',
 		defaultMessage:
-			'Lumen App is fully integrated with the website, so you can access all your favorite projects from the app!',
+			'Malvo App is fully integrated with the website, so you can access all your favorite projects from the app!',
 	},
 	profileImporting: {
 		id: 'app-marketing.features.importing.title',
@@ -405,7 +405,7 @@ const messages = defineMessages({
 	profileImportingDescription: {
 		id: 'app-marketing.features.importing.description',
 		defaultMessage:
-			'Import all your favorite profiles from the launcher you were using before, and get started with Lumen App in seconds!',
+			'Import all your favorite profiles from the launcher you were using before, and get started with Malvo App in seconds!',
 	},
 	openSource: {
 		id: 'app-marketing.features.open-source.title',
@@ -436,9 +436,9 @@ const messages = defineMessages({
 		id: 'app-marketing.download.options-title',
 		defaultMessage: 'Download options',
 	},
-	downloadLumenAppBeta: {
+	downloadMalvoAppBeta: {
 		id: 'app-marketing.download.title',
-		defaultMessage: 'Download Lumen App (Beta)',
+		defaultMessage: 'Download Malvo App (Beta)',
 	},
 	downloadDescription: {
 		id: 'app-marketing.download.description',
@@ -492,16 +492,16 @@ const messages = defineMessages({
 	downloadTerms: {
 		id: 'app-marketing.download.terms',
 		defaultMessage:
-			'By downloading Lumen App, you agree to our <terms-link>Terms</terms-link> and <privacy-link>Privacy Policy</privacy-link>.',
+			'By downloading Malvo App, you agree to our <terms-link>Terms</terms-link> and <privacy-link>Privacy Policy</privacy-link>.',
 	},
 	linuxDisclaimer: {
 		id: 'app-marketing.download.linux-disclaimer',
 		defaultMessage:
-			'The Linux versions of Lumen App are <issues-link>known to have issues</issues-link> on certain systems and configurations. If Lumen App is unstable on your system, we encourage you to try other apps like <prism-link>Prism Launcher</prism-link> to easily install Lumen content.',
+			'The Linux versions of Malvo App are <issues-link>known to have issues</issues-link> on certain systems and configurations. If Malvo App is unstable on your system, we encourage you to try other apps like <prism-link>Prism Launcher</prism-link> to easily install Lumen content.',
 	},
 	appScreenshotAlt: {
 		id: 'app-marketing.hero.app-screenshot-alt',
-		defaultMessage: `Screenshot of Lumen App with a Cobblemon instance opened to the 'Content' page.`,
+		defaultMessage: `Screenshot of Malvo App with a Cobblemon instance opened to the 'Content' page.`,
 	},
 	minecraftScreenshotAlt: {
 		id: 'app-marketing.hero.minecraft-screenshot-alt',
@@ -517,9 +517,9 @@ const messages = defineMessages({
 	},
 })
 
-const title = 'Download Lumen App!'
+const title = 'Download Malvo App!'
 const description =
-	'Lumen App is a unique, open source launcher that allows you to play your favorite mods, and keep them up to date, all in one neat little package.'
+	'Malvo App is a unique, open source launcher that allows you to play your favorite mods, and keep them up to date, all in one neat little package.'
 
 useSeoMeta({
 	title,
@@ -540,8 +540,8 @@ useSeoMeta({
 			<h1 class="main-header max-w-[60rem]">
 				{{
 					os
-						? formatMessage(messages.downloadLumenAppForOs, { os: osName })
-						: formatMessage(messages.downloadLumenApp)
+						? formatMessage(messages.downloadMalvoAppForOs, { os: osName })
+						: formatMessage(messages.downloadMalvoApp)
 				}}
 			</h1>
 			<h2 class="main-subheader">
@@ -552,7 +552,7 @@ useSeoMeta({
 					<LinuxIcon v-if="os === 'Linux'" />
 					<WindowsIcon v-else-if="os === 'Windows'" />
 					<AppleIcon v-else-if="os === 'Mac'" />
-					{{ formatMessage(messages.downloadLumenAppButton) }}
+					{{ formatMessage(messages.downloadMalvoAppButton) }}
 				</Button>
 				<Button type="outlined" size="xl" @click="scrollToSection">
 					<ArrowDownIcon />
@@ -708,7 +708,7 @@ useSeoMeta({
 									</div>
 								</div>
 							</div>
-							<div class="cell important">{{ formatMessage(messages.LumenApp) }}</div>
+							<div class="cell important">{{ formatMessage(messages.MalvoApp) }}</div>
 							<div class="cell important">{{ formatMessage(messages.small) }}</div>
 							<div class="cell important">{{ formatMessage(messages.lessThan150MB) }}</div>
 						</div>
@@ -1048,7 +1048,7 @@ useSeoMeta({
 			<div class="section-badge">{{ formatMessage(messages.downloadOptions) }}</div>
 			<div class="section-subheader">
 				<div class="section-subheader-title">
-					{{ formatMessage(messages.downloadLumenAppBeta) }}
+					{{ formatMessage(messages.downloadMalvoAppBeta) }}
 				</div>
 				<div class="section-subheader-description">
 					{{ formatMessage(messages.downloadDescription) }}
@@ -1128,7 +1128,7 @@ useSeoMeta({
 						</div>
 					</div>
 					<div class="description apple">
-						<a href="https://flathub.org/en/apps/com.Lumen.LumenApp" target="_blank">
+						<a href="https://flathub.org/en/apps/com.Lumen.MalvoApp" target="_blank">
 							<FlathubIcon />
 							<span>{{ formatMessage(messages.getItOnFlathub) }}</span>
 						</a>

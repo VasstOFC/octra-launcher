@@ -228,7 +228,7 @@
     "message": "更新"
   },
   "analytics.download-source.app": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "analytics.download-source.website": {
     "message": "Lumen 網站"
@@ -417,7 +417,7 @@
     "message": "下載量"
   },
   "analytics.stat.monetization-banner.body": {
-    "message": "只有透過 Lumen 產生的瀏覽量與下載量才會計入營利，且必須通過防詐欺篩選機制。此外，透過 Lumen App 下載時，使用者也必須處於登入狀態。由於所有專案中可營利的下載比例大致相同，因此即使計入所有下載量，你的收益也不會產生顯著變化。"
+    "message": "只有透過 Lumen 產生的瀏覽量與下載量才會計入營利，且必須通過防詐欺篩選機制。此外，透過 Malvo App 下載時，使用者也必須處於登入狀態。由於所有專案中可營利的下載比例大致相同，因此即使計入所有下載量，你的收益也不會產生顯著變化。"
   },
   "analytics.stat.monetization-banner.learn-more": {
     "message": "了解更多"
@@ -564,7 +564,7 @@
     "message": "Linux"
   },
   "app-marketing.download.linux-disclaimer": {
-    "message": "Lumen App 的 Linux 版本在特定系統與設定上<issues-link>已知存在問題</issues-link>。若 Lumen App 在你的系統上執行不穩定，我們建議你嘗試使用 <prism-link>Prism Launcher</prism-link> 等其他應用程式，以輕鬆安裝 Lumen 的內容。"
+    "message": "Malvo App 的 Linux 版本在特定系統與設定上<issues-link>已知存在問題</issues-link>。若 Malvo App 在你的系統上執行不穩定，我們建議你嘗試使用 <prism-link>Prism Launcher</prism-link> 等其他應用程式，以輕鬆安裝 Lumen 的內容。"
   },
   "app-marketing.download.mac": {
     "message": "Mac"
@@ -573,10 +573,10 @@
     "message": "下載選項"
   },
   "app-marketing.download.terms": {
-    "message": "下載 Lumen App，即表示您同意我們的《<terms-link>使用條款</terms-link>》及《<privacy-link>隱私權政策</privacy-link>》。"
+    "message": "下載 Malvo App，即表示您同意我們的《<terms-link>使用條款</terms-link>》及《<privacy-link>隱私權政策</privacy-link>》。"
   },
   "app-marketing.download.title": {
-    "message": "下載 Lumen App（Beta 版）"
+    "message": "下載 Malvo App（Beta 版）"
   },
   "app-marketing.download.windows": {
     "message": "Windows"
@@ -588,7 +588,7 @@
     "message": "追蹤專案"
   },
   "app-marketing.features.importing.description": {
-    "message": "從你之前使用的啟動器匯入所有喜愛的設定檔，幾秒鐘內即可輕鬆上手 Lumen App！"
+    "message": "從你之前使用的啟動器匯入所有喜愛的設定檔，幾秒鐘內即可輕鬆上手 Malvo App！"
   },
   "app-marketing.features.importing.gdlauncher-alt": {
     "message": "GDLauncher"
@@ -630,7 +630,7 @@
     "message": "離線模式"
   },
   "app-marketing.features.open-source.description": {
-    "message": "Lumen App 完全開源。你可以在我們的 <github-link>GitHub</github-link> 上查看原始碼！"
+    "message": "Malvo App 完全開源。你可以在我們的 <github-link>GitHub</github-link> 上查看原始碼！"
   },
   "app-marketing.features.open-source.title": {
     "message": "開放原始碼"
@@ -642,7 +642,7 @@
     "message": "% CPU"
   },
   "app-marketing.features.performance.description": {
-    "message": "Lumen App 的效能優於許多主流的模組管理員，且僅使用 150 MB 記憶體！"
+    "message": "Malvo App 的效能優於許多主流的模組管理員，且僅使用 150 MB 記憶體！"
   },
   "app-marketing.features.performance.discord": {
     "message": "Discord"
@@ -663,7 +663,7 @@
     "message": "< 150 MB"
   },
   "app-marketing.features.performance.Lumen-app": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "app-marketing.features.performance.one-billion-percent": {
     "message": "10 億 %"
@@ -681,7 +681,7 @@
     "message": "高效能"
   },
   "app-marketing.features.play.description": {
-    "message": "使用 Lumen App 下載並遊玩你喜愛的模組和模組包。"
+    "message": "使用 Malvo App 下載並遊玩你喜愛的模組和模組包。"
   },
   "app-marketing.features.play.title": {
     "message": "遊玩你喜愛的模組"
@@ -702,7 +702,7 @@
     "message": "前所未有的"
   },
   "app-marketing.features.website.description": {
-    "message": "Lumen App 已與網站完全整合，你可透過應用程式存取所有喜愛的專案！"
+    "message": "Malvo App 已與網站完全整合，你可透過應用程式存取所有喜愛的專案！"
   },
   "app-marketing.features.website.title": {
     "message": "網站整合"
@@ -711,19 +711,19 @@
     "message": "啟動器體驗"
   },
   "app-marketing.hero.app-screenshot-alt": {
-    "message": "Lumen App 的螢幕擷取畫面，顯示已開啟 Cobblemon 實例的「內容」頁面。"
+    "message": "Malvo App 的螢幕擷取畫面，顯示已開啟 Cobblemon 實例的「內容」頁面。"
   },
   "app-marketing.hero.description": {
-    "message": "Lumen App 是一款獨特的開源啟動器，它讓你可以輕鬆遊玩並保持你喜愛模組的最新狀態，所有功能都整合在一個簡潔小巧的應用程式中。"
+    "message": "Malvo App 是一款獨特的開源啟動器，它讓你可以輕鬆遊玩並保持你喜愛模組的最新狀態，所有功能都整合在一個簡潔小巧的應用程式中。"
   },
   "app-marketing.hero.download-button": {
-    "message": "下載 Lumen App"
+    "message": "下載 Malvo App"
   },
   "app-marketing.hero.download-Lumen-app": {
-    "message": "下載 Lumen App"
+    "message": "下載 Malvo App"
   },
   "app-marketing.hero.download-Lumen-app-for-os": {
-    "message": "下載適用於 {os} 的 Lumen App"
+    "message": "下載適用於 {os} 的 Malvo App"
   },
   "app-marketing.hero.minecraft-screenshot-alt": {
     "message": "Cobblemon 實例主選單的螢幕擷取畫面。"
@@ -2592,7 +2592,7 @@
     "message": "一個簡化的 Minecraft 視窗圖片，其中 Mojang Studios 標誌採用 Lumen 綠色。"
   },
   "landing.launcher.Lumen-app-label": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "landing.launcher.prism-launcher-label": {
     "message": "Prism Launcher"
@@ -2808,7 +2808,7 @@
     "message": "產品"
   },
   "layout.footer.products.app": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "layout.footer.products.plus": {
     "message": "Lumen+"
@@ -2874,7 +2874,7 @@
     "message": "探索"
   },
   "layout.nav.get-Lumen-app": {
-    "message": "取得 Lumen App"
+    "message": "取得 Malvo App"
   },
   "layout.nav.home": {
     "message": "首頁"
@@ -2883,7 +2883,7 @@
     "message": "託管伺服器"
   },
   "layout.nav.Lumen-app": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "layout.nav.Lumen-home-page": {
     "message": "Lumen 首頁"
@@ -2928,19 +2928,19 @@
     "message": "當共用內容變更時及時更新"
   },
   "modal.shared-instance.open-in-app.get-app": {
-    "message": "取得 Lumen App"
+    "message": "取得 Malvo App"
   },
   "modal.shared-instance.open-in-app.managed-by": {
     "message": "管理者："
   },
   "modal.shared-instance.open-in-app.opening-automatically": {
-    "message": "Lumen App 將自動開啟..."
+    "message": "Malvo App 將自動開啟..."
   },
   "modal.shared-instance.open-in-app.title": {
-    "message": "正在開啟 Lumen App"
+    "message": "正在開啟 Malvo App"
   },
   "modal.shared-instance.open-in-app.why-use": {
-    "message": "為何使用 Lumen App"
+    "message": "為何使用 Malvo App"
   },
   "moderation.exclude-technical-review": {
     "message": "排除技術審查"
@@ -3585,13 +3585,13 @@
     "message": "{title} 不支援 {platform} 的 {gameVersion}"
   },
   "project.download.install-with-app": {
-    "message": "使用 Lumen App 安裝"
+    "message": "使用 Malvo App 安裝"
   },
   "project.download.manually": {
     "message": "手動下載"
   },
   "project.download.no-app": {
-    "message": "還沒有 Lumen App 嗎？"
+    "message": "還沒有 Malvo App 嗎？"
   },
   "project.download.no-game-versions-found": {
     "message": "找不到遊戲版本"
@@ -5103,7 +5103,7 @@
     "message": "年"
   },
   "settings.billing.midas.benefits.ad-free": {
-    "message": "在 Lumen.com 與 Lumen App 上享受無廣告的瀏覽體驗"
+    "message": "在 Lumen.com 與 Malvo App 上享受無廣告的瀏覽體驗"
   },
   "settings.billing.midas.benefits.badge": {
     "message": "在你的個人檔案顯示 Lumen+ 徽章"

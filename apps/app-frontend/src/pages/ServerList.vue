@@ -299,7 +299,7 @@ const sharing = ref(false)
 const pendingDeleteShared = ref<SharedServerRow | null>(null)
 
 const sessionQuery = useQuery({
-	queryKey: ['Lumen', 'account-session'],
+	queryKey: ['Malvo', 'account-session'],
 	queryFn: () => LumenAccountSession(),
 	staleTime: 30_000,
 })
@@ -313,7 +313,7 @@ const communityQuery = useQuery({
 })
 
 const sharedServersQuery = useQuery({
-	queryKey: computed(() => ['Lumen', 'shared-servers', sessionQuery.data.value?.username ?? null]),
+	queryKey: computed(() => ['Malvo', 'shared-servers', sessionQuery.data.value?.username ?? null]),
 	queryFn: () => LumenSharedServersList(),
 	enabled: computed(() => !!sessionQuery.data.value),
 	refetchInterval: 20_000,
@@ -533,7 +533,7 @@ async function shareServer(name: string, address: string) {
 	sharing.value = true
 	try {
 		await LumenSharedServersAdd(trimmedName, trimmedAddress)
-		await queryClient.invalidateQueries({ queryKey: ['Lumen', 'shared-servers'] })
+		await queryClient.invalidateQueries({ queryKey: ['Malvo', 'shared-servers'] })
 		addNotification({
 			title: formatMessage(messages.sharedAdded),
 			text: trimmedAddress,
@@ -568,7 +568,7 @@ async function confirmDeleteShared() {
 	joiningSavedKey.value = server.key
 	try {
 		await LumenSharedServersDelete(server.sharedId)
-		await queryClient.invalidateQueries({ queryKey: ['Lumen', 'shared-servers'] })
+		await queryClient.invalidateQueries({ queryKey: ['Malvo', 'shared-servers'] })
 		addNotification({
 			title: formatMessage(messages.savedDeleted),
 			text: server.name,

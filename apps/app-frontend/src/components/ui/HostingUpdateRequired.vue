@@ -15,11 +15,11 @@ const { formatMessage } = useVIntl()
 const messages = defineMessages({
 	title: {
 		id: 'app.hosting.update-required.title',
-		defaultMessage: 'Lumen App update required',
+		defaultMessage: 'Malvo App update required',
 	},
 	description: {
 		id: 'app.hosting.update-required.description',
-		defaultMessage: 'You need to update to use Lumen Hosting through the Lumen App',
+		defaultMessage: 'You need to update to use Lumen Hosting through the Malvo App',
 	},
 	downloadToUpdate: {
 		id: 'app.hosting.update-required.download',

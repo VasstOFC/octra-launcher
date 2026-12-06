@@ -111,7 +111,7 @@
     "message": "ディスプレイ"
   },
   "analytics.chart.controls.Lumen-events": {
-    "message": "Lumen"
+    "message": "Malvo"
   },
   "analytics.chart.controls.no-Lumen-events": {
     "message": "Lumenのイベントがありません。"
@@ -225,7 +225,7 @@
     "message": "更新"
   },
   "analytics.download-source.app": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "analytics.download-source.website": {
     "message": "Lumen Web"
@@ -561,7 +561,7 @@
     "message": "Linux"
   },
   "app-marketing.download.linux-disclaimer": {
-    "message": "Lumen AppのLinux版は、特定のシステムや構成において<issues-link>問題が発生することが確認されています</issues-link>。お使いのシステムでLumenアプリが不安定な場合は、Lumenコンテンツを簡単にインストールできる<prism-link>Prism Launcher</prism-link>などの他のランチャーをお試しください。"
+    "message": "Malvo AppのLinux版は、特定のシステムや構成において<issues-link>問題が発生することが確認されています</issues-link>。お使いのシステムでLumenアプリが不安定な場合は、Lumenコンテンツを簡単にインストールできる<prism-link>Prism Launcher</prism-link>などの他のランチャーをお試しください。"
   },
   "app-marketing.download.mac": {
     "message": "Mac"
@@ -570,10 +570,10 @@
     "message": "ダウンロードオプション"
   },
   "app-marketing.download.terms": {
-    "message": "Lumen Appをダウンロードすることで、<terms-link>利用規約</terms-link>および <privacy-link>プライバシーポリシー</privacy-link> に同意したとみなします。"
+    "message": "Malvo Appをダウンロードすることで、<terms-link>利用規約</terms-link>および <privacy-link>プライバシーポリシー</privacy-link> に同意したとみなします。"
   },
   "app-marketing.download.title": {
-    "message": "Lumen App (ベータ版) をダウンロードする"
+    "message": "Malvo App (ベータ版) をダウンロードする"
   },
   "app-marketing.download.windows": {
     "message": "Windows"
@@ -585,7 +585,7 @@
     "message": "プロジェクトをフォローする"
   },
   "app-marketing.features.importing.description": {
-    "message": "以前使用していたランチャーからお気に入りのプロファイルをすべてインポートし、Lumen Appをすぐに使い始めましょう！"
+    "message": "以前使用していたランチャーからお気に入りのプロファイルをすべてインポートし、Malvo Appをすぐに使い始めましょう！"
   },
   "app-marketing.features.importing.gdlauncher-alt": {
     "message": "GDLauncher"
@@ -639,7 +639,7 @@
     "message": "% CPU"
   },
   "app-marketing.features.performance.description": {
-    "message": "Lumen AppのRAM使用量は、わずか150MB。多くの主要なModマネージャーよりも効率的です！"
+    "message": "Malvo AppのRAM使用量は、わずか150MB。多くの主要なModマネージャーよりも効率的です！"
   },
   "app-marketing.features.performance.discord": {
     "message": "Discord"
@@ -660,7 +660,7 @@
     "message": "< 150 MB"
   },
   "app-marketing.features.performance.Lumen-app": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "app-marketing.features.performance.one-billion-percent": {
     "message": "10億%"
@@ -678,7 +678,7 @@
     "message": "効率的"
   },
   "app-marketing.features.play.description": {
-    "message": "Lumen Appを使用して、お気に入りのModとModパックをダウンロードしてプレイしましょう。"
+    "message": "Malvo Appを使用して、お気に入りのModとModパックをダウンロードしてプレイしましょう。"
   },
   "app-marketing.features.play.title": {
     "message": "お気に入りのModで遊ぶ"
@@ -699,7 +699,7 @@
     "message": "他のランチャーと異なる点"
   },
   "app-marketing.features.website.description": {
-    "message": "Lumen Appはウェブサイトと完全に統合されているため、あなたはすべてのお気に入りのプロジェクトにアプリからアクセスできます！"
+    "message": "Malvo Appはウェブサイトと完全に統合されているため、あなたはすべてのお気に入りのプロジェクトにアプリからアクセスできます！"
   },
   "app-marketing.features.website.title": {
     "message": "ウェブサイトとの統合"
@@ -708,19 +708,19 @@
     "message": "以前に使用したことある"
   },
   "app-marketing.hero.app-screenshot-alt": {
-    "message": "Lumen Appのスクリーンショット。Cobblemonインスタンスで「コンテンツ」ページが開かれている。"
+    "message": "Malvo Appのスクリーンショット。Cobblemonインスタンスで「コンテンツ」ページが開かれている。"
   },
   "app-marketing.hero.description": {
-    "message": "Lumen Appは、お気に入りのModで遊んだり、アップデートを簡単に管理できる、独自のオープンソースランチャーです。"
+    "message": "Malvo Appは、お気に入りのModで遊んだり、アップデートを簡単に管理できる、独自のオープンソースランチャーです。"
   },
   "app-marketing.hero.download-button": {
-    "message": "Lumen Appをダウンロードする"
+    "message": "Malvo Appをダウンロードする"
   },
   "app-marketing.hero.download-Lumen-app": {
-    "message": "Lumen Appをダウンロードする"
+    "message": "Malvo Appをダウンロードする"
   },
   "app-marketing.hero.download-Lumen-app-for-os": {
-    "message": "{os}向けのLumen Appをダウンロード"
+    "message": "{os}向けのMalvo Appをダウンロード"
   },
   "app-marketing.hero.minecraft-screenshot-alt": {
     "message": "Cobblemonインスタンスのメインメニューのスクリーンショット。"
@@ -2481,7 +2481,7 @@
     "message": "Minecraftのウィンドウを簡略化したイラスト。Mojang StudiosのロゴがLumenのブランドカラーである緑で描かれています。"
   },
   "landing.launcher.Lumen-app-label": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "landing.launcher.prism-launcher-label": {
     "message": "Prism Launcher"
@@ -2670,7 +2670,7 @@
     "message": "製品"
   },
   "layout.footer.products.app": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "layout.footer.products.plus": {
     "message": "Lumen+"
@@ -2730,7 +2730,7 @@
     "message": "探索"
   },
   "layout.nav.get-Lumen-app": {
-    "message": "Lumen Appを入手"
+    "message": "Malvo Appを入手"
   },
   "layout.nav.home": {
     "message": "ホーム"
@@ -2739,7 +2739,7 @@
     "message": "サーバーをホスト"
   },
   "layout.nav.Lumen-app": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "layout.nav.Lumen-home-page": {
     "message": "Lumenホームページ"
@@ -2769,13 +2769,13 @@
     "message": "Lumen+にアップグレード"
   },
   "modal.shared-instance.open-in-app.get-app": {
-    "message": "Lumen Appを取得"
+    "message": "Malvo Appを取得"
   },
   "modal.shared-instance.open-in-app.title": {
-    "message": "Lumen Appで開く"
+    "message": "Malvo Appで開く"
   },
   "modal.shared-instance.open-in-app.why-use": {
-    "message": "Lumen Appの良いところ"
+    "message": "Malvo Appの良いところ"
   },
   "moderation.moderate": {
     "message": "適度"
@@ -3237,7 +3237,7 @@
     "message": "{title}は{platform}の{gameVersion}に対応していません"
   },
   "project.download.no-app": {
-    "message": "Lumen Appをお持ちでないですか？"
+    "message": "Malvo Appをお持ちでないですか？"
   },
   "project.download.platform-unsupported-tooltip": {
     "message": "{title}は{gameVersion}の{platform}に対応していません"

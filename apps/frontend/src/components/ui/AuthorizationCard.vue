@@ -112,7 +112,7 @@ const descriptionId = computed(() => `app-description-${props.authorization.id}`
 const scopeListId = computed(() => `app-scope-list-${props.authorization.id}`)
 
 const unofficialTriggerWords = [
-	'Lumen',
+	'Malvo',
 	'mod rinth',
 	'rnodrinth',
 	'rinth',

@@ -521,7 +521,7 @@ function modpackEntityFromMetadata(
 	if (!spec) return null
 
 	const platform = stringField(spec, 'platform')
-	if (platform === 'Lumen') {
+	if (platform === 'Malvo') {
 		const projectId = stringField(spec, 'project_id')
 		const versionId = stringField(spec, 'version_id')
 		if (!projectId && !versionId) return null
@@ -532,7 +532,7 @@ function modpackEntityFromMetadata(
 		const label = project?.title || (projectId ? shortId(projectId) : versionLabel)
 
 		return {
-			id: projectId || versionId || 'Lumen',
+			id: projectId || versionId || 'Malvo',
 			label: label || 'Lumen modpack',
 			secondaryLabel: versionLabel,
 			icon: PackageIcon,

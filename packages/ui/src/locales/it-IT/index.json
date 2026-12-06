@@ -2808,16 +2808,16 @@
     "defaultMessage": "Mantieni i file aggiornati coi server"
   },
   "modal.open-in-app.get-app": {
-    "defaultMessage": "Scarica Lumen App"
+    "defaultMessage": "Scarica Malvo App"
   },
   "modal.open-in-app.opening-automatically": {
-    "defaultMessage": "Lumen App si aprirà automaticamente..."
+    "defaultMessage": "Malvo App si aprirà automaticamente..."
   },
   "modal.open-in-app.title": {
-    "defaultMessage": "Aprendo Lumen App"
+    "defaultMessage": "Aprendo Malvo App"
   },
   "modal.open-in-app.why-use": {
-    "defaultMessage": "Perché usare Lumen App"
+    "defaultMessage": "Perché usare Malvo App"
   },
   "notification.error.title": {
     "defaultMessage": "Si è verificato un errore"
@@ -5064,7 +5064,7 @@
     "defaultMessage": "Nuovo server"
   },
   "servers.list-empty.no-servers-description": {
-    "defaultMessage": "Crea un server, con o senza mod, e invita chi vuoi tramite la Lumen App."
+    "defaultMessage": "Crea un server, con o senza mod, e invita chi vuoi tramite la Malvo App."
   },
   "servers.list-empty.one-click-mod-installs-description": {
     "defaultMessage": "Scegli le tue mod preferite, al resto ci pensiamo noi."
@@ -5073,7 +5073,7 @@
     "defaultMessage": "Installa mod con un clic"
   },
   "servers.list-empty.play-with-friends-description": {
-    "defaultMessage": "Invita i tuoi amici a giocare con un semplice clic tramite la Lumen App."
+    "defaultMessage": "Invita i tuoi amici a giocare con un semplice clic tramite la Malvo App."
   },
   "servers.list-empty.play-with-friends-title": {
     "defaultMessage": "Gioca con chiunque"
@@ -5607,7 +5607,7 @@
     "defaultMessage": "Scuro"
   },
   "settings.display.theme.description": {
-    "defaultMessage": "Scegli il tema che Lumen App userà."
+    "defaultMessage": "Scegli il tema che Malvo App userà."
   },
   "settings.display.theme.light": {
     "defaultMessage": "Chiaro"

@@ -9,7 +9,7 @@ use zip::ZipArchive;
 
 use super::{APP_DISPLAY_NAME, APP_EXECUTABLE, INSTALLER_EXECUTABLE, InstallProgress};
 
-const REGISTRY_KEY: &str = "LumenApp";
+const REGISTRY_KEY: &str = "MalvoApp";
 
 #[derive(Debug, Clone)]
 pub struct InstallOptions {
@@ -40,7 +40,7 @@ pub fn default_install_dir() -> PathBuf {
 				.join("AppData/Local/Programs")
 				.join(APP_DISPLAY_NAME)
 		})
-		.unwrap_or_else(|| PathBuf::from(r"C:\Lumen App"))
+		.unwrap_or_else(|| PathBuf::from(r"C:\Malvo App"))
 }
 
 pub async fn run_install(app: &AppHandle, options: InstallOptions) -> Result<(), InstallError> {
@@ -197,7 +197,7 @@ fn resolve_payload(app: &AppHandle) -> Result<PathBuf, InstallError> {
 	}
 
 	Err(InstallError::PayloadMissing(
-		"brak paczki instalacyjnej (app.zip). Zbuduj najpierw Lumen App.".into(),
+		"brak paczki instalacyjnej (app.zip). Zbuduj najpierw Malvo App.".into(),
 	))
 }
 
@@ -325,7 +325,7 @@ fn register_uninstall(install_dir: &Path) -> Result<(), InstallError> {
 		)?;
 		key.set_value("InstallLocation", &install_dir.to_string_lossy().to_string())?;
 		key.set_value("DisplayIcon", &app_exe.to_string_lossy().to_string())?;
-		key.set_value("Publisher", &"Lumen")?;
+		key.set_value("Publisher", &"Malvo")?;
 
 		// Kierujemy przyszłe instalacje NSIS (w tym silent update'y z updatera)
 		// do tego samego katalogu, żeby update podmieniał działającą aplikację.
@@ -359,7 +359,7 @@ fn remove_uninstall_registry() -> Result<(), InstallError> {
 /// a identyfikator to "OctraApp" (bez kropki), więc MANUFACTURER = "OctraApp".
 /// Zmiana identyfikatora lub ustawienie bundle.publisher wymaga aktualizacji tej stałej!
 #[cfg(windows)]
-const NSIS_RESTORE_KEY: &str = r"Software\OctraApp\Lumen App";
+const NSIS_RESTORE_KEY: &str = r"Software\OctraApp\Malvo App";
 
 /// Zapisuje katalog instalacji tak, żeby przyszłe instalacje NSIS
 /// (w tym silent update'y z wbudowanego updatera) trafiały w to samo miejsce.
@@ -416,7 +416,7 @@ fn kill_running_apps() -> Result<(), InstallError> {
 	#[cfg(windows)]
 	{
 		for process in [
-			"Lumen App.exe",
+			"Malvo App.exe",
 			"Octra App.exe",
 			"Octra Launcher.exe",
 			"octra-launcher.exe",

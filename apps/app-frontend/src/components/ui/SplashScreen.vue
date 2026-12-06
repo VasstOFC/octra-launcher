@@ -8,7 +8,7 @@
 				<div class="logo-glow">
 					<LumenMark animate class="app-logo" />
 				</div>
-				<p class="app-title">Lumen App</p>
+				<p class="app-title">Malvo App</p>
 				<p class="app-tagline font-minecraft">{{ formatMessage(messages.tagline) }}</p>
 				<div class="progress-wrapper">
 					<ProgressBar class="loading-bar" :progress="Math.min(loadingProgress, 100)" />

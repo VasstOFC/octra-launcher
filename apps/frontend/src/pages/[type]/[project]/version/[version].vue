@@ -1212,7 +1212,7 @@ const gradleSnippet = computed(
     exclusiveContent {
         forRepository {
             maven {
-                name = "Lumen"
+                name = "Malvo"
                 url = "https://api.modrinth.com/maven"
             }
         }

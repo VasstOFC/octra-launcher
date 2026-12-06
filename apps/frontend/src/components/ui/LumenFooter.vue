@@ -150,7 +150,7 @@ const footerLinks: {
 			},
 			{
 				href: '/app',
-				label: defineMessage({ id: 'layout.footer.products.app', defaultMessage: 'Lumen App' }),
+				label: defineMessage({ id: 'layout.footer.products.app', defaultMessage: 'Malvo App' }),
 			},
 			{
 				href: '/hosting',
@@ -275,7 +275,7 @@ function developerModeIncrement() {
 						<Button
 							type="quiet"
 							interaction="none"
-							aria-label="Lumen"
+							aria-label="Malvo"
 							class="!h-auto !p-0"
 							@click="developerModeIncrement()"
 						>

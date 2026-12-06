@@ -254,7 +254,7 @@ const modpack = computed(() => addonsQuery.data.value?.modpack ?? null)
 
 const modpackProjectId = computed(() => {
 	const spec = modpack.value?.spec
-	return spec?.platform === 'Lumen' ? spec.project_id : null
+	return spec?.platform === 'Malvo' ? spec.project_id : null
 })
 
 const modpackVersionsQuery = useQuery({
@@ -727,7 +727,7 @@ provideInstallationSettings({
 			}
 			return
 		}
-		if (modpack.value.spec.platform !== 'Lumen') return
+		if (modpack.value.spec.platform !== 'Malvo') return
 		debug(
 			'reinstallModpack: called, project:',
 			modpack.value.spec.project_id,
@@ -745,7 +745,7 @@ provideInstallationSettings({
 			await client.archon.content_v1.installContent(serverId, worldId.value!, {
 				content_variant: 'modpack',
 				spec: {
-					platform: 'Lumen',
+					platform: 'Malvo',
 					project_id: modpack.value.spec.project_id,
 					version_id: modpack.value.spec.version_id,
 				},
@@ -858,7 +858,7 @@ provideInstallationSettings({
 			await client.archon.content_v1.installContent(serverId, worldId.value!, {
 				content_variant: 'modpack',
 				spec: {
-					platform: 'Lumen',
+					platform: 'Malvo',
 					project_id: modpackProjectId.value,
 					version_id: version.id,
 				},
@@ -878,7 +878,7 @@ provideInstallationSettings({
 
 	updaterModalProps: computed(() => ({
 		isApp: serverSettings.isApp.value,
-		currentVersionId: modpack.value?.spec.platform === 'Lumen' ? modpack.value.spec.version_id : '',
+		currentVersionId: modpack.value?.spec.platform === 'Malvo' ? modpack.value.spec.version_id : '',
 		projectIconUrl: modpack.value?.icon_url ?? undefined,
 		projectName:
 			modpack.value?.title ?? modpackProjectId.value ?? formatMessage(commonMessages.modpackLabel),
@@ -888,7 +888,7 @@ provideInstallationSettings({
 
 	isServer: true,
 	isApp: serverSettings.isApp.value,
-	showModpackVersionActions: computed(() => modpack.value?.spec.platform === 'Lumen'),
+	showModpackVersionActions: computed(() => modpack.value?.spec.platform === 'Malvo'),
 	isLocalFile: computed(() => modpack.value?.spec.platform === 'local_file'),
 
 	lockPlatform: false,

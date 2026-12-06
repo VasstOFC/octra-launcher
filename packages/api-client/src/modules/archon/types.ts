@@ -369,7 +369,7 @@ export namespace Archon {
 				| 'vanilla'
 
 			export type ModpackSpecLumen = {
-				platform: 'Lumen'
+				platform: 'Malvo'
 				project_id: string
 				version_id: string
 			}

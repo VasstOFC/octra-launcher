@@ -25,7 +25,7 @@ const APP_TITLE_BAR_HEIGHT: f32 = 48.0;
 pub(super) const OCCLUDED_AREA_THRESHOLD: f64 = 0.5;
 
 fn should_show_ads_webview(state: &AdsState) -> bool {
-    // Lumen App does not serve ads.
+    // Malvo App does not serve ads.
     let _ = state;
     false
 }
@@ -36,7 +36,7 @@ const ADS_USER_AGENT: &str = concat!(
     "(KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 ",
     "ModrinthApp/",
     env!("CARGO_PKG_VERSION"),
-    " (Modrinth App)",
+    " (Malvo App)",
 );
 
 fn emit_ads_consent_required(required: bool) {
@@ -54,14 +54,14 @@ fn ads_user_agent_override_params() -> String {
             "brands": [
                 { "brand": "Chromium", "version": "128" },
                 { "brand": "Google Chrome", "version": "128" },
-                { "brand": "Modrinth App", "version": env!("CARGO_PKG_VERSION") },
+                { "brand": "Malvo App", "version": env!("CARGO_PKG_VERSION") },
                 { "brand": "Not=A?Brand", "version": "99" },
             ],
             "fullVersion": "128.0.0.0",
             "fullVersionList": [
                 { "brand": "Chromium", "version": "128.0.0.0" },
                 { "brand": "Google Chrome", "version": "128.0.0.0" },
-                { "brand": "Modrinth App", "version": env!("CARGO_PKG_VERSION") },
+                { "brand": "Malvo App", "version": env!("CARGO_PKG_VERSION") },
                 { "brand": "Not=A?Brand", "version": "99.0.0.0" },
             ],
             "platform": "Windows",

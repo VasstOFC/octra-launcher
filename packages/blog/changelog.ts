@@ -111,12 +111,12 @@ const VERSIONS: VersionEntry[] = [
 
 ## Changed
 - Improved the consistency of filter dropdowns on the Versions and Changelog pages.
-- When signing into Lumen App, you're now given the choice of which account you'd like to sign into.
+- When signing into Malvo App, you're now given the choice of which account you'd like to sign into.
 - When you get a "You don't have access to this page" error, you are given the option to switch to another account.
 - Theme changes now happen instantly, disabling any funky transitions while it happens.
 - Renamed "Source jar" to "Sources jar" and "Javadoc jar" to "Javadocs jar"
 - Changed the icons for publish options to include a plus on them.
-- Redesigned the gallery image viewer to match what we have in Lumen App for screenshots.
+- Redesigned the gallery image viewer to match what we have in Malvo App for screenshots.
 - Opening an image in a new tab will now open the raw image.
 - Collections by non-creators are no longer indexed.
 - Changed Settings page favicons to have a Settings cog icon in the corner.
@@ -154,7 +154,7 @@ const VERSIONS: VersionEntry[] = [
 - Enabled friend request controls in Social settings - you can now limit who can send you friend requests on Lumen.
 - Enabled shared instance invite controls in Social settings, letting you limit who can send you shared instance invites.
 - Enabled Lumen Hosting access invite controls in Social settings - you can now limit who can invite you to manage a Lumen Hosting server.
-- Added a new option to sync your behaviour & appearance settings across Lumen App sessions on multiple devices.
+- Added a new option to sync your behaviour & appearance settings across Malvo App sessions on multiple devices.
 - Added language coverage to the Language settings page.
 
 ## Changed
@@ -360,7 +360,7 @@ const VERSIONS: VersionEntry[] = [
 - Common config file formats and RPO files are now hidden from the external modpack file warning modal.
 - Updated text in unknown file warning.
 - When viewing an instance's content in the app, content updates will now be checked immediately, rather than waiting for cache to be invalidated. It may take up to 10 minutes for updates to be shown in the content tab.
-- Updated translations. Want to help translate Lumen App? [Click here](https://translate.Lumen.com)
+- Updated translations. Want to help translate Malvo App? [Click here](https://translate.Lumen.com)
 
 ## Fixed
 - Fixed issue with animated GIFs sometimes not working in project page descriptions.
@@ -494,7 +494,7 @@ const VERSIONS: VersionEntry[] = [
 ## Changed
 
 - More than three instances now show up in the left sidebar's quick instance selection area for larger window sizes.
-- Updated Lumen App logo to just use the standard Lumen logo to save space.
+- Updated Malvo App logo to just use the standard Lumen logo to save space.
 - Updated the design of the back/forward buttons.
 - Limited shared instances to 50 users.
 - Changed the expiry date picker in the shared instance invite edit modal to be a dropdown of common dates, rather than a complicated date picker. You can still use the fine-grained date picker by choosing "Custom"
@@ -503,7 +503,7 @@ const VERSIONS: VersionEntry[] = [
 - Moved out behavioural settings into it's own subpage, rather than being in Appearance settings.
 - Updated "Advanced" toggle filter design to be the same as the other filters, just with only an exclude button as the primary action.
 - Re-aligned the traffic light buttons on macOS with the top bar.
-- Updated translations. Want to help translate the Lumen App? [Click here](https://translate.Lumen.com)
+- Updated translations. Want to help translate the Malvo App? [Click here](https://translate.Lumen.com)
 - **Lumen Hosting:** Updated translations. Want to help translate Lumen Hosting? [Click here](https://translate.Lumen.com)
 
 ## Fixed
@@ -910,8 +910,8 @@ const VERSIONS: VersionEntry[] = [
 ## Fixed
 - Fixed an issue where sometimes the app would desynchronise from the file system when disabling, enabling or removing mods from the Content tab.
 - Fixed issue where server pinging in the Worlds tab of the instance page would be stuck in a loading state for too long.
-- Fixed the Logs page in Lumen App overflowing past the window instead of keeping the console contained.
-- Fixed the Lumen Hosting server panel in Lumen App overflowing past the window instead of keeping the console contained.
+- Fixed the Logs page in Malvo App overflowing past the window instead of keeping the console contained.
+- Fixed the Lumen Hosting server panel in Malvo App overflowing past the window instead of keeping the console contained.
 - Fixed issue where sometimes disabling linked modpack content would not work. Thanks [@creeperkatze](@creeperkatze)!
 - Fixed issue where unlinking a locally imported mrpack from an instance causes the content to never show up in the content list.`,
 	},
@@ -942,7 +942,7 @@ const VERSIONS: VersionEntry[] = [
 - Added the ability to create desktop shortcuts for your instances.
 
 ## Changed
-- Instance installs in the Lumen App now show detailed progress for preparing Java, downloading modpack files, downloading content, extracting overrides, and downloading Minecraft.
+- Instance installs in the Malvo App now show detailed progress for preparing Java, downloading modpack files, downloading content, extracting overrides, and downloading Minecraft.
 - Java, modpack, content, overrides and Minecraft downloads/extracting now show downloaded/extracted and total size.
 - The Content tab’s "Update all" action now shows live progress while resolving versions, downloading projects, and finishing updates.
 - Changed the visual style of the Delete server/Delete world modal on the Worlds tab of instances to match the Content tab's modals.
@@ -1069,7 +1069,7 @@ const VERSIONS: VersionEntry[] = [
 - Fixed rate limit issue when adding a skin in the skin selector.
 - Fixed issue with the Skin selector appearing in a broken state when the Minecraft api is unavailable. Now it appears in a read only state, showing the last selected skin or the default skin if it is unable to determine the last selected skin.
 - Fixed issue where skins which had translucency in the outer layer did not correctly render.
-- Fixed issue in Skin selector where the Edit button was not available on skins included within Lumen App - meaning you could not change the cape of the skin without first applying it.
+- Fixed issue in Skin selector where the Edit button was not available on skins included within Malvo App - meaning you could not change the cape of the skin without first applying it.
 - Fixed loading state incorrectly showing briefly in the Skins selector when a saved skin is deleted.`,
 	},
 	{
@@ -1163,7 +1163,7 @@ const VERSIONS: VersionEntry[] = [
 - Updated translations
 
 ## Fixed
-- Fixed importing large .mrpack files in Lumen App causing OS freezing or crashing.
+- Fixed importing large .mrpack files in Malvo App causing OS freezing or crashing.
 - Fixed the content update modal in the Content tab of instances hiding available updates in some cases.
 - Fixed copying full paths from the Files tab using mixed path separators on Windows.`,
 	},
@@ -1203,9 +1203,9 @@ const VERSIONS: VersionEntry[] = [
 		product: 'app',
 		version: '0.14.1',
 		body: `## Added
-- Pride Fundraiser 2026 banner in the Lumen App sidebar with donation progress, supporter count, days remaining, and a donation link.
-- Lumen Pride Fundraiser supporters can now access exclusive Mr. Pack Pride skins in the Lumen App Skin selector.
-- Mr. Pack is now available as a default skin in the Lumen App Skin selector.
+- Pride Fundraiser 2026 banner in the Malvo App sidebar with donation progress, supporter count, days remaining, and a donation link.
+- Lumen Pride Fundraiser supporters can now access exclusive Mr. Pack Pride skins in the Malvo App Skin selector.
+- Mr. Pack is now available as a default skin in the Malvo App Skin selector.
 
 ## Changed
 - Updated tooltips from pure black backgrounds to a style consistent with other popovers.
@@ -1275,12 +1275,12 @@ const VERSIONS: VersionEntry[] = [
 - Changed cape selection so each saved skin controls its own cape instead of using a separate default cape.
 - Moved cape selection into the Edit skin modal, with a \`None\` option for saving skins without capes.
 - Updated skin previews for more consistent framing across the Skin selector, skin editor, and skin cards.
-- Skin and cape changes made outside Lumen App are now reflected when the Skin selector refreshes or on app launch safely.
+- Skin and cape changes made outside Malvo App are now reflected when the Skin selector refreshes or on app launch safely.
 - Images from \`user-images.githubusercontent.com\` are no longer proxied.
 
 ## Fixed
 - Fixed duplicate saved skin cards appearing when the same texture was saved with different arm or cape settings.
-- Fixed skins equipped outside Lumen App disappearing from the Skin selector after switching to another skin.
+- Fixed skins equipped outside Malvo App disappearing from the Skin selector after switching to another skin.
 - Fixed skin selection hanging when a skin texture download stopped responding.
 - Fixed the hide nametag setting not updating the Skin selector preview until the page refreshed.`,
 	},
@@ -1324,7 +1324,7 @@ const VERSIONS: VersionEntry[] = [
 		product: 'app',
 		version: '0.13.22',
 		body: `## Added
-- Added log spam detection and line compacting logic to prevent Lumen App from crashing when viewing large log files.
+- Added log spam detection and line compacting logic to prevent Malvo App from crashing when viewing large log files.
 
 ## Changed
 - Increased the default memory for instances from 2GB to 4GB (depending on your system memory).
@@ -1557,7 +1557,7 @@ const VERSIONS: VersionEntry[] = [
 		date: `2026-05-08T02:24:09+00:00`,
 		product: 'hosting',
 		body: `## Fixed
-- Fixed failed \`mrpack\` uploads when uploading via the Lumen App.
+- Fixed failed \`mrpack\` uploads when uploading via the Malvo App.
 - Fixed support bubble being broken when the console is in full screen/expand mode.`,
 	},
 	{
@@ -1666,7 +1666,7 @@ const VERSIONS: VersionEntry[] = [
 		date: `2026-04-27T19:59:24+00:00`,
 		product: 'app',
 		version: '0.13.6',
-		body: `*Note: Lumen App v0.13.5's release has been skipped - it's changes have been bundled into 0.13.6.*
+		body: `*Note: Malvo App v0.13.5's release has been skipped - it's changes have been bundled into 0.13.6.*
 ## Changed
 - Renamed the Browse page filter from "Hide installed content/added servers" to "Hide already installed content/added servers".
 - Content installed and servers added from an instance now stay visible on the Browse page until the search query or filters change.
@@ -1770,7 +1770,7 @@ const VERSIONS: VersionEntry[] = [
 
 ## Fixed
 - Fixed slow tab switching in the server panel.
-- Fixed slow loading of the "Manage servers" page in the Lumen App and slow interactions with it on the website.`,
+- Fixed slow loading of the "Manage servers" page in the Malvo App and slow interactions with it on the website.`,
 	},
 	{
 		date: `2026-04-18T19:00:59+00:00`,
@@ -1792,12 +1792,12 @@ const VERSIONS: VersionEntry[] = [
 ## Changed
 - Console search highlighting is clearer and more accurate.
 - When memory is shown as bytes, the max RAM is now displayed alongside it.
-- Consolidated spacing between server and instance pages in the Lumen App.
+- Consolidated spacing between server and instance pages in the Malvo App.
 - Moved the "Kill server" action into a dropdown under the "Restart" button.
 
 ## Fixed
-- The support bubble is now available on hosting pages in the Lumen App.
-- Paper and Purpur build versions can be selected when resetting a server in the Lumen App.
+- The support bubble is now available on hosting pages in the Malvo App.
+- Paper and Purpur build versions can be selected when resetting a server in the Malvo App.
 - Server CPU and memory graphs no longer freeze on the last value after a hard crash or out-of-memory kill.`,
 	},
 	{
@@ -1894,7 +1894,7 @@ const VERSIONS: VersionEntry[] = [
 ## Changed
 - When updating your game version in the platform settings, incompatible mods are now disabled instead of removed.
 - Better UI for installed custom modpack files.
-- Redesigned the server panel header — loader, game version, server address, uptime, and linked project are now shown as clean inline stats with the project icon and a link to the project page, matching instances in the Lumen App.
+- Redesigned the server panel header — loader, game version, server address, uptime, and linked project are now shown as clean inline stats with the project icon and a link to the project page, matching instances in the Malvo App.
 - Rebuilt the Files tab with right-click context menus, keyboard shortcuts, drag-and-drop, improved modals for moving items and extracting archives, undo/redo for file moves and renames, and smoother scrolling for large directories, now aligned with the Content tab design.
 - Cleaned up backup progress indicators to be more compact.
 
@@ -1992,7 +1992,7 @@ const VERSIONS: VersionEntry[] = [
 		date: `2026-03-17T12:15:00-08:00`,
 		product: 'hosting',
 		body: `## [Content Management Overhaul](/news/article/content-management-overhaul)
-- We've overhauled the Content tab and improved parity with Lumen App. Check out our [blog post](/news/article/content-management-overhaul) to learn more.`,
+- We've overhauled the Content tab and improved parity with Malvo App. Check out our [blog post](/news/article/content-management-overhaul) to learn more.`,
 	},
 	{
 		date: `2026-03-13T00:15:00-00:00`,
@@ -2231,7 +2231,7 @@ const VERSIONS: VersionEntry[] = [
 		version: '0.10.27',
 		body: `## Improvements
 - Fixed installing content from Discover refusing to create NeoForge instances.
-- Added circuit-breaker logic to prevent Lumen App from spamming API requests during downtime.`,
+- Added circuit-breaker logic to prevent Malvo App from spamming API requests during downtime.`,
 	},
 	{
 		date: `2026-01-23T12:25:00-08:00`,
@@ -2243,7 +2243,7 @@ const VERSIONS: VersionEntry[] = [
 		date: `2026-01-22T11:40:00-08:00`,
 		product: 'web',
 		body: `## Improvements
-- Updated Flathub to be the official recommended way to download Lumen App on Linux.`,
+- Updated Flathub to be the official recommended way to download Malvo App on Linux.`,
 	},
 	{
 		date: `2026-01-21T14:55:00-08:00`,
@@ -2682,7 +2682,7 @@ const VERSIONS: VersionEntry[] = [
 		product: 'app',
 		version: '0.10.8',
 		body: `### Improvements
-- Overhauled Lumen App updater to make it easier to stay up-to-date.
+- Overhauled Malvo App updater to make it easier to stay up-to-date.
   - Updates will now be downloaded in the background to make a seamless updating experience.
   - When an update is downloaded, it will prompt you to reload the app.
   - If a metered internet connection is detected, it will ask you before downloading the update.
@@ -2724,15 +2724,15 @@ const VERSIONS: VersionEntry[] = [
 		date: `2025-09-07T15:55:00-07:00`,
 		product: 'web',
 		body: `### Improvements
-- Fixed Lumen App sign in redirect when using SSO.`,
+- Fixed Malvo App sign in redirect when using SSO.`,
 	},
 	{
 		date: `2025-09-03T15:40:00-07:00`,
 		product: 'web',
 		body: `### Improvements
-- Fixed a number of bugs with the Lumen App marketing page
-- Added clearer notices about Lumen App's beta status on marketing page.
-- Added disclaimer about Lumen App's issues on Linux to marketing page.
+- Fixed a number of bugs with the Malvo App marketing page
+- Added clearer notices about Malvo App's beta status on marketing page.
+- Added disclaimer about Malvo App's issues on Linux to marketing page.
 - Fixed certain icons in settings shrinking size on mobile.
 - In project settings, the description page no longer refers to all projects as mods.
 - Fixed spelling error during sign up.`,
@@ -2867,7 +2867,7 @@ const VERSIONS: VersionEntry[] = [
 		version: '0.10.5',
 		body: `### Improvements
 - On Windows, the app will now install per-user rather than system-wide.
-	- This allows future versions of Lumen App to update seamlessly if the user is not an administrator.
+	- This allows future versions of Malvo App to update seamlessly if the user is not an administrator.
 	- When updating to this version, the app will prompt you for Admin elevation in order to remove the old system-wide installation.
 	- Desktop shortcuts should be migrated automatically to the new installation location.
 - Improvements to the Skins page.
@@ -2893,7 +2893,7 @@ const VERSIONS: VersionEntry[] = [
 - Fixed the back/forward buttons appearing with white icons in light mode.
 - Fixed 'Party Alex' skin not using slim character model.
 - Improved resilience of Minecraft launching on Java 8 under certain circumstances.
-- Added system for showing users surveys to provide feedback on their experience with Lumen App.
+- Added system for showing users surveys to provide feedback on their experience with Malvo App.
 
 **This update was originally launched as 0.10.4, but was pulled due to issues with many functions of the app.**`,
 	},
@@ -3048,7 +3048,7 @@ const VERSIONS: VersionEntry[] = [
 		product: 'web',
 		body: `### Changed
 - Changed fallback ad placeholder from promoting Lumen+ to Lumen Servers.
-- Fixed news section rendering incorrectly in light mode on landing page and Lumen App page.`,
+- Fixed news section rendering incorrectly in light mode on landing page and Malvo App page.`,
 	},
 	{
 		date: `2025-06-30T19:15:00-07:00`,
@@ -3170,7 +3170,7 @@ const VERSIONS: VersionEntry[] = [
 		product: 'web',
 		body: `### Improvements
 - Added a button to switch Lumen+ billing between monthly and yearly.
-- Updated Lumen App marketing page screenshots.`,
+- Updated Malvo App marketing page screenshots.`,
 	},
 	{
 		date: `2025-05-01T18:10:00-07:00`,
@@ -3213,7 +3213,7 @@ const VERSIONS: VersionEntry[] = [
 		date: `2025-04-28T19:45:00-07:00`,
 		product: 'web',
 		body: `### Improvements
-- Combined Apple Silicon and Intel download links for Lumen App into one link.
+- Combined Apple Silicon and Intel download links for Malvo App into one link.
 - Added an option to copy a permanent link (using IDs instead of changeable slugs) to projects, users, and organizations.
 - Fixed overflow issue with dev-mode Maven coordinates widget, and changed wording.`,
 	},
@@ -3516,7 +3516,7 @@ const VERSIONS: VersionEntry[] = [
 - Fixed issue importing newer Prism instances.
 - Fixed issue where instances get stuck "Installing" forever when the app is closed during an install.
 - Minecraft profile is now updated every time the user's token is refreshed.
-- Improved ability for package managers to update Lumen App by skipping the updater at runtime with an environment variable.`,
+- Improved ability for package managers to update Malvo App by skipping the updater at runtime with an environment variable.`,
 	},
 	{
 		date: `2025-02-02T14:00:00-08:00`,

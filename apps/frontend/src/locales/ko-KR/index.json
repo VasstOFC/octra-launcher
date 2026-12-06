@@ -564,7 +564,7 @@
     "message": "Linux"
   },
   "app-marketing.download.linux-disclaimer": {
-    "message": "Linux용 Lumen App은 일부 시스템 및 구성에서 <issues-link>문제가 있는 것으로 알려져</issues-link> 있습니다. Lumen App이 불안정한 경우, <prism-link>Prism Launcher</prism-link> 등의 다른 앱을 사용하여 Lumen 콘텐츠를 설치하는 것을 권장합니다."
+    "message": "Linux용 Malvo App은 일부 시스템 및 구성에서 <issues-link>문제가 있는 것으로 알려져</issues-link> 있습니다. Malvo App이 불안정한 경우, <prism-link>Prism Launcher</prism-link> 등의 다른 앱을 사용하여 Lumen 콘텐츠를 설치하는 것을 권장합니다."
   },
   "app-marketing.download.mac": {
     "message": "Mac"
@@ -573,10 +573,10 @@
     "message": "다운로드 옵션"
   },
   "app-marketing.download.terms": {
-    "message": "Lumen App을 다운로드하면, <terms-link>이용 약관</terms-link> 및 <privacy-link>개인정보 처리방침</privacy-link>에 동의하는 것으로 간주됩니다."
+    "message": "Malvo App을 다운로드하면, <terms-link>이용 약관</terms-link> 및 <privacy-link>개인정보 처리방침</privacy-link>에 동의하는 것으로 간주됩니다."
   },
   "app-marketing.download.title": {
-    "message": "Lumen App (베타) 다운로드"
+    "message": "Malvo App (베타) 다운로드"
   },
   "app-marketing.download.windows": {
     "message": "Windows"
@@ -588,7 +588,7 @@
     "message": "프로젝트 팔로우"
   },
   "app-marketing.features.importing.description": {
-    "message": "이전 런처에서 사용하던 모든 즐겨찾기 프로필을 가져오고, Lumen App에서 바로 시작하세요!"
+    "message": "이전 런처에서 사용하던 모든 즐겨찾기 프로필을 가져오고, Malvo App에서 바로 시작하세요!"
   },
   "app-marketing.features.importing.gdlauncher-alt": {
     "message": "GDLauncher"
@@ -642,7 +642,7 @@
     "message": "% CPU"
   },
   "app-marketing.features.performance.description": {
-    "message": "Lumen App은 대다수 모드 매니저들보다 빠릅니다, 150 MB의 메모리만 사용하죠!"
+    "message": "Malvo App은 대다수 모드 매니저들보다 빠릅니다, 150 MB의 메모리만 사용하죠!"
   },
   "app-marketing.features.performance.discord": {
     "message": "Discord"
@@ -663,7 +663,7 @@
     "message": "< 150 MB"
   },
   "app-marketing.features.performance.Lumen-app": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "app-marketing.features.performance.one-billion-percent": {
     "message": "10억%"
@@ -681,7 +681,7 @@
     "message": "고성능"
   },
   "app-marketing.features.play.description": {
-    "message": "Lumen App을 통해 여러분이 좋아하는 모드와 모드팩을 다운로드하고 바로 플레이하세요."
+    "message": "Malvo App을 통해 여러분이 좋아하는 모드와 모드팩을 다운로드하고 바로 플레이하세요."
   },
   "app-marketing.features.play.title": {
     "message": "좋아하는 모드를 플레이하세요"
@@ -702,7 +702,7 @@
     "message": "한 번도 경험하지 못했던,"
   },
   "app-marketing.features.website.description": {
-    "message": "Lumen App은 웹사이트와 완전히 통합되어 있어, 앱에서 좋아하는 프로젝트에 접근할 수 있습니다!"
+    "message": "Malvo App은 웹사이트와 완전히 통합되어 있어, 앱에서 좋아하는 프로젝트에 접근할 수 있습니다!"
   },
   "app-marketing.features.website.title": {
     "message": "웹사이트 통합"
@@ -711,19 +711,19 @@
     "message": "차원이 다른 런처"
   },
   "app-marketing.hero.app-screenshot-alt": {
-    "message": "Cobblemon 인스턴스가 ‘콘텐츠’ 페이지에 열려 있는 Lumen App의 스크린샷."
+    "message": "Cobblemon 인스턴스가 ‘콘텐츠’ 페이지에 열려 있는 Malvo App의 스크린샷."
   },
   "app-marketing.hero.description": {
-    "message": "Lumen App은 독특한 오픈 소스 런처로, 좋아하는 모드를 플레이하고 최신 상태로 유지하는 모든 기능이 이 깔끔한 패키지 하나에 모두 담겨 있습니다."
+    "message": "Malvo App은 독특한 오픈 소스 런처로, 좋아하는 모드를 플레이하고 최신 상태로 유지하는 모든 기능이 이 깔끔한 패키지 하나에 모두 담겨 있습니다."
   },
   "app-marketing.hero.download-button": {
-    "message": "Lumen App 다운로드"
+    "message": "Malvo App 다운로드"
   },
   "app-marketing.hero.download-Lumen-app": {
-    "message": "Lumen App 다운로드"
+    "message": "Malvo App 다운로드"
   },
   "app-marketing.hero.download-Lumen-app-for-os": {
-    "message": "{os}용 Lumen App 다운로드"
+    "message": "{os}용 Malvo App 다운로드"
   },
   "app-marketing.hero.minecraft-screenshot-alt": {
     "message": "Cobblemon 인스턴스의 메인 메뉴 스크린샷"
@@ -2808,7 +2808,7 @@
     "message": "상품"
   },
   "layout.footer.products.app": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "layout.footer.products.plus": {
     "message": "Lumen+"
@@ -2868,7 +2868,7 @@
     "message": "탐색"
   },
   "layout.nav.get-Lumen-app": {
-    "message": "Lumen App 받기"
+    "message": "Malvo App 받기"
   },
   "layout.nav.home": {
     "message": "홈"
@@ -2922,19 +2922,19 @@
     "message": "공유된 콘텐츠가 변경될 때마다 최신 상태 유지"
   },
   "modal.shared-instance.open-in-app.get-app": {
-    "message": "Lumen App 받기"
+    "message": "Malvo App 받기"
   },
   "modal.shared-instance.open-in-app.managed-by": {
     "message": "관리자:"
   },
   "modal.shared-instance.open-in-app.opening-automatically": {
-    "message": "Lumen App이 자동으로 열립니다..."
+    "message": "Malvo App이 자동으로 열립니다..."
   },
   "modal.shared-instance.open-in-app.title": {
-    "message": "Lumen App 실행 중"
+    "message": "Malvo App 실행 중"
   },
   "modal.shared-instance.open-in-app.why-use": {
-    "message": "Lumen App을 사용해야 하는 이유"
+    "message": "Malvo App을 사용해야 하는 이유"
   },
   "moderation.exclude-technical-review": {
     "message": "기술 검토 제외"
@@ -4836,7 +4836,7 @@
     "message": "년"
   },
   "settings.billing.midas.benefits.ad-free": {
-    "message": "Lumen App 및 Lumen.com에서 광고 없이 브라우징"
+    "message": "Malvo App 및 Lumen.com에서 광고 없이 브라우징"
   },
   "settings.billing.midas.benefits.badge": {
     "message": "프로필에 Lumen+ 배지"

@@ -883,7 +883,7 @@ const messages = defineMessages({
 	},
 	midasBenefitAdFree: {
 		id: 'settings.billing.midas.benefits.ad-free',
-		defaultMessage: 'Ad-free browsing on Lumen.com and Lumen App',
+		defaultMessage: 'Ad-free browsing on Lumen.com and Malvo App',
 	},
 	midasBenefitBadge: {
 		id: 'settings.billing.midas.benefits.badge',

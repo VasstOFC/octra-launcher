@@ -11,7 +11,6 @@ import {
 	Avatar,
 	Button,
 	defineMessages,
-	EmptyState,
 	IconButton,
 	injectNotificationManager,
 	useVIntl,
@@ -20,7 +19,6 @@ import type { Ref } from 'vue'
 import { computed, onMounted, ref } from 'vue'
 
 import AddOfflineAccountModal from '@/components/ui/AddOfflineAccountModal.vue'
-import LumenAccountModal from '@/components/ui/LumenAccountModal.vue'
 import { useAppEvent } from '@/composables/use-app-event'
 import { handleSevereError } from '@/composables/use-error.js'
 import { useMinecraftAccountAvatar } from '@/composables/use-minecraft-account-avatar.ts'
@@ -33,7 +31,6 @@ import {
 	set_default_user,
 	users as listMinecraftUsers,
 } from '@/helpers/auth.js'
-import { LumenAccountLogout, LumenAccountSession } from '@/helpers/lumen-account.js'
 
 const { formatMessage } = useVIntl()
 const { handleError } = injectNotificationManager()
@@ -41,8 +38,6 @@ const { handleError } = injectNotificationManager()
 const emit = defineEmits<{
 	change: []
 }>()
-
-type TabId = 'minecraft' | 'lumen'
 
 type MinecraftCredential = {
 	profile: {
@@ -52,20 +47,12 @@ type MinecraftCredential = {
 	is_offline?: boolean
 }
 
-const activeTab = ref<TabId>('minecraft')
 const accounts: Ref<MinecraftCredential[]> = ref([])
 const defaultUser = ref<string | undefined>()
 const loaded = ref(false)
 const loginDisabled = ref(false)
-const lumenLoading = ref(false)
-const lumenSession = ref<{
-	username: string
-	minecraft_nick: string
-} | null>(null)
-const adding = ref(false)
 const listElement = ref<HTMLElement | null>(null)
 const addOfflineModal = ref<InstanceType<typeof AddOfflineAccountModal>>()
-const lumenAccountModal = ref<InstanceType<typeof LumenAccountModal>>()
 
 const { refreshEquippedSkinAvatar, getAccountAvatarUrl } = useMinecraftAccountAvatar()
 
@@ -73,14 +60,6 @@ const messages = defineMessages({
 	title: {
 		id: 'account-manager.title',
 		defaultMessage: 'Accounts',
-	},
-	tabMinecraft: {
-		id: 'account-manager.tab.minecraft',
-		defaultMessage: 'Minecraft',
-	},
-	tabLumen: {
-		id: 'account-manager.tab.lumen',
-		defaultMessage: 'Lumen',
 	},
 	emptyHint: {
 		id: 'account-manager.empty-hint',
@@ -110,22 +89,14 @@ const messages = defineMessages({
 		id: 'minecraft-account.not-signed-in',
 		defaultMessage: 'Not signed in',
 	},
-	lumenLogin: {
-		id: 'lumen-account.login',
-		defaultMessage: 'Log in',
+	recommended: {
+		id: 'account-manager.recommended',
+		defaultMessage: 'Recommended',
 	},
-	lumenRegister: {
-		id: 'lumen-account.register',
-		defaultMessage: 'Connect',
-	},
-	lumenLogout: {
-		id: 'lumen-account.logout',
-		defaultMessage: 'Log out',
-	},
-	lumenHint: {
-		id: 'lumen-account.hint',
+	microsoftHint: {
+		id: 'account-manager.microsoft-hint',
 		defaultMessage:
-			'Lumen links skins to your Minecraft account — it does not create one. Add Microsoft or offline first.',
+			'A Microsoft account unlocks your skin, online servers and multiplayer. You can always play offline, but only locally and on servers that do not verify accounts.',
 	},
 })
 
@@ -141,7 +112,6 @@ async function refreshValues() {
 		const userList = await listMinecraftUsers()
 		accounts.value = Array.isArray(userList) ? [...userList] : []
 		accounts.value.sort((a, b) => (a.profile?.name ?? '').localeCompare(b.profile?.name ?? ''))
-		lumenSession.value = await LumenAccountSession().catch(() => null)
 		await refreshEquippedSkinAvatar(accounts.value)
 	} catch (error) {
 		handleError(error)
@@ -185,7 +155,6 @@ async function login() {
 }
 
 function addOffline() {
-	adding.value = false
 	addOfflineModal.value?.show()
 }
 
@@ -209,33 +178,6 @@ async function removeAccount(account: MinecraftCredential, event?: MouseEvent) {
 		return
 	}
 	emit('change')
-}
-
-function openLumenAccount(mode: 'login' | 'register') {
-	lumenAccountModal.value?.show(mode)
-}
-
-async function onLumenAccountSuccess() {
-	lumenLoading.value = true
-	try {
-		await refreshValues()
-		emit('change')
-	} finally {
-		lumenLoading.value = false
-	}
-}
-
-async function logoutLumen() {
-	lumenLoading.value = true
-	try {
-		await LumenAccountLogout()
-		lumenSession.value = null
-		emit('change')
-	} catch (error) {
-		handleError(error)
-	} finally {
-		lumenLoading.value = false
-	}
 }
 
 function focusRow(index: number) {
@@ -265,11 +207,6 @@ function onListKeydown(event: KeyboardEvent) {
 		focusRow(rows.length - 1)
 	}
 }
-
-function selectTab(tab: TabId) {
-	activeTab.value = tab
-	adding.value = false
-}
 </script>
 
 <template>
@@ -294,36 +231,12 @@ function selectTab(tab: TabId) {
 					{{ formatMessage(messages.title) }}
 				</h2>
 				<p class="account-manager__subtitle">
-					{{ accounts.length }} · Minecraft<span v-if="lumenSession"> · Lumen</span>
+					{{ accounts.length }} · Minecraft
 				</p>
 			</div>
 		</header>
 
-		<div class="account-manager__tabs" role="tablist">
-			<button
-				type="button"
-				role="tab"
-				:aria-selected="activeTab === 'minecraft'"
-				class="account-manager__tab"
-				:class="{ 'account-manager__tab--active': activeTab === 'minecraft' }"
-				@click="selectTab('minecraft')"
-			>
-				{{ formatMessage(messages.tabMinecraft) }}
-			</button>
-			<button
-				type="button"
-				role="tab"
-				:aria-selected="activeTab === 'lumen'"
-				class="account-manager__tab"
-				:class="{ 'account-manager__tab--active': activeTab === 'lumen' }"
-				@click="selectTab('lumen')"
-			>
-				<span class="account-manager__tab-dot" :class="{ 'account-manager__tab-dot--on': !!lumenSession }" aria-hidden="true" />
-				{{ formatMessage(messages.tabLumen) }}
-			</button>
-		</div>
-
-		<div v-if="activeTab === 'minecraft'" role="tabpanel">
+		<div role="region">
 			<div v-if="!loaded" class="account-manager__skeleton" aria-hidden="true">
 				<div v-for="index in 3" :key="index" class="account-manager__skeleton-row">
 					<span class="account-manager__skeleton-avatar" />
@@ -334,22 +247,9 @@ function selectTab(tab: TabId) {
 				</div>
 			</div>
 
-			<EmptyState
-				v-else-if="accounts.length === 0"
-				type="empty"
-				:heading="formatMessage(messages.notSignedIn)"
-				:description="formatMessage(messages.emptyHint)"
-			>
-				<template #actions>
-					<Button type="colored" color="brand" :disabled="loginDisabled" @click="login()">
-						<LogInIcon />
-						{{ formatMessage(messages.addMicrosoftAccount) }}
-					</Button>
-				</template>
-			</EmptyState>
-
 			<template v-else>
 				<div
+					v-if="accounts.length > 0"
 					ref="listElement"
 					role="radiogroup"
 					class="account-manager__list"
@@ -380,10 +280,7 @@ function selectTab(tab: TabId) {
 							<Avatar :src="avatarFor(account, account.profile.id === defaultUser)" size="2rem" circle no-shadow />
 							<span class="account-manager__row-text">
 								<span class="account-manager__row-name">{{ account.profile.name }}</span>
-								<span
-									v-if="isOfflineAccount(account)"
-									class="account-manager__badge"
-								>
+								<span v-if="isOfflineAccount(account)" class="account-manager__badge">
 									{{ formatMessage(messages.nonPremium) }}
 								</span>
 							</span>
@@ -400,90 +297,34 @@ function selectTab(tab: TabId) {
 						</button>
 					</div>
 				</div>
+				<p v-else class="account-manager__hint">{{ formatMessage(messages.emptyHint) }}</p>
 
 				<div class="account-manager__add">
 					<Button
-						v-if="!adding"
+						type="colored"
+						color="brand"
 						class="account-manager__add-button"
 						:disabled="loginDisabled"
-						@click="adding = true"
+						@click="login()"
 					>
-						<PlusIcon />
-						{{ formatMessage(messages.addAccount) }}
+						<LogInIcon v-if="!loginDisabled" />
+						{{ formatMessage(messages.addMicrosoftAccount) }}
+						<span class="account-manager__recommended">{{ formatMessage(messages.recommended) }}</span>
 					</Button>
-					<div v-else class="account-manager__add-choice">
-						<Button
-							type="colored"
-							color="brand"
-							class="account-manager__add-button"
-							:disabled="loginDisabled"
-							@click="login()"
-						>
-							<LogInIcon v-if="!loginDisabled" />
-							{{ formatMessage(messages.addMicrosoftAccount) }}
-						</Button>
-						<Button
-							class="account-manager__add-button"
-							:disabled="loginDisabled"
-							@click="addOffline()"
-						>
-							<UserPlusIcon />
-							{{ formatMessage(messages.addOfflineAccount) }}
-						</Button>
-					</div>
+					<Button
+						class="account-manager__add-button"
+						:disabled="loginDisabled"
+						@click="addOffline()"
+					>
+						<UserPlusIcon />
+						{{ formatMessage(messages.addOfflineAccount) }}
+					</Button>
+					<p class="account-manager__hint">{{ formatMessage(messages.microsoftHint) }}</p>
 				</div>
 			</template>
 		</div>
 
-		<div v-else role="tabpanel">
-			<div v-if="!loaded" class="account-manager__skeleton" aria-hidden="true">
-				<div class="account-manager__skeleton-row">
-					<span class="account-manager__skeleton-avatar" />
-					<span class="account-manager__skeleton-lines">
-						<span class="account-manager__skeleton-line account-manager__skeleton-line--long" />
-						<span class="account-manager__skeleton-line account-manager__skeleton-line--short" />
-					</span>
-				</div>
-			</div>
-
-			<div v-else-if="lumenSession" class="account-manager__lumen-card">
-				<span class="account-manager__lumen-dot" aria-hidden="true" />
-				<span class="account-manager__lumen-text">
-					<span class="account-manager__lumen-name">{{ lumenSession.username }}</span>
-					<span class="account-manager__lumen-nick">{{ lumenSession.minecraft_nick }}</span>
-				</span>
-				<Button type="outlined" size="sm" :disabled="lumenLoading" @click="logoutLumen">
-					{{ formatMessage(messages.lumenLogout) }}
-				</Button>
-			</div>
-
-			<div v-else class="account-manager__lumen-empty">
-				<p class="account-manager__lumen-hint">
-					{{ formatMessage(messages.lumenHint) }}
-				</p>
-				<Button
-					type="colored"
-					color="brand"
-					class="account-manager__add-button"
-					:disabled="lumenLoading"
-					@click="openLumenAccount('login')"
-				>
-					<LogInIcon />
-					{{ formatMessage(messages.lumenLogin) }}
-				</Button>
-				<Button
-					class="account-manager__add-button"
-					:disabled="lumenLoading"
-					@click="openLumenAccount('register')"
-				>
-					<UserPlusIcon />
-					{{ formatMessage(messages.lumenRegister) }}
-				</Button>
-			</div>
-		</div>
-
 		<AddOfflineAccountModal ref="addOfflineModal" @added="onOfflineAdded" />
-		<LumenAccountModal ref="lumenAccountModal" @success="onLumenAccountSuccess" />
 	</section>
 </template>
 
@@ -827,5 +668,24 @@ function selectTab(tab: TabId) {
 	font-size: 0.8rem;
 	line-height: 1.4;
 	color: var(--color-secondary);
+}
+
+.account-manager__hint {
+	margin: 0;
+	padding: 0.5rem 0.25rem 0;
+	font-size: 0.75rem;
+	line-height: 1.4;
+	color: var(--color-secondary);
+}
+
+.account-manager__recommended {
+	margin-left: 0.5rem;
+	border-radius: 999px;
+	background: rgba(255, 255, 255, 0.16);
+	padding: 1px 8px;
+	font-size: 0.65rem;
+	font-weight: 600;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
 }
 </style>

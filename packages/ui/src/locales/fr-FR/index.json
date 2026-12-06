@@ -2703,16 +2703,16 @@
     "defaultMessage": "Garder les fichiers à jour quand le serveur change"
   },
   "modal.open-in-app.get-app": {
-    "defaultMessage": "Obtenir Lumen App"
+    "defaultMessage": "Obtenir Malvo App"
   },
   "modal.open-in-app.opening-automatically": {
-    "defaultMessage": "Lumen App s'ouvrira automatiquement..."
+    "defaultMessage": "Malvo App s'ouvrira automatiquement..."
   },
   "modal.open-in-app.title": {
     "defaultMessage": "L'application Lumen est en cours d'ouverture"
   },
   "modal.open-in-app.why-use": {
-    "defaultMessage": "Pourquoi utiliser Lumen App"
+    "defaultMessage": "Pourquoi utiliser Malvo App"
   },
   "notification.error.title": {
     "defaultMessage": "Une erreur est survenue"
@@ -4803,7 +4803,7 @@
     "defaultMessage": "Nouveau serveur"
   },
   "servers.list-empty.no-servers-description": {
-    "defaultMessage": "Des mods, des potes, et beaucoup de fun, tout depuis Lumen App."
+    "defaultMessage": "Des mods, des potes, et beaucoup de fun, tout depuis Malvo App."
   },
   "servers.list-empty.one-click-mod-installs-description": {
     "defaultMessage": "Choisissez vos mods préférés et nous nous occupons du reste."

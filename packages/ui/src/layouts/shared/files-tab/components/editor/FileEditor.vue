@@ -22,7 +22,7 @@
 			v-if="!isEditingImage && !isLoading && props.editorComponent"
 			v-model:value="fileContent"
 			:lang="editorLanguage"
-			theme="Lumen"
+			theme="Malvo"
 			:readonly="isEditorReadOnly"
 			:print-margin="false"
 			:style="{ height: editorHeight, fontSize: '0.875rem' }"

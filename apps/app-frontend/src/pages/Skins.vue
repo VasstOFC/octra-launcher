@@ -96,7 +96,7 @@ const messages = defineMessages({
 	},
 	LumenSection: {
 		id: 'app.skins.section.Lumen',
-		defaultMessage: 'Lumen',
+		defaultMessage: 'Malvo',
 	},
 	defaultSkinsSection: {
 		id: 'app.skins.section.default-skins',
@@ -495,7 +495,7 @@ function getDefaultSkinSectionTitle(section?: string) {
 	switch (section) {
 		case 'Lumen Pride':
 			return formatMessage(messages.LumenPrideSection)
-		case 'Lumen':
+		case 'Malvo':
 			return formatMessage(messages.LumenSection)
 		case 'MINECON Earth 2017':
 			return formatMessage(messages.mineconEarth2017Section)

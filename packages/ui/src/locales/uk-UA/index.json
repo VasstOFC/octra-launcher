@@ -2742,16 +2742,16 @@
     "defaultMessage": "Зберігання файлів оновленими, попри зміни сервера"
   },
   "modal.open-in-app.get-app": {
-    "defaultMessage": "Отримати Lumen App"
+    "defaultMessage": "Отримати Malvo App"
   },
   "modal.open-in-app.opening-automatically": {
-    "defaultMessage": "Lumen App відкриється автоматично…"
+    "defaultMessage": "Malvo App відкриється автоматично…"
   },
   "modal.open-in-app.title": {
-    "defaultMessage": "Відкриття Lumen App"
+    "defaultMessage": "Відкриття Malvo App"
   },
   "modal.open-in-app.why-use": {
-    "defaultMessage": "Навіщо використовувати Lumen App"
+    "defaultMessage": "Навіщо використовувати Malvo App"
   },
   "notification.error.title": {
     "defaultMessage": "Виникла помилка"
@@ -4905,7 +4905,7 @@
     "defaultMessage": "Новий сервер"
   },
   "servers.list-empty.no-servers-description": {
-    "defaultMessage": "Установлюйте моди, запрошуйте друзів і грайте разом із Lumen App."
+    "defaultMessage": "Установлюйте моди, запрошуйте друзів і грайте разом із Malvo App."
   },
   "servers.list-empty.one-click-mod-installs-description": {
     "defaultMessage": "Виберіть свої улюблені моди, а ми подбаємо про решту."

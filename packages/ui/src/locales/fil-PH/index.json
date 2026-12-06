@@ -1035,16 +1035,16 @@
     "defaultMessage": "Panatilihing naisapanahon ang mga file kapag nagbago ang server"
   },
   "modal.open-in-app.get-app": {
-    "defaultMessage": "Kunin ang Lumen App"
+    "defaultMessage": "Kunin ang Malvo App"
   },
   "modal.open-in-app.opening-automatically": {
-    "defaultMessage": "Kusang bubukas ang Lumen App..."
+    "defaultMessage": "Kusang bubukas ang Malvo App..."
   },
   "modal.open-in-app.title": {
     "defaultMessage": "Binubukas ang Modrnth App"
   },
   "modal.open-in-app.why-use": {
-    "defaultMessage": "Bakit Lumen App ang gamitin"
+    "defaultMessage": "Bakit Malvo App ang gamitin"
   },
   "notification.error.title": {
     "defaultMessage": "Isang error na naganap"

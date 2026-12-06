@@ -222,7 +222,7 @@
     "message": "Обновление"
   },
   "analytics.download-source.app": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "analytics.download-source.website": {
     "message": "Сайт Lumen"
@@ -657,7 +657,7 @@
     "message": "< 150 МБ"
   },
   "app-marketing.features.performance.Lumen-app": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "app-marketing.features.performance.one-billion-percent": {
     "message": "1 млрд %"
@@ -705,13 +705,13 @@
     "message": "на все остальные"
   },
   "app-marketing.hero.app-screenshot-alt": {
-    "message": "Скриншот Lumen App со страницей контента сборки Cobblemon."
+    "message": "Скриншот Malvo App со страницей контента сборки Cobblemon."
   },
   "app-marketing.hero.description": {
     "message": "Lumen App — уникальный лаунчер с открытым кодом, возможностью играть в любимые моды и быстро обновлять их, — всё в одной аккуратной упаковке."
   },
   "app-marketing.hero.download-button": {
-    "message": "Скачать Lumen App"
+    "message": "Скачать Malvo App"
   },
   "app-marketing.hero.download-Lumen-app": {
     "message": "Скачать Lumen App"
@@ -2586,7 +2586,7 @@
     "message": "Упрощённое изображение окна Minecraft с логотипом Mojang Studios в зелёном цвете Lumen."
   },
   "landing.launcher.Lumen-app-label": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "landing.launcher.prism-launcher-label": {
     "message": "Prism Launcher"
@@ -2802,7 +2802,7 @@
     "message": "Продукты"
   },
   "layout.footer.products.app": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "layout.footer.products.plus": {
     "message": "Lumen+"
@@ -2868,7 +2868,7 @@
     "message": "Найти"
   },
   "layout.nav.get-Lumen-app": {
-    "message": "Скачать Lumen App"
+    "message": "Скачать Malvo App"
   },
   "layout.nav.home": {
     "message": "Главная"
@@ -2877,7 +2877,7 @@
     "message": "Создать сервер"
   },
   "layout.nav.Lumen-app": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "layout.nav.Lumen-home-page": {
     "message": "Главная страница Lumen"

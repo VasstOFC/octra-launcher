@@ -564,7 +564,7 @@
     "message": "لينكس"
   },
   "app-marketing.download.linux-disclaimer": {
-    "message": "الإصدارات الخاصة بـ Linux من Lumen App <issues-link>معروفة بوجود مشاكل</issues-link> على بعض الأنظمة والتكوينات. إذا كان Lumen App غير مستقر على نظامك، فننصحك بتجربة تطبيقات أخرى مثل <prism-link>Prism Launcher</prism-link> لتثبيت محتوى Lumen بسهولة."
+    "message": "الإصدارات الخاصة بـ Linux من Malvo App <issues-link>معروفة بوجود مشاكل</issues-link> على بعض الأنظمة والتكوينات. إذا كان Malvo App غير مستقر على نظامك، فننصحك بتجربة تطبيقات أخرى مثل <prism-link>Prism Launcher</prism-link> لتثبيت محتوى Lumen بسهولة."
   },
   "app-marketing.download.mac": {
     "message": "ماك"
@@ -573,10 +573,10 @@
     "message": "خيارات التنزيل"
   },
   "app-marketing.download.terms": {
-    "message": "بتنزيلك Lumen App فإنك توافق على <terms-link>الشروط</terms-link> و <privacy-link>سياسة الخصوصية</privacy-link>."
+    "message": "بتنزيلك Malvo App فإنك توافق على <terms-link>الشروط</terms-link> و <privacy-link>سياسة الخصوصية</privacy-link>."
   },
   "app-marketing.download.title": {
-    "message": "تنزيل Lumen App (النسخة التجريبية)"
+    "message": "تنزيل Malvo App (النسخة التجريبية)"
   },
   "app-marketing.download.windows": {
     "message": "ويندوز"
@@ -588,7 +588,7 @@
     "message": "تابع المشروعات"
   },
   "app-marketing.features.importing.description": {
-    "message": "استورد جميع ملفاتك الشخصية المفضلة من المشغل الذي كنت تستخدمه من قبل، وابدأ باستخدام Lumen App في ثوانٍ!"
+    "message": "استورد جميع ملفاتك الشخصية المفضلة من المشغل الذي كنت تستخدمه من قبل، وابدأ باستخدام Malvo App في ثوانٍ!"
   },
   "app-marketing.features.importing.gdlauncher-alt": {
     "message": "GDLauncher"
@@ -642,7 +642,7 @@
     "message": "% CPU"
   },
   "app-marketing.features.performance.description": {
-    "message": "يعمل Lumen App بكفاءة أفضل من العديد من مديري المودات الرائدين، باستخدام 150 ميغابايت فقط من الذاكرة العشوائية!"
+    "message": "يعمل Malvo App بكفاءة أفضل من العديد من مديري المودات الرائدين، باستخدام 150 ميغابايت فقط من الذاكرة العشوائية!"
   },
   "app-marketing.features.performance.discord": {
     "message": "ديسكورد"
@@ -681,7 +681,7 @@
     "message": "أداء قوي"
   },
   "app-marketing.features.play.description": {
-    "message": "استخدم Lumen App لتنزيل ولعب موداتك والمودباك المفضلة لديك."
+    "message": "استخدم Malvo App لتنزيل ولعب موداتك والمودباك المفضلة لديك."
   },
   "app-marketing.features.play.title": {
     "message": "العب مع موداتك المفضلة"
@@ -702,7 +702,7 @@
     "message": "مختلف عن أي مشغل آخر"
   },
   "app-marketing.features.website.description": {
-    "message": "تم دمج Lumen App بالكامل مع الموقع، بحيث يمكنك الوصول إلى جميع مشاريعك المفضلة بواسطة التطبيق!"
+    "message": "تم دمج Malvo App بالكامل مع الموقع، بحيث يمكنك الوصول إلى جميع مشاريعك المفضلة بواسطة التطبيق!"
   },
   "app-marketing.features.website.title": {
     "message": "تكامل مع الموقع"
@@ -711,19 +711,19 @@
     "message": "الذي استخدمته من قبل"
   },
   "app-marketing.hero.app-screenshot-alt": {
-    "message": "لقطة شاشة لـ Lumen App مع نسخة Cobblemon مفتوحة في صفحة \"المحتوى\"."
+    "message": "لقطة شاشة لـ Malvo App مع نسخة Cobblemon مفتوحة في صفحة \"المحتوى\"."
   },
   "app-marketing.hero.description": {
-    "message": "Lumen App هو لانشر فريد ومفتوح المصدر، يتيح لك تشغيل موداتك المفضلة والحفاظ عليها محدثة، كل ذلك في تطبيق واحد سهل الاستخدام."
+    "message": "Malvo App هو لانشر فريد ومفتوح المصدر، يتيح لك تشغيل موداتك المفضلة والحفاظ عليها محدثة، كل ذلك في تطبيق واحد سهل الاستخدام."
   },
   "app-marketing.hero.download-button": {
-    "message": "تنزيل Lumen App"
+    "message": "تنزيل Malvo App"
   },
   "app-marketing.hero.download-Lumen-app": {
-    "message": "تنزيل Lumen App"
+    "message": "تنزيل Malvo App"
   },
   "app-marketing.hero.download-Lumen-app-for-os": {
-    "message": "تنزيل Lumen App لـ {os}"
+    "message": "تنزيل Malvo App لـ {os}"
   },
   "app-marketing.hero.minecraft-screenshot-alt": {
     "message": "لقطة شاشة لقائمة Cobblemon الرئيسية."
@@ -2589,7 +2589,7 @@
     "message": "تمثيل مبسط لنافذة ماين كرافت، مع شعار Mojang Studios باللون الأخضر الخاص بمودرنث."
   },
   "landing.launcher.Lumen-app-label": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "landing.launcher.prism-launcher-label": {
     "message": "Prism Launcher"
@@ -2805,7 +2805,7 @@
     "message": "منتجات"
   },
   "layout.footer.products.app": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "layout.footer.products.plus": {
     "message": "Lumen+"
@@ -2871,7 +2871,7 @@
     "message": "استكشاف"
   },
   "layout.nav.get-Lumen-app": {
-    "message": "احصل على Lumen App"
+    "message": "احصل على Malvo App"
   },
   "layout.nav.home": {
     "message": "الصفحة الرئيسية"
@@ -2880,7 +2880,7 @@
     "message": "استضف خادمًا"
   },
   "layout.nav.Lumen-app": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "layout.nav.Lumen-home-page": {
     "message": "الصفحة الرئيسة لمودرينث"
@@ -2925,19 +2925,19 @@
     "message": "حافظ على تحديث المحتوى المشترك مع تغيّره"
   },
   "modal.shared-instance.open-in-app.get-app": {
-    "message": "احصل على Lumen App"
+    "message": "احصل على Malvo App"
   },
   "modal.shared-instance.open-in-app.managed-by": {
     "message": "تتم إدارته بواسطة"
   },
   "modal.shared-instance.open-in-app.opening-automatically": {
-    "message": "سيتم فتح Lumen App تلقائيًا..."
+    "message": "سيتم فتح Malvo App تلقائيًا..."
   },
   "modal.shared-instance.open-in-app.title": {
-    "message": "جارٍ فتح Lumen App"
+    "message": "جارٍ فتح Malvo App"
   },
   "modal.shared-instance.open-in-app.why-use": {
-    "message": "لماذا تستخدم Lumen App"
+    "message": "لماذا تستخدم Malvo App"
   },
   "moderation.exclude-technical-review": {
     "message": "استثناء TR"

@@ -58,8 +58,8 @@ jobs:
       - name: Prepare installer payload
         shell: pwsh
         run: |
-          $exe = Get-ChildItem 'target/release' -Filter 'Lumen App.exe' | Select-Object -First 1
-          if (-not $exe) { Get-ChildItem 'target/release' -Filter '*.exe'; throw 'Lumen App.exe not found' }
+          $exe = Get-ChildItem 'target/release' -Filter 'Malvo App.exe' | Select-Object -First 1
+          if (-not $exe) { Get-ChildItem 'target/release' -Filter '*.exe'; throw 'Malvo App.exe not found' }
           New-Item -ItemType Directory -Force -Path 'apps/installer/resources/payload' | Out-Null
           Compress-Archive -Path $exe.FullName -DestinationPath 'apps/installer/resources/payload/app.zip' -Force
 
@@ -70,7 +70,7 @@ jobs:
       - name: Collect installer
         shell: pwsh
         run: |
-          $setup = Get-Item 'target/release/Lumen Setup.exe'
+          $setup = Get-Item 'target/release/Malvo Setup.exe'
           if ($setup.Length -lt 15MB) { throw "installer too small ($($setup.Length) bytes), payload missing" }
           New-Item -ItemType Directory -Force -Path 'dist-test' | Out-Null
           Copy-Item $setup.FullName 'dist-test/Malvo-setup-TEST.exe'

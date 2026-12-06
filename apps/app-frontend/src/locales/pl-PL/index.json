@@ -3640,5 +3640,11 @@
   },
   "app.behavior-settings.update-channel.insider": {
     "message": "Insider"
+  },
+  "account-manager.recommended": {
+    "message": "Zalecane"
+  },
+  "account-manager.microsoft-hint": {
+    "message": "Konto Microsoft odblokowuje skina, serwery online i multiplayer. W trybie offline zagrasz zawsze, ale tylko lokalnie i na serwerach bez weryfikacji kont."
   }
 }

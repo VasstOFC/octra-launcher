@@ -264,9 +264,9 @@ export function useServerPanelSync(options: UseServerPanelSyncOptions) {
 		if (!modpack || modpack.spec === 'CurseForge') return null
 
 		const spec: Archon.Content.v1.ModpackSpec =
-			'Lumen' in modpack.spec
+			'Malvo' in modpack.spec
 				? {
-						platform: 'Lumen',
+						platform: 'Malvo',
 						project_id: modpack.spec.Lumen.project_id,
 						version_id: modpack.spec.Lumen.version_id,
 					}

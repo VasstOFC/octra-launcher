@@ -14,7 +14,7 @@ const { formatMessage } = useVIntl()
 const messages = defineMessages({
 	welcomeTitle: {
 		id: 'app.welcome-screen.title',
-		defaultMessage: 'Welcome to Lumen App',
+		defaultMessage: 'Welcome to Malvo App',
 	},
 	welcomeDescription: {
 		id: 'app.welcome-screen.description',

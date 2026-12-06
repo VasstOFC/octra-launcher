@@ -225,7 +225,7 @@
     "message": "Zaktualizuj"
   },
   "analytics.download-source.app": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "analytics.download-source.website": {
     "message": "Strona Lumen"
@@ -414,7 +414,7 @@
     "message": "Ilość pobrań"
   },
   "analytics.stat.monetization-banner.body": {
-    "message": "Tylko wyświetlenia i pobrania z Lumen kwalifikują się do monetyzacji i muszą przejść filtrowanie, by uniknąć fałszowania. Pobrania z Lumen App wymagają także, by użytkownik był zalogowany. Skoro wszystkie projekty mają mniej więcej takie same proporcje monetyzowanych pobrań, Twój przychód nie zmienił by się znacznie, gdyby liczone były wszystkie pobrania."
+    "message": "Tylko wyświetlenia i pobrania z Lumen kwalifikują się do monetyzacji i muszą przejść filtrowanie, by uniknąć fałszowania. Pobrania z Malvo App wymagają także, by użytkownik był zalogowany. Skoro wszystkie projekty mają mniej więcej takie same proporcje monetyzowanych pobrań, Twój przychód nie zmienił by się znacznie, gdyby liczone były wszystkie pobrania."
   },
   "analytics.stat.monetization-banner.learn-more": {
     "message": "Dowiedz się więcej"
@@ -561,7 +561,7 @@
     "message": "Linux"
   },
   "app-marketing.download.linux-disclaimer": {
-    "message": "W wersjach Lumen App dla systemu Linux <issues-link>mogą występywać problemy</issues-link> na niektórych systemach i konfiguracjach. Jeśli Lumen App działa niestabilnie na Twoim komputerze, zachęcamy do wypróbowania innych aplikacji, takich jak <prism-link>Prism Launcher</prism-link>, które umożliwiają łatwą instalację treści z Lumen."
+    "message": "W wersjach Malvo App dla systemu Linux <issues-link>mogą występywać problemy</issues-link> na niektórych systemach i konfiguracjach. Jeśli Malvo App działa niestabilnie na Twoim komputerze, zachęcamy do wypróbowania innych aplikacji, takich jak <prism-link>Prism Launcher</prism-link>, które umożliwiają łatwą instalację treści z Lumen."
   },
   "app-marketing.download.mac": {
     "message": "Mac"
@@ -570,10 +570,10 @@
     "message": "Opcje pobierania"
   },
   "app-marketing.download.terms": {
-    "message": "Pobierając Lumen App, wyrażasz zgodę na nasze <terms-link>Warunki</terms-link> oraz <privacy-link>Politykę prywatności</privacy-link>."
+    "message": "Pobierając Malvo App, wyrażasz zgodę na nasze <terms-link>Warunki</terms-link> oraz <privacy-link>Politykę prywatności</privacy-link>."
   },
   "app-marketing.download.title": {
-    "message": "Pobierz Lumen App (Beta)"
+    "message": "Pobierz Malvo App (Beta)"
   },
   "app-marketing.download.windows": {
     "message": "Windows"
@@ -585,7 +585,7 @@
     "message": "Obserwuj projekty"
   },
   "app-marketing.features.importing.description": {
-    "message": "Zaimportuj wszystkie swoje ulubione profile z launchera, którego używałeś wcześniej, i zacznij korzystać z Lumen App w kilka sekund!"
+    "message": "Zaimportuj wszystkie swoje ulubione profile z launchera, którego używałeś wcześniej, i zacznij korzystać z Malvo App w kilka sekund!"
   },
   "app-marketing.features.importing.gdlauncher-alt": {
     "message": "GDLauncher"
@@ -639,7 +639,7 @@
     "message": "% CPU"
   },
   "app-marketing.features.performance.description": {
-    "message": "Lumen App działa wydajniej niż wiele popularnych menedżerów modów, zużywając zaledwie 150 MB pamięci RAM!"
+    "message": "Malvo App działa wydajniej niż wiele popularnych menedżerów modów, zużywając zaledwie 150 MB pamięci RAM!"
   },
   "app-marketing.features.performance.discord": {
     "message": "Discord"
@@ -660,7 +660,7 @@
     "message": "< 150 MB"
   },
   "app-marketing.features.performance.Lumen-app": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "app-marketing.features.performance.one-billion-percent": {
     "message": "1 miliard %"
@@ -678,7 +678,7 @@
     "message": "Wydajny"
   },
   "app-marketing.features.play.description": {
-    "message": "Użyj Lumen App, aby pobierać i grać ze swoimi ulubionymi modami i paczkami modów."
+    "message": "Użyj Malvo App, aby pobierać i grać ze swoimi ulubionymi modami i paczkami modów."
   },
   "app-marketing.features.play.title": {
     "message": "Graj ze swoimi ulubionymi modami"
@@ -699,7 +699,7 @@
     "message": "Jak żaden inny launcher"
   },
   "app-marketing.features.website.description": {
-    "message": "Lumen App jest w pełni zintegrowany ze stroną, dzięki czemu możesz uzyskać dostęp do wszystkich swoich ulubionych projektów bezpośrednio z aplikacji!"
+    "message": "Malvo App jest w pełni zintegrowany ze stroną, dzięki czemu możesz uzyskać dostęp do wszystkich swoich ulubionych projektów bezpośrednio z aplikacji!"
   },
   "app-marketing.features.website.title": {
     "message": "Integracja ze stroną"
@@ -708,19 +708,19 @@
     "message": "które kiedykolwiek użyłeś(-aś)"
   },
   "app-marketing.hero.app-screenshot-alt": {
-    "message": "Zrzut ekranu z Lumen App z otwartą instancją Cobblemon na stronie „Treść”."
+    "message": "Zrzut ekranu z Malvo App z otwartą instancją Cobblemon na stronie „Treść”."
   },
   "app-marketing.hero.description": {
-    "message": "Lumen App to wyjątkowy, otwarto-źrodłowy launcher, który pozwala grać w Twoje ulubione mody i utrzymywać je na bieżąco, wszystko w jednym poręcznym pakiecie."
+    "message": "Malvo App to wyjątkowy, otwarto-źrodłowy launcher, który pozwala grać w Twoje ulubione mody i utrzymywać je na bieżąco, wszystko w jednym poręcznym pakiecie."
   },
   "app-marketing.hero.download-button": {
-    "message": "Pobierz Lumen App"
+    "message": "Pobierz Malvo App"
   },
   "app-marketing.hero.download-Lumen-app": {
-    "message": "Pobierz Lumen App"
+    "message": "Pobierz Malvo App"
   },
   "app-marketing.hero.download-Lumen-app-for-os": {
-    "message": "Pobierz Lumen App dla {os}"
+    "message": "Pobierz Malvo App dla {os}"
   },
   "app-marketing.hero.minecraft-screenshot-alt": {
     "message": "Zrzut ekranu głównego menu instancji Cobblemon."
@@ -2586,7 +2586,7 @@
     "message": "Prostsza reprezentacja okna Minecraft, z logiem Mojang Studios w zielonym kolorze Lumen."
   },
   "landing.launcher.Lumen-app-label": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "landing.launcher.prism-launcher-label": {
     "message": "Prism Launcher"
@@ -2868,7 +2868,7 @@
     "message": "Odkrywaj"
   },
   "layout.nav.get-Lumen-app": {
-    "message": "Pobierz Lumen App"
+    "message": "Pobierz Malvo App"
   },
   "layout.nav.home": {
     "message": "Strona główna"
@@ -2877,7 +2877,7 @@
     "message": "Hostuj serwer"
   },
   "layout.nav.Lumen-app": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "layout.nav.Lumen-home-page": {
     "message": "Strona główna Lumen"
@@ -2922,19 +2922,19 @@
     "message": "Otrzymuj aktualizacje do udostępnionej zawartości, gdy zostanie zmieniona"
   },
   "modal.shared-instance.open-in-app.get-app": {
-    "message": "Pobierz Lumen App"
+    "message": "Pobierz Malvo App"
   },
   "modal.shared-instance.open-in-app.managed-by": {
     "message": "Zarządzane przez"
   },
   "modal.shared-instance.open-in-app.opening-automatically": {
-    "message": "Lumen App zostanie otwarte automatycznie..."
+    "message": "Malvo App zostanie otwarte automatycznie..."
   },
   "modal.shared-instance.open-in-app.title": {
-    "message": "Otwieranie Lumen App"
+    "message": "Otwieranie Malvo App"
   },
   "modal.shared-instance.open-in-app.why-use": {
-    "message": "Czemu warto używać Lumen App"
+    "message": "Czemu warto używać Malvo App"
   },
   "moderation.exclude-technical-review": {
     "message": "Wyklucz RT"
@@ -3549,13 +3549,13 @@
     "message": "{title} nie obsługuje {gameVersion} dla {platform}"
   },
   "project.download.install-with-app": {
-    "message": "Zainstaluj przez Lumen App"
+    "message": "Zainstaluj przez Malvo App"
   },
   "project.download.manually": {
     "message": "Pobierz ręcznie"
   },
   "project.download.no-app": {
-    "message": "Nie masz Lumen App?"
+    "message": "Nie masz Malvo App?"
   },
   "project.download.no-game-versions-found": {
     "message": "Nie znaleziono żadnej wersji gry"
@@ -4890,7 +4890,7 @@
     "message": "rok"
   },
   "settings.billing.midas.benefits.ad-free": {
-    "message": "Brak reklam na Lumen.com i w Lumen App"
+    "message": "Brak reklam na Lumen.com i w Malvo App"
   },
   "settings.billing.midas.benefits.badge": {
     "message": "Odznaka Lumen+ na twoim profilu"

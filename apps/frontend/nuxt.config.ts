@@ -32,7 +32,7 @@ export default defineNuxtConfig({
 			htmlAttrs: {
 				lang: 'en',
 			},
-			title: 'Lumen',
+			title: 'Malvo',
 			link: [
 				// The type is necessary because the linter can't always compare this very nested/complex type on itself
 				...preloadedFonts.map((font): object => {
@@ -203,7 +203,7 @@ export default defineNuxtConfig({
 			preview: process.env.PREVIEW === 'true',
 			featureFlagOverrides: getFeatureFlagOverrides(),
 
-			owner: process.env.VERCEL_GIT_REPO_OWNER || 'Lumen',
+			owner: process.env.VERCEL_GIT_REPO_OWNER || 'Malvo',
 			slug: process.env.VERCEL_GIT_REPO_SLUG || 'code',
 			branch:
 				process.env.VERCEL_GIT_COMMIT_REF ||

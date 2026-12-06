@@ -90,10 +90,10 @@ jobs:
           $appExe = $null
           foreach ($dir in @('target/release', 'apps/app/target/release')) {
             if (-not (Test-Path $dir)) { continue }
-            $appExe = Get-ChildItem $dir -Filter 'Lumen App.exe' -ErrorAction SilentlyContinue | Select-Object -First 1
+            $appExe = Get-ChildItem $dir -Filter 'Malvo App.exe' -ErrorAction SilentlyContinue | Select-Object -First 1
             if ($appExe) { break }
           }
-          if (-not $appExe) { throw 'Lumen App.exe not found' }
+          if (-not $appExe) { throw 'Malvo App.exe not found' }
           New-Item -ItemType Directory -Force -Path 'apps/installer/resources/payload' | Out-Null
           $payloadZip = Join-Path $PWD 'apps/installer/resources/payload/app.zip'
           if (Test-Path $payloadZip) { Remove-Item $payloadZip -Force }
@@ -112,10 +112,10 @@ jobs:
           $setup = $null
           foreach ($dir in @('target/release', 'apps/installer/target/release')) {
             if (-not (Test-Path $dir)) { continue }
-            $setup = Get-ChildItem $dir -Filter 'Lumen Setup.exe' -ErrorAction SilentlyContinue | Select-Object -First 1
+            $setup = Get-ChildItem $dir -Filter 'Malvo Setup.exe' -ErrorAction SilentlyContinue | Select-Object -First 1
             if ($setup) { break }
           }
-          if (-not $setup) { throw 'Lumen Setup.exe not found' }
+          if (-not $setup) { throw 'Malvo Setup.exe not found' }
           if ($setup.Length -lt 15MB) { throw "installer too small ($($setup.Length) bytes), payload missing" }
 
           $nsis = 'target/release/bundle/nsis'

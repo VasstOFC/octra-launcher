@@ -246,7 +246,7 @@
 								<nuxt-link
 									to="/app"
 									class="graphic gradient-border text-brand"
-									:aria-label="formatMessage(messages.LumenAppLabel)"
+									:aria-label="formatMessage(messages.MalvoAppLabel)"
 								>
 									<LumenIcon aria-hidden="true" />
 								</nuxt-link>
@@ -615,9 +615,9 @@ const messages = defineMessages({
 		id: 'landing.launcher.prism-launcher-label',
 		defaultMessage: 'Prism Launcher',
 	},
-	LumenAppLabel: {
+	MalvoAppLabel: {
 		id: 'landing.launcher.Lumen-app-label',
-		defaultMessage: 'Lumen App',
+		defaultMessage: 'Malvo App',
 	},
 	atlauncherLabel: {
 		id: 'landing.launcher.atlauncher-label',

@@ -292,7 +292,7 @@ const messages = defineMessages({
 	},
 	appVersion: {
 		id: 'app.settings.app-version',
-		defaultMessage: 'Lumen App {version}',
+		defaultMessage: 'Malvo App {version}',
 	},
 	macos: {
 		id: 'app.settings.operating-system.macos',

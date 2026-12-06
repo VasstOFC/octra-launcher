@@ -5,9 +5,9 @@ use std::path::PathBuf;
 use engine::InstallOptions;
 use serde::{Deserialize, Serialize};
 
-pub const APP_DISPLAY_NAME: &str = "Lumen App";
-pub const APP_EXECUTABLE: &str = "Lumen App.exe";
-pub const INSTALLER_EXECUTABLE: &str = "Lumen Setup.exe";
+pub const APP_DISPLAY_NAME: &str = "Malvo App";
+pub const APP_EXECUTABLE: &str = "Malvo App.exe";
+pub const INSTALLER_EXECUTABLE: &str = "Malvo Setup.exe";
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 #[serde(rename_all = "camelCase")]
@@ -80,7 +80,7 @@ pub async fn run_update(app: tauri::AppHandle, install_dir: PathBuf) -> Result<(
 	// Świeżą instalację obsługuje run_install (tam katalog docelowy może nie istnieć).
 	if !install_dir.join(APP_EXECUTABLE).is_file() {
 		return Err(format!(
-			"nie znaleziono instalacji Lumen App w {} — aktualizacja przerwana",
+			"nie znaleziono instalacji Malvo App w {} — aktualizacja przerwana",
 			install_dir.display()
 		));
 	}

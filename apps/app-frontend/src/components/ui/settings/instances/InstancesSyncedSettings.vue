@@ -334,7 +334,7 @@ async function removeSyncedServer(serverId: string) {
 				v-if="editorComponent"
 				v-model:value="commandHistory"
 				lang="mcfunction"
-				theme="Lumen"
+				theme="Malvo"
 				:print-margin="false"
 				class="command-history-editor ace-Lumen rounded-[20px] !border !border-solid !border-surface-5"
 				style="height: 420px; font-size: 0.875rem"

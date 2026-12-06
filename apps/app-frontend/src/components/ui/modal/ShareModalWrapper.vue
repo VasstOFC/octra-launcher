@@ -10,7 +10,7 @@ defineProps({
 	},
 	shareTitle: {
 		type: String,
-		default: 'Lumen',
+		default: 'Malvo',
 	},
 	shareText: {
 		type: String,

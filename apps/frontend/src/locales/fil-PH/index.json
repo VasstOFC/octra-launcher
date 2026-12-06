@@ -165,7 +165,7 @@
     "message": "Linux"
   },
   "app-marketing.download.linux-disclaimer": {
-    "message": "Ang bersiyong Linux ng Lumen App ay <issues-link>alam na may suliranin</issues-link> sa iilang mga sistema at kumpigurasyon. Kapag ang Lumen App ay hindi matatag sa iyong sistema, hinihikayat ka namin na subukan ang ibang mga aplikasyon tulad ng <prism-link>Prism Launcher</prism-link> upang mapadali ang pag-install ng kontentong Lumen."
+    "message": "Ang bersiyong Linux ng Malvo App ay <issues-link>alam na may suliranin</issues-link> sa iilang mga sistema at kumpigurasyon. Kapag ang Malvo App ay hindi matatag sa iyong sistema, hinihikayat ka namin na subukan ang ibang mga aplikasyon tulad ng <prism-link>Prism Launcher</prism-link> upang mapadali ang pag-install ng kontentong Lumen."
   },
   "app-marketing.download.mac": {
     "message": "Mac"
@@ -174,10 +174,10 @@
     "message": "Mga pagpipilian sa pagdownload"
   },
   "app-marketing.download.terms": {
-    "message": "Sa pagdownload ng Lumen App, sumasang-ayon ka sa aming <terms-link>Mga Tuntunin</terms-link> at <privacy-link>Patakaran sa Pribasiya</privacy-link>."
+    "message": "Sa pagdownload ng Malvo App, sumasang-ayon ka sa aming <terms-link>Mga Tuntunin</terms-link> at <privacy-link>Patakaran sa Pribasiya</privacy-link>."
   },
   "app-marketing.download.title": {
-    "message": "I-download ang Lumen App (Beta)"
+    "message": "I-download ang Malvo App (Beta)"
   },
   "app-marketing.download.windows": {
     "message": "Windows"
@@ -189,7 +189,7 @@
     "message": "Sundan ang mga proyekto"
   },
   "app-marketing.features.importing.description": {
-    "message": "I-import ang lahat ng mga paboritong profile mo galing sa launcher na dating ginagamit mo, at magsimula na sa Lumen App is iilang segundo!"
+    "message": "I-import ang lahat ng mga paboritong profile mo galing sa launcher na dating ginagamit mo, at magsimula na sa Malvo App is iilang segundo!"
   },
   "app-marketing.features.importing.gdlauncher-alt": {
     "message": "GDLauncher"
@@ -243,7 +243,7 @@
     "message": "% CPU"
   },
   "app-marketing.features.performance.description": {
-    "message": "Ang Lumen App ay mas mahusay mag-perform kaysa sa maraming nangungunang mod manager, gumagamit lamang ng 150 MB ng RAM!"
+    "message": "Ang Malvo App ay mas mahusay mag-perform kaysa sa maraming nangungunang mod manager, gumagamit lamang ng 150 MB ng RAM!"
   },
   "app-marketing.features.performance.discord": {
     "message": "Discord"
@@ -261,7 +261,7 @@
     "message": "< 150 MB"
   },
   "app-marketing.features.performance.Lumen-app": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "app-marketing.features.performance.one-billion-percent": {
     "message": "1 bilyong %"
@@ -279,7 +279,7 @@
     "message": "Performant"
   },
   "app-marketing.features.play.description": {
-    "message": "Gamitin ang Lumen App sa pagdownload at paglaro ng iyong mga paboritong mods at modpacks."
+    "message": "Gamitin ang Malvo App sa pagdownload at paglaro ng iyong mga paboritong mods at modpacks."
   },
   "app-marketing.features.play.title": {
     "message": "Malaro ang mga paboritong mod mo"
@@ -300,7 +300,7 @@
     "message": "'Di katulad ng ibang launcher"
   },
   "app-marketing.features.website.description": {
-    "message": "Ang Lumen App ay buong naka-integrate sa website, kaya maakses mo ang lahat ng itong paboritong proyekto galing sa app!"
+    "message": "Ang Malvo App ay buong naka-integrate sa website, kaya maakses mo ang lahat ng itong paboritong proyekto galing sa app!"
   },
   "app-marketing.features.website.title": {
     "message": "Website integration"
@@ -309,19 +309,19 @@
     "message": "na iyong nagamit dati"
   },
   "app-marketing.hero.app-screenshot-alt": {
-    "message": "Screenshot ng Lumen App na nakabukas ang pahinang 'Kontento' ng Cobblemon instance."
+    "message": "Screenshot ng Malvo App na nakabukas ang pahinang 'Kontento' ng Cobblemon instance."
   },
   "app-marketing.hero.description": {
-    "message": "Kaisa-isahang open-source launcher ang Lumen App na binibigyang-daan kang makapaglaro sa iyong mga paboritong mod, at mapanatili silang up to date, lahat sa iisang siksik na package."
+    "message": "Kaisa-isahang open-source launcher ang Malvo App na binibigyang-daan kang makapaglaro sa iyong mga paboritong mod, at mapanatili silang up to date, lahat sa iisang siksik na package."
   },
   "app-marketing.hero.download-button": {
-    "message": "I-download ang Lumen App"
+    "message": "I-download ang Malvo App"
   },
   "app-marketing.hero.download-Lumen-app": {
-    "message": "I-download ang Lumen App"
+    "message": "I-download ang Malvo App"
   },
   "app-marketing.hero.download-Lumen-app-for-os": {
-    "message": "I-download ang Lumen App para sa {os}"
+    "message": "I-download ang Malvo App para sa {os}"
   },
   "app-marketing.hero.minecraft-screenshot-alt": {
     "message": "Screenshot ng main menu screen ng Cobblemon instance."
@@ -1575,7 +1575,7 @@
     "message": "Pinasimpleng representasyon ng isang Minecraft window, na may logo ng Mojang Studios sa Lumen na berde."
   },
   "landing.launcher.Lumen-app-label": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "landing.launcher.prism-launcher-label": {
     "message": "Prism Launcher"
@@ -1764,7 +1764,7 @@
     "message": "Mga Produkto"
   },
   "layout.footer.products.app": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "layout.footer.products.plus": {
     "message": "Lumen+"
@@ -1821,7 +1821,7 @@
     "message": "Tumuklas"
   },
   "layout.nav.get-Lumen-app": {
-    "message": "Kunin ang Lumen App"
+    "message": "Kunin ang Malvo App"
   },
   "layout.nav.home": {
     "message": "Tahanan"
@@ -1830,7 +1830,7 @@
     "message": "Mag-host ng server"
   },
   "layout.nav.Lumen-app": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "layout.nav.Lumen-home-page": {
     "message": "Pahina ng tahanan ng Lumen"
@@ -2289,7 +2289,7 @@
     "message": "Hindi masuporta ng {title} ang {gameVersion} para sa {platform}"
   },
   "project.download.no-app": {
-    "message": "Wala kang Lumen App?"
+    "message": "Wala kang Malvo App?"
   },
   "project.download.platform-unsupported-tooltip": {
     "message": "Hindi masuport ng {title} ang {platform} para sa {gameVersion}"

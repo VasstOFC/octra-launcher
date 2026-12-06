@@ -142,7 +142,7 @@ async function onFlowComplete(ctx: CreationFlowContextValue) {
 				{
 					content_variant: 'modpack',
 					spec: {
-						platform: 'Lumen',
+						platform: 'Malvo',
 						project_id: ctx.modpackSelection.value.projectId,
 						version_id: ctx.modpackSelection.value.versionId,
 					},

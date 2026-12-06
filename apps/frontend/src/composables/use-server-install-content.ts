@@ -580,7 +580,7 @@ export function useServerInstallContent({
 			await client.archon.content_v1.installContent(currentServerId.value, currentWorldId.value, {
 				content_variant: 'modpack',
 				spec: {
-					platform: 'Lumen',
+					platform: 'Malvo',
 					project_id: config.modpackSelection.value.projectId,
 					version_id: config.modpackSelection.value.versionId,
 				},

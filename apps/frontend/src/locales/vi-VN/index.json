@@ -411,7 +411,7 @@
     "message": "Lượt tải"
   },
   "analytics.stat.monetization-banner.body": {
-    "message": "Chỉ lượt xem và lượt tải qua Lumen hợp lệ cho việc kiếm tiền và phải vượt qua bộ lọc chống gian lận. Lượt tải từ Lumen App yêu cầu người dùng phải đăng nhập. Vì tất cả các dự án đều có tỷ lệ lượt tải xuống hợp lệ tương đương nhau, doanh thu của bạn cũng không thay đổi đáng kể ngay cả khi tính toàn bộ lượt tải."
+    "message": "Chỉ lượt xem và lượt tải qua Lumen hợp lệ cho việc kiếm tiền và phải vượt qua bộ lọc chống gian lận. Lượt tải từ Malvo App yêu cầu người dùng phải đăng nhập. Vì tất cả các dự án đều có tỷ lệ lượt tải xuống hợp lệ tương đương nhau, doanh thu của bạn cũng không thay đổi đáng kể ngay cả khi tính toàn bộ lượt tải."
   },
   "analytics.stat.monetization-banner.learn-more": {
     "message": "Tìm hiểu thêm"
@@ -558,7 +558,7 @@
     "message": "Linux"
   },
   "app-marketing.download.linux-disclaimer": {
-    "message": "Các phiên bản Linux của Lumen App được <issues-link>biết là có vấn đề</issues-link> trên một số hệ thống và cấu hình nhất định. Nếu Lumen App không ổn định trên hệ thống của bạn, chúng tôi khuyến khích bạn thử các ứng dụng khác như <prism-link>Prism Launcher</prism-link> để dễ dàng cài đặt nội dung của Lumen."
+    "message": "Các phiên bản Linux của Malvo App được <issues-link>biết là có vấn đề</issues-link> trên một số hệ thống và cấu hình nhất định. Nếu Malvo App không ổn định trên hệ thống của bạn, chúng tôi khuyến khích bạn thử các ứng dụng khác như <prism-link>Prism Launcher</prism-link> để dễ dàng cài đặt nội dung của Lumen."
   },
   "app-marketing.download.mac": {
     "message": "Mac"
@@ -570,7 +570,7 @@
     "message": "Khi bạn tải Lumen, điều đó có nghĩa là bạn đã đồng ý với<terms-link>Điều khoản</terms-link> và<privacy-link>Chính sách bảo mật</privacy-link> của chúng tôi."
   },
   "app-marketing.download.title": {
-    "message": "Tải xuống Lumen App (Beta)"
+    "message": "Tải xuống Malvo App (Beta)"
   },
   "app-marketing.download.windows": {
     "message": "Windows"
@@ -582,7 +582,7 @@
     "message": "Theo dõi các dự án"
   },
   "app-marketing.features.importing.description": {
-    "message": "Nhập tất cả các hồ sơ yêu thích của bạn từ trình khởi chạy bạn đã sử dụng trước đó và bắt đầu với Lumen App chỉ trong vài giây!"
+    "message": "Nhập tất cả các hồ sơ yêu thích của bạn từ trình khởi chạy bạn đã sử dụng trước đó và bắt đầu với Malvo App chỉ trong vài giây!"
   },
   "app-marketing.features.importing.gdlauncher-alt": {
     "message": "GDLauncher"
@@ -675,7 +675,7 @@
     "message": "Hiệu năng"
   },
   "app-marketing.features.play.description": {
-    "message": "Sử dụng Lumen App để tải xuống và chơi với các mod và modpack yêu thích của bạn."
+    "message": "Sử dụng Malvo App để tải xuống và chơi với các mod và modpack yêu thích của bạn."
   },
   "app-marketing.features.play.title": {
     "message": "Chơi với các mod yêu thích của bạn"
@@ -696,7 +696,7 @@
     "message": "Khác biệt so với bất kỳ launcher nào"
   },
   "app-marketing.features.website.description": {
-    "message": "Lumen App được tích hợp hoàn toàn với trang web, vì vậy bạn có thể truy cập tất cả các dự án yêu thích của mình ngay từ ứng dụng!"
+    "message": "Malvo App được tích hợp hoàn toàn với trang web, vì vậy bạn có thể truy cập tất cả các dự án yêu thích của mình ngay từ ứng dụng!"
   },
   "app-marketing.features.website.title": {
     "message": "Tích hợp với trang web"
@@ -705,10 +705,10 @@
     "message": "bạn đã từng sử dụng trước đây"
   },
   "app-marketing.hero.app-screenshot-alt": {
-    "message": "Ảnh chụp màn hình Lumen App với một instance Cobblemon được mở ở trang \"Nội dung\"."
+    "message": "Ảnh chụp màn hình Malvo App với một instance Cobblemon được mở ở trang \"Nội dung\"."
   },
   "app-marketing.hero.description": {
-    "message": "Lumen App là một launcher mã nguồn mở độc đáo, cho phép bạn chơi các mod yêu thích và giữ chúng luôn được cập nhật, tất cả gói gọn trong một ứng dụng nhỏ gọn."
+    "message": "Malvo App là một launcher mã nguồn mở độc đáo, cho phép bạn chơi các mod yêu thích và giữ chúng luôn được cập nhật, tất cả gói gọn trong một ứng dụng nhỏ gọn."
   },
   "app-marketing.hero.download-button": {
     "message": "Tải App Lumen"
@@ -717,7 +717,7 @@
     "message": "Tải App Lumen"
   },
   "app-marketing.hero.download-Lumen-app-for-os": {
-    "message": "Tải xuống Lumen App cho {os}"
+    "message": "Tải xuống Malvo App cho {os}"
   },
   "app-marketing.hero.minecraft-screenshot-alt": {
     "message": "Ảnh chụp màn hình menu chính của instance Cobblemon."

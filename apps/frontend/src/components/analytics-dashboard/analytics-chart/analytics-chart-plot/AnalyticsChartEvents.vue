@@ -602,7 +602,7 @@ function getEventGroupKey(event: AnalyticsChartEvent): string {
 }
 
 function isLumenEventGroup(group: EventGroup) {
-	return group.groupKey === 'Lumen'
+	return group.groupKey === 'Malvo'
 }
 
 function isProjectEventGroup(group: EventGroup) {

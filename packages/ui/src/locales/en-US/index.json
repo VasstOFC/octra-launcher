@@ -3003,16 +3003,16 @@
     "defaultMessage": "Keep files updated when the server changes"
   },
   "modal.open-in-app.get-app": {
-    "defaultMessage": "Get Lumen App"
+    "defaultMessage": "Get Malvo App"
   },
   "modal.open-in-app.opening-automatically": {
-    "defaultMessage": "The Lumen App will open automatically..."
+    "defaultMessage": "The Malvo App will open automatically..."
   },
   "modal.open-in-app.title": {
-    "defaultMessage": "Opening Lumen App"
+    "defaultMessage": "Opening Malvo App"
   },
   "modal.open-in-app.why-use": {
-    "defaultMessage": "Why use the Lumen App"
+    "defaultMessage": "Why use the Malvo App"
   },
   "notification.error.title": {
     "defaultMessage": "An error occurred"
@@ -5268,7 +5268,7 @@
     "defaultMessage": "New server"
   },
   "servers.list-empty.no-servers-description": {
-    "defaultMessage": "Install mods, invite friends, and play together all from the Lumen App."
+    "defaultMessage": "Install mods, invite friends, and play together all from the Malvo App."
   },
   "servers.list-empty.one-click-mod-installs-description": {
     "defaultMessage": "Pick your favorite mods and we handle the rest."
@@ -5277,7 +5277,7 @@
     "defaultMessage": "One-click mod installs"
   },
   "servers.list-empty.play-with-friends-description": {
-    "defaultMessage": "Invite friends to play your server with one-click play from the Lumen App."
+    "defaultMessage": "Invite friends to play your server with one-click play from the Malvo App."
   },
   "servers.list-empty.play-with-friends-title": {
     "defaultMessage": "Play with friends"
@@ -5811,7 +5811,7 @@
     "defaultMessage": "Dark"
   },
   "settings.display.theme.description": {
-    "defaultMessage": "Select your preferred color theme for Lumen App."
+    "defaultMessage": "Select your preferred color theme for Malvo App."
   },
   "settings.display.theme.light": {
     "defaultMessage": "Light"
@@ -5856,7 +5856,7 @@
     "defaultMessage": "Search results"
   },
   "settings.language.coverage.app-tooltip": {
-    "defaultMessage": "About {percentage}% of the Lumen App is available in this language."
+    "defaultMessage": "About {percentage}% of the Malvo App is available in this language."
   },
   "settings.language.coverage.label": {
     "defaultMessage": "{percentage}% supported"

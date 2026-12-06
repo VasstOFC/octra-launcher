@@ -5,7 +5,7 @@
 			class="universal-card mx-auto flex w-full max-w-[27rem] flex-col gap-6 border border-solid border-surface-5 !p-6 text-center"
 		>
 			<div class="flex flex-col gap-2">
-				<h1 class="m-0 text-2xl font-semibold text-contrast">Opening Lumen App...</h1>
+				<h1 class="m-0 text-2xl font-semibold text-contrast">Opening Malvo App...</h1>
 				<p class="m-0 text-left text-primary">
 					If the app doesn’t open, use the button below to finish signing in.
 				</p>
@@ -316,7 +316,7 @@ const messages = defineMessages({
 	},
 	chooseAccountLabel: {
 		id: 'auth.sign-in.choose-account',
-		defaultMessage: 'Choose an account to use in Lumen App',
+		defaultMessage: 'Choose an account to use in Malvo App',
 	},
 	addAccountLabel: {
 		id: 'auth.sign-in.add-account',
@@ -358,11 +358,11 @@ const messages = defineMessages({
 	launcherSignInCompleteDescription: {
 		id: 'auth.sign-in.launcher.complete.description',
 		defaultMessage:
-			'We’re returning you to the Lumen App. If nothing happens, use the button below.',
+			'We’re returning you to the Malvo App. If nothing happens, use the button below.',
 	},
 	returnToLauncherButton: {
 		id: 'auth.sign-in.launcher.complete.return-button',
-		defaultMessage: 'Open Lumen App',
+		defaultMessage: 'Open Malvo App',
 	},
 	goToWebsiteButton: {
 		id: 'auth.sign-in.launcher.complete.go-to-website',

@@ -1594,16 +1594,16 @@ const updatePopupMessages = defineMessages({
 	},
 	meteredBody: {
 		id: 'app.update-popup.body.metered',
-		defaultMessage: `Lumen App v{version} is available now! Since you're on a metered network, we didn't automatically download it.`,
+		defaultMessage: `Malvo App v{version} is available now! Since you're on a metered network, we didn't automatically download it.`,
 	},
 	downloadedBody: {
 		id: 'app.update-popup.body.download-complete',
-		defaultMessage: `Lumen App v{version} has finished downloading. Reload to update now, or automatically when you close Lumen App.`,
+		defaultMessage: `Malvo App v{version} has finished downloading. Reload to update now, or automatically when you close Malvo App.`,
 	},
 	linuxBody: {
 		id: 'app.update-popup.body.linux',
 		defaultMessage:
-			'Lumen App v{version} is available. Use your package manager to update for the latest features and fixes!',
+			'Malvo App v{version} is available. Use your package manager to update for the latest features and fixes!',
 	},
 	reload: {
 		id: 'app.update-popup.reload',

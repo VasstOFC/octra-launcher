@@ -45,7 +45,7 @@ if (contentWorldId) {
 		})
 
 		const modpackProjectId =
-			content.modpack?.spec.platform === 'Lumen' ? content.modpack.spec.project_id : null
+			content.modpack?.spec.platform === 'Malvo' ? content.modpack.spec.project_id : null
 
 		if (modpackProjectId) {
 			await queryClient.ensureQueryData({

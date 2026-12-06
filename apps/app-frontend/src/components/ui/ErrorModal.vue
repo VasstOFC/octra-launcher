@@ -94,7 +94,7 @@ defineExpose({
 			supportLink.value = 'https://support.modrinth.com'
 			metadata.value.instanceId = context.instanceId
 		} else if (source === 'state_init') {
-			title.value = 'Error initializing Lumen App'
+			title.value = 'Error initializing Malvo App'
 			errorType.value = 'state_init'
 			supportLink.value = 'https://support.modrinth.com'
 		} else {
@@ -191,14 +191,14 @@ async function copyToClipboard(text) {
 						</p>
 						<ul>
 							<li>Wait about an hour before trying again</li>
-							<li>Restart Lumen App after waiting</li>
+							<li>Restart Malvo App after waiting</li>
 							<li>Sign in once — avoid rapid retries</li>
 						</ul>
 					</template>
 					<template v-else-if="metadata.network">
 						<h3>Network issues</h3>
 						<p>
-							It looks like there were issues with the Lumen App connecting to Microsoft's servers.
+							It looks like there were issues with the Malvo App connecting to Microsoft's servers.
 							This is often the result of a poor connection, so we recommend trying again to see if
 							it works. If issues continue to persist, follow the steps in
 							<a
@@ -212,7 +212,7 @@ async function copyToClipboard(text) {
 					<template v-else-if="metadata.hostsFile">
 						<h3>Network issues</h3>
 						<p>
-							The Lumen App tried to connect to Microsoft / Xbox / Minecraft services, but the
+							The Malvo App tried to connect to Microsoft / Xbox / Minecraft services, but the
 							remote server rejected the connection. This may indicate that these services are
 							blocked by the hosts file. Please visit
 							<a
@@ -251,7 +251,7 @@ async function copyToClipboard(text) {
 					<template v-if="metadata.readOnly">
 						<h3>Change directory permissions</h3>
 						<p>
-							It looks like the Lumen App is unable to write to the directory you selected. Please
+							It looks like the Malvo App is unable to write to the directory you selected. Please
 							adjust the permissions of the directory and try again or cancel the directory change.
 						</p>
 					</template>
@@ -264,7 +264,7 @@ async function copyToClipboard(text) {
 					</template>
 					<template v-else>
 						<p>
-							The Lumen App is unable to migrate to the new directory you selected. Please contact
+							The Malvo App is unable to migrate to the new directory you selected. Please contact
 							support for help or cancel the directory change.
 						</p>
 					</template>
@@ -280,7 +280,7 @@ async function copyToClipboard(text) {
 				</template>
 				<template v-else-if="errorType === 'state_init'">
 					<p>
-						Lumen App failed to load correctly. This may be because of a corrupted file, or because
+						Malvo App failed to load correctly. This may be because of a corrupted file, or because
 						the app is missing crucial files.
 					</p>
 					<p>You may be able to fix it through one of the following ways:</p>
@@ -290,7 +290,7 @@ async function copyToClipboard(text) {
 					</ul>
 				</template>
 				<template v-else-if="errorType === 'no_loader_version'">
-					<p>The Lumen App failed to find the loader version for this instance.</p>
+					<p>The Malvo App failed to find the loader version for this instance.</p>
 					<p>To resolve this, you need to repair the instance. Click the button below to do so.</p>
 					<div class="cta-button">
 						<button class="btn btn-primary" :disabled="loadingRepair" @click="repairInstance">

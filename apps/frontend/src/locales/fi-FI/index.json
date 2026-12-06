@@ -45,7 +45,7 @@
     "message": "Linux"
   },
   "app-marketing.download.linux-disclaimer": {
-    "message": "Lumen Appin Linux versioilla <issues-link>tunnetaan olevan ongelmia</issues-link> tietyillä järjestelmillä ja asetuksilla. Jos Lumen App on epävakaa järjestelmälläsi, kannustamme sinua kokeilemaan toisia sovelluksia kuten <prism-link>Prism Launcher</prism-link> asentaaksesi helposti Lumen sisältöä."
+    "message": "Malvo Appin Linux versioilla <issues-link>tunnetaan olevan ongelmia</issues-link> tietyillä järjestelmillä ja asetuksilla. Jos Malvo App on epävakaa järjestelmälläsi, kannustamme sinua kokeilemaan toisia sovelluksia kuten <prism-link>Prism Launcher</prism-link> asentaaksesi helposti Lumen sisältöä."
   },
   "app-marketing.download.mac": {
     "message": "Mac"
@@ -57,7 +57,7 @@
     "message": "Lataamalla Modrint sovelluksen, sinä hyväksyt meidän <terms-link>Ehdot</terms-link> Ja <privacy-link>Tietosuojakäytännöt</privacy-link>."
   },
   "app-marketing.download.title": {
-    "message": "Lataa Lumen App (Beta)"
+    "message": "Lataa Malvo App (Beta)"
   },
   "app-marketing.download.windows": {
     "message": "Windows"
@@ -69,7 +69,7 @@
     "message": "Seuraa projekteja"
   },
   "app-marketing.features.importing.description": {
-    "message": "Tuo kaikki lempi profiilisi launcherista jota käytit ennen, ja aloita Lumen Appin käyttö sekunneissa!"
+    "message": "Tuo kaikki lempi profiilisi launcherista jota käytit ennen, ja aloita Malvo Appin käyttö sekunneissa!"
   },
   "app-marketing.features.importing.gdlauncher-alt": {
     "message": "GDLauncher"
@@ -123,7 +123,7 @@
     "message": "% CPU"
   },
   "app-marketing.features.performance.description": {
-    "message": "Lumen App toimii paremmin kuin monet johtavat modinhallintaohjelmat ja käyttää vain 150 MT RAM-muistia!"
+    "message": "Malvo App toimii paremmin kuin monet johtavat modinhallintaohjelmat ja käyttää vain 150 MT RAM-muistia!"
   },
   "app-marketing.features.performance.discord": {
     "message": "Discord"
@@ -141,7 +141,7 @@
     "message": "< 150 MT"
   },
   "app-marketing.features.performance.Lumen-app": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "app-marketing.features.performance.one-billion-percent": {
     "message": "1 miljardi %"
@@ -180,7 +180,7 @@
     "message": "Erilainen kuin mikään muu launcheri"
   },
   "app-marketing.features.website.description": {
-    "message": "Lumen App on täysin integroitu sivuston kanssa, jotta saat pääsyn kaikkiin lempi projekteihisi appin kautta!"
+    "message": "Malvo App on täysin integroitu sivuston kanssa, jotta saat pääsyn kaikkiin lempi projekteihisi appin kautta!"
   },
   "app-marketing.features.website.title": {
     "message": "Nettisivu integraatio"
@@ -189,19 +189,19 @@
     "message": "jota olet käyttänyt ennen"
   },
   "app-marketing.hero.app-screenshot-alt": {
-    "message": "Kuvakaappaus Lumen Appista jossa on Cobblemon instanssi auki sisältö sivulle."
+    "message": "Kuvakaappaus Malvo Appista jossa on Cobblemon instanssi auki sisältö sivulle."
   },
   "app-marketing.hero.description": {
-    "message": "Lumen App on uniikki, avoimen lähdekoodin launcheri joka antaa sinun pelata lempi modeillasi, ja pitää ne ajantasalla, kaikki yhdessä siistissä pakkauksessa."
+    "message": "Malvo App on uniikki, avoimen lähdekoodin launcheri joka antaa sinun pelata lempi modeillasi, ja pitää ne ajantasalla, kaikki yhdessä siistissä pakkauksessa."
   },
   "app-marketing.hero.download-button": {
-    "message": "Lataa Lumen App"
+    "message": "Lataa Malvo App"
   },
   "app-marketing.hero.download-Lumen-app": {
-    "message": "Lataa Lumen App"
+    "message": "Lataa Malvo App"
   },
   "app-marketing.hero.download-Lumen-app-for-os": {
-    "message": "Lataa Lumen App alustalle {os}"
+    "message": "Lataa Malvo App alustalle {os}"
   },
   "app-marketing.hero.minecraft-screenshot-alt": {
     "message": "Kuvakaappaus Cobblemon instanssin pää valikko näytöstä."
@@ -774,7 +774,7 @@
     "message": "ATLauncher"
   },
   "landing.launcher.Lumen-app-label": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "landing.launcher.prism-launcher-label": {
     "message": "Prism Launcher"
@@ -834,7 +834,7 @@
     "message": "Tuotteet"
   },
   "layout.footer.products.app": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "layout.footer.products.plus": {
     "message": "Lumen+"
@@ -873,7 +873,7 @@
     "message": "Hostaa palvelin"
   },
   "layout.nav.Lumen-app": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "layout.nav.organizations": {
     "message": "Organisaatiot"

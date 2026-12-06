@@ -59,7 +59,7 @@ const messages = defineMessages({
 	},
 	telemetryDescription: {
 		id: 'app.settings.privacy.telemetry.description',
-		defaultMessage: 'Usage analytics stay off in Lumen App.',
+		defaultMessage: 'Usage analytics stay off in Malvo App.',
 	},
 })
 

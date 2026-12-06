@@ -2733,16 +2733,16 @@
     "defaultMessage": "서버 변경 시 파일 자동 업데이트"
   },
   "modal.open-in-app.get-app": {
-    "defaultMessage": "Lumen App 받기"
+    "defaultMessage": "Malvo App 받기"
   },
   "modal.open-in-app.opening-automatically": {
-    "defaultMessage": "Lumen App이 자동으로 열립니다..."
+    "defaultMessage": "Malvo App이 자동으로 열립니다..."
   },
   "modal.open-in-app.title": {
-    "defaultMessage": "Lumen App 여는 중"
+    "defaultMessage": "Malvo App 여는 중"
   },
   "modal.open-in-app.why-use": {
-    "defaultMessage": "Lumen App을 사용하는 이유"
+    "defaultMessage": "Malvo App을 사용하는 이유"
   },
   "notification.error.title": {
     "defaultMessage": "오류가 발생했습니다"

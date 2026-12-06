@@ -71,9 +71,9 @@ impl DiscordGuard {
         }
 
         let activity = Activity::new()
-            .details("Lumen App")
+            .details("Malvo App")
             .state(msg)
-            .assets(Assets::new().large_text("Lumen App"));
+            .assets(Assets::new().large_text("Malvo App"));
 
         // Attempt to set the activity
         // If the existing connection fails, attempt to reconnect and try again

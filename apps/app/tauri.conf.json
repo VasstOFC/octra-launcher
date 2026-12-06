@@ -62,9 +62,9 @@
 			}
 		]
 	},
-	"productName": "Lumen App",
+	"productName": "Malvo App",
 	"version": "../app-frontend/package.json",
-	"mainBinaryName": "Lumen App",
+	"mainBinaryName": "Malvo App",
 	"identifier": "OctraApp",
 	"plugins": {
 		"deep-link": {

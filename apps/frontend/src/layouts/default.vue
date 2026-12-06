@@ -356,9 +356,9 @@
 					>
 						<DownloadIcon aria-hidden="true" />
 						<span class="hidden md:contents">{{
-							formatMessage(navMenuMessages.getLumenApp)
+							formatMessage(navMenuMessages.getMalvoApp)
 						}}</span>
-						<span class="contents md:hidden">{{ formatMessage(navMenuMessages.LumenApp) }}</span>
+						<span class="contents md:hidden">{{ formatMessage(navMenuMessages.MalvoApp) }}</span>
 					</ButtonLink>
 				</template>
 			</div>
@@ -1027,13 +1027,13 @@ const navMenuMessages = defineMessages({
 		id: 'layout.nav.host-a-server',
 		defaultMessage: 'Host a server',
 	},
-	getLumenApp: {
+	getMalvoApp: {
 		id: 'layout.nav.get-Lumen-app',
-		defaultMessage: 'Get Lumen App',
+		defaultMessage: 'Get Malvo App',
 	},
-	LumenApp: {
+	MalvoApp: {
 		id: 'layout.nav.Lumen-app',
-		defaultMessage: 'Lumen App',
+		defaultMessage: 'Malvo App',
 	},
 })
 
@@ -1190,7 +1190,7 @@ useHead({
 	],
 })
 useSeoMeta({
-	title: 'Lumen',
+	title: 'Malvo',
 	description: () =>
 		formatMessage({
 			id: 'layout.meta.description',
@@ -1198,13 +1198,13 @@ useSeoMeta({
 				'Download Minecraft mods, plugins, datapacks, shaders, resourcepacks, and modpacks on Lumen. ' +
 				'Discover and publish projects on Lumen with a modern, easy to use interface and API.',
 		}),
-	publisher: 'Lumen',
+	publisher: 'Malvo',
 	themeColor: '#1bd96a',
 	colorScheme: 'dark light',
 
 	// OpenGraph
-	ogTitle: 'Lumen',
-	ogSiteName: 'Lumen',
+	ogTitle: 'Malvo',
+	ogSiteName: 'Malvo',
 	ogDescription: () =>
 		formatMessage({
 			id: 'layout.meta.og-description',

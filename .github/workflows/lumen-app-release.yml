@@ -1,4 +1,4 @@
-name: Lumen App release
+name: Malvo App release
 
 on:
   push:
@@ -59,7 +59,7 @@ jobs:
           }
           Copy-Item packages/app-lib/.env.prod packages/app-lib/.env -Force
 
-      - name: Build Lumen App (updater payload)
+      - name: Build Malvo App (updater payload)
         env:
           TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
           TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY_PASSWORD }}
@@ -84,7 +84,7 @@ jobs:
             return $null
           }
 
-          $appExe = Find-ReleaseExe @('Lumen App.exe', 'Octra App.exe')
+          $appExe = Find-ReleaseExe @('Malvo App.exe', 'Octra App.exe')
           if (-not $appExe) {
             Write-Host 'Release dirs:'
             @('target/release', 'apps/app/target/release') | ForEach-Object {
@@ -94,7 +94,7 @@ jobs:
                 Write-Host "missing: $_"
               }
             }
-            throw 'Lumen App.exe not found in target/release'
+            throw 'Malvo App.exe not found in target/release'
           }
           Write-Host "Using $($appExe.FullName)"
           New-Item -ItemType Directory -Force -Path 'apps/installer/resources/payload' | Out-Null
@@ -119,7 +119,7 @@ jobs:
             $dirs = @('target/release', 'apps/installer/target/release')
             foreach ($dir in $dirs) {
               if (-not (Test-Path $dir)) { continue }
-              foreach ($name in @('Lumen Setup.exe', 'Octra Setup.exe')) {
+              foreach ($name in @('Malvo Setup.exe', 'Octra Setup.exe')) {
                 $hit = Get-ChildItem $dir -Filter $name -ErrorAction SilentlyContinue | Select-Object -First 1
                 if ($hit) { return $hit }
               }
@@ -127,7 +127,7 @@ jobs:
             return $null
           }
           $setup = Find-SetupExe
-          if (-not $setup) { throw 'Lumen Setup.exe not found after build' }
+          if (-not $setup) { throw 'Malvo Setup.exe not found after build' }
           $setupSize = $setup.Length
           if ($setupSize -lt 15MB) {
             throw "$($setup.Name) is too small ($setupSize bytes) — app.zip was not embedded"
@@ -142,13 +142,13 @@ jobs:
           $setup = $null
           foreach ($dir in @('target/release', 'apps/installer/target/release')) {
             if (-not (Test-Path $dir)) { continue }
-            foreach ($name in @('Lumen Setup.exe', 'Octra Setup.exe')) {
+            foreach ($name in @('Malvo Setup.exe', 'Octra Setup.exe')) {
               $setup = Get-ChildItem $dir -Filter $name -ErrorAction SilentlyContinue | Select-Object -First 1
               if ($setup) { break }
             }
             if ($setup) { break }
           }
-          if (-not $setup) { throw 'Lumen Setup.exe not found in target/release' }
+          if (-not $setup) { throw 'Malvo Setup.exe not found in target/release' }
           $out = 'dist-installer'
           New-Item -ItemType Directory -Force -Path $out | Out-Null
           Copy-Item $setup.FullName "$out/Lumen-setup.exe"
@@ -158,7 +158,7 @@ jobs:
           if ($sig) {
             Copy-Item $sig.FullName "$out/Lumen-setup.nsis.zip.sig"
             $signature = (Get-Content $sig.FullName -Raw).Trim()
-            $notes = "Lumen App $($env:VERSION) — nowy launcher. Zastępuje Octra Launcher."
+            $notes = "Malvo App $($env:VERSION) — nowy launcher. Zastępuje Octra Launcher."
             $url = "https://github.com/$($env:GITHUB_REPOSITORY)/releases/download/v$($env:VERSION)/Lumen-setup.nsis.zip"
             $manifest = [ordered]@{
               version = $env:VERSION
@@ -185,10 +185,10 @@ jobs:
             'dist-installer/Lumen-setup.nsis.zip.sig',
             'dist-installer/latest.json'
           ) | Where-Object { Test-Path $_ }
-          $notes = "Lumen App $($env:VERSION) replaces Octra Launcher. Instances import from .octralauncher on first launch."
+          $notes = "Malvo App $($env:VERSION) replaces Octra Launcher. Instances import from .octralauncher on first launch."
           gh release view $tag 2>$null
           if ($LASTEXITCODE -eq 0) {
             gh release upload $tag @files --clobber
           } else {
-            gh release create $tag @files --title "Lumen App $tag" --notes $notes --latest
+            gh release create $tag @files --title "Malvo App $tag" --notes $notes --latest
           }

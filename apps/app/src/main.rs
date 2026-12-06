@@ -149,7 +149,7 @@ struct SetupUpdateInfo {
     size: Option<u64>,
 }
 
-/// Sprawdza, czy dla danej wersji istnieje instalator custom (Lumen Setup)
+/// Sprawdza, czy dla danej wersji istnieje instalator custom (Malvo Setup)
 /// z wbudowanym payloadem. Zwraca URL i rozmiar albo None (fallback na NSIS).
 fn http_error(context: &str, error: impl std::fmt::Display) -> theseus::Error {
     theseus::Error::from(theseus::ErrorKind::OtherError(format!("{context}: {error}")))
@@ -295,7 +295,7 @@ fn launch_installer_update(setup_path: String) -> api::Result<()> {
 fn steer_nsis_updates_to_current_dir() {
     use winreg::{enums::*, RegKey};
 
-    const NSIS_RESTORE_KEY: &str = r"Software\OctraApp\Lumen App";
+    const NSIS_RESTORE_KEY: &str = r"Software\OctraApp\Malvo App";
 
     let Some(exe_dir) = std::env::current_exe()
         .ok()
@@ -352,7 +352,7 @@ fn main() {
 
     let _log_guard = theseus::start_logger(&tauri_context.config().identifier);
 
-    tracing::info!("Initialized tracing subscriber. Loading Lumen App!");
+    tracing::info!("Initialized tracing subscriber. Loading Malvo App!");
 
     let mut builder = tauri::Builder::default();
 
@@ -637,7 +637,7 @@ fn main() {
                     DialogBuilder::message()
                         .set_level(MessageLevel::Error)
                         .set_title("Initialization error")
-                        .set_text("Your Microsoft Edge WebView2 installation is corrupt.\n\nMicrosoft Edge WebView2 is required to run Lumen App.\n\nInstall or repair WebView2 from Microsoft, then try again.")
+                        .set_text("Your Microsoft Edge WebView2 installation is corrupt.\n\nMicrosoft Edge WebView2 is required to run Malvo App.\n\nInstall or repair WebView2 from Microsoft, then try again.")
                         .alert()
                         .show()
                         .unwrap();

@@ -222,7 +222,7 @@
     "message": "Frissítés"
   },
   "analytics.download-source.app": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "analytics.download-source.website": {
     "message": "A Lumen weboldala"
@@ -408,7 +408,7 @@
     "message": "Letöltések"
   },
   "analytics.stat.monetization-banner.body": {
-    "message": "Csak a Lumenon keresztül történő megtekintések és letöltések jogosultak bevételszerzésre, és át kell menniük a csalásmegelőző szűrésen. A Lumen App letöltéséhez a felhasználónak be kell jelentkeznie. Mivel az összes projekt esetében hasonló azoknak a letöltéseknek az aránya, amelyek bevételt generálnak, a bevételed nem változna jelentősen, ha az összes letöltést figyelembe vennénk."
+    "message": "Csak a Lumenon keresztül történő megtekintések és letöltések jogosultak bevételszerzésre, és át kell menniük a csalásmegelőző szűrésen. A Malvo App letöltéséhez a felhasználónak be kell jelentkeznie. Mivel az összes projekt esetében hasonló azoknak a letöltéseknek az aránya, amelyek bevételt generálnak, a bevételed nem változna jelentősen, ha az összes letöltést figyelembe vennénk."
   },
   "analytics.stat.monetization-banner.learn-more": {
     "message": "Tudj meg többet"
@@ -546,7 +546,7 @@
     "message": "Linux"
   },
   "app-marketing.download.linux-disclaimer": {
-    "message": "A Linux verziója a Lumen Appnak <issues-link>problémái vannak</issues-link> bizonyos rendszereken és a konfigurációkon. Ha a Lumen App instabil a rendszereden akkor próbáld ki a <prism-link>Prism Launcher</prism-link>t, ahol nagyon könnyen lehet Lumen tartalmat telepíteni."
+    "message": "A Linux verziója a Malvo Appnak <issues-link>problémái vannak</issues-link> bizonyos rendszereken és a konfigurációkon. Ha a Malvo App instabil a rendszereden akkor próbáld ki a <prism-link>Prism Launcher</prism-link>t, ahol nagyon könnyen lehet Lumen tartalmat telepíteni."
   },
   "app-marketing.download.mac": {
     "message": "Mac"
@@ -555,10 +555,10 @@
     "message": "Letöltési opciók"
   },
   "app-marketing.download.terms": {
-    "message": "A Lumen App letöltésével elfogadod a <terms-link>feltételeket</terms-link> és a <privacy-link>biztonsági szabályzatot</privacy-link>."
+    "message": "A Malvo App letöltésével elfogadod a <terms-link>feltételeket</terms-link> és a <privacy-link>biztonsági szabályzatot</privacy-link>."
   },
   "app-marketing.download.title": {
-    "message": "A Lumen App letöltése (béta)"
+    "message": "A Malvo App letöltése (béta)"
   },
   "app-marketing.download.windows": {
     "message": "Windows"
@@ -570,7 +570,7 @@
     "message": "Projektek követése"
   },
   "app-marketing.features.importing.description": {
-    "message": "Importáld az összes kedvenc profilodat a korábban használt indítóból, és néhány másodperc alatt elindíthatod a Lumen Appot!"
+    "message": "Importáld az összes kedvenc profilodat a korábban használt indítóból, és néhány másodperc alatt elindíthatod a Malvo Appot!"
   },
   "app-marketing.features.importing.gdlauncher-alt": {
     "message": "GDLauncher"
@@ -624,7 +624,7 @@
     "message": "% CPU"
   },
   "app-marketing.features.performance.description": {
-    "message": "A Lumen App jobb teljesítményt nyújt, mint sok vezető modkezelő, és csak 150 MB RAM-ot használ!"
+    "message": "A Malvo App jobb teljesítményt nyújt, mint sok vezető modkezelő, és csak 150 MB RAM-ot használ!"
   },
   "app-marketing.features.performance.discord": {
     "message": "Discord"
@@ -645,7 +645,7 @@
     "message": "< 150 MB"
   },
   "app-marketing.features.performance.Lumen-app": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "app-marketing.features.performance.one-billion-percent": {
     "message": "1 milliárd %"
@@ -663,7 +663,7 @@
     "message": "Teljesítmény"
   },
   "app-marketing.features.play.description": {
-    "message": "Használd a Lumen Appot kedvenc modjaid és modcsomagjaid letöltéséhez és játszásához."
+    "message": "Használd a Malvo Appot kedvenc modjaid és modcsomagjaid letöltéséhez és játszásához."
   },
   "app-marketing.features.play.title": {
     "message": "Játssz a kedvenc modjaiddal"
@@ -684,7 +684,7 @@
     "message": "Más, mint bármely indító"
   },
   "app-marketing.features.website.description": {
-    "message": "A Lumen App teljes mértékben integrálva van a weboldallal, így az alkalmazásból elérheted az összes kedvenc projektedet!"
+    "message": "A Malvo App teljes mértékben integrálva van a weboldallal, így az alkalmazásból elérheted az összes kedvenc projektedet!"
   },
   "app-marketing.features.website.title": {
     "message": "Weboldal integráció"
@@ -693,19 +693,19 @@
     "message": "amit eddig használtál"
   },
   "app-marketing.hero.app-screenshot-alt": {
-    "message": "A Lumen App képernyőképe, amelyen a Cobblemon modcsomag a „Tartalom” oldalon van megnyitva."
+    "message": "A Malvo App képernyőképe, amelyen a Cobblemon modcsomag a „Tartalom” oldalon van megnyitva."
   },
   "app-marketing.hero.description": {
-    "message": "A Lumen App egy egyedülálló, nyílt forráskódú kliens, amely lehetővé teszi, hogy kedvenc modjaidat játssz, és naprakészen tartsd őket, mindezt egy kis, praktikus csomagban."
+    "message": "A Malvo App egy egyedülálló, nyílt forráskódú kliens, amely lehetővé teszi, hogy kedvenc modjaidat játssz, és naprakészen tartsd őket, mindezt egy kis, praktikus csomagban."
   },
   "app-marketing.hero.download-button": {
-    "message": "A Lumen App letöltése"
+    "message": "A Malvo App letöltése"
   },
   "app-marketing.hero.download-Lumen-app": {
-    "message": "A Lumen App letöltése"
+    "message": "A Malvo App letöltése"
   },
   "app-marketing.hero.download-Lumen-app-for-os": {
-    "message": "A Lumen App letöltése {os} rendszerre"
+    "message": "A Malvo App letöltése {os} rendszerre"
   },
   "app-marketing.hero.minecraft-screenshot-alt": {
     "message": "A Cobblemon modcsomag főmenüjének képernyőképe."
@@ -2445,7 +2445,7 @@
     "message": "A Minecraft ablak egyszerűsített ábrázolása, a Mojang Studios logójával Lumen-zöldben."
   },
   "landing.launcher.Lumen-app-label": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "landing.launcher.prism-launcher-label": {
     "message": "Prism Launcher"
@@ -2643,7 +2643,7 @@
     "message": "Termékek"
   },
   "layout.footer.products.app": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "layout.footer.products.plus": {
     "message": "Lumen+"
@@ -2709,7 +2709,7 @@
     "message": "Felfedezés"
   },
   "layout.nav.get-Lumen-app": {
-    "message": "Szerezd meg a Lumen Appot"
+    "message": "Szerezd meg a Malvo Appot"
   },
   "layout.nav.home": {
     "message": "Kezdőlap"
@@ -2718,7 +2718,7 @@
     "message": "Hozz létre egy szervert"
   },
   "layout.nav.Lumen-app": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "layout.nav.Lumen-home-page": {
     "message": "Lumen kezdőlap"
@@ -2763,19 +2763,19 @@
     "message": "A megosztott tartalmakat automatikusan naprakészen tartja"
   },
   "modal.shared-instance.open-in-app.get-app": {
-    "message": "Szerezd meg a Lumen Appot"
+    "message": "Szerezd meg a Malvo Appot"
   },
   "modal.shared-instance.open-in-app.managed-by": {
     "message": "Kezelő:"
   },
   "modal.shared-instance.open-in-app.opening-automatically": {
-    "message": "A Lumen App automatikusan megnyílik..."
+    "message": "A Malvo App automatikusan megnyílik..."
   },
   "modal.shared-instance.open-in-app.title": {
-    "message": "A Lumen App megnyitása…"
+    "message": "A Malvo App megnyitása…"
   },
   "modal.shared-instance.open-in-app.why-use": {
-    "message": "Miért érdemes a Lumen Appot használni?"
+    "message": "Miért érdemes a Malvo Appot használni?"
   },
   "moderation.moderate": {
     "message": "Moderálás"
@@ -3351,13 +3351,13 @@
     "message": "A(z) {title} nem támogatja ezt a verziót: {platform} {gameVersion}"
   },
   "project.download.install-with-app": {
-    "message": "Letöltés a Lumen Appal"
+    "message": "Letöltés a Malvo Appal"
   },
   "project.download.manually": {
     "message": "Letöltés manuálisan"
   },
   "project.download.no-app": {
-    "message": "Nincs meg a Lumen App? "
+    "message": "Nincs meg a Malvo App? "
   },
   "project.download.no-game-versions-found": {
     "message": "Játékverzió nem található"
@@ -4614,7 +4614,7 @@
     "message": "év"
   },
   "settings.billing.midas.benefits.ad-free": {
-    "message": "Reklámmentes böngészés a Lumen.com-on és a Lumen App-ban"
+    "message": "Reklámmentes böngészés a Lumen.com-on és a Malvo App-ban"
   },
   "settings.billing.midas.benefits.badge": {
     "message": "Lumen+ jelvény a profilodon"

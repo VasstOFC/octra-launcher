@@ -90,7 +90,7 @@
     "message": "Opdatering"
   },
   "analytics.download-source.app": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "analytics.empty.no-data": {
     "message": "Ingen data tilgængelig"
@@ -267,7 +267,7 @@
     "message": "Download muligheder"
   },
   "app-marketing.download.terms": {
-    "message": "Ved at download Lumen App, acceptere du vores <terms-link>servicevilkår</terms-link> og <privacy-link>privatlivspolitik</privacy-link>."
+    "message": "Ved at download Malvo App, acceptere du vores <terms-link>servicevilkår</terms-link> og <privacy-link>privatlivspolitik</privacy-link>."
   },
   "app-marketing.download.title": {
     "message": "Download Lumen (Beta)"
@@ -336,7 +336,7 @@
     "message": "% CPU"
   },
   "app-marketing.features.performance.description": {
-    "message": "Lumen App præsterer bedre end mange af de førende mod-håndteringsværktøjer og bruger kun 150 MB RAM!"
+    "message": "Malvo App præsterer bedre end mange af de førende mod-håndteringsværktøjer og bruger kun 150 MB RAM!"
   },
   "app-marketing.features.performance.discord": {
     "message": "Discord"
@@ -354,7 +354,7 @@
     "message": "< 150 MB"
   },
   "app-marketing.features.performance.Lumen-app": {
-    "message": "Lumen"
+    "message": "Malvo"
   },
   "app-marketing.features.performance.one-billion-percent": {
     "message": "1 billion %"
@@ -372,7 +372,7 @@
     "message": "Effektiv"
   },
   "app-marketing.features.play.description": {
-    "message": "Brug Lumen App til at hente og spille med dine foretrukne mods og modpakker."
+    "message": "Brug Malvo App til at hente og spille med dine foretrukne mods og modpakker."
   },
   "app-marketing.features.play.title": {
     "message": "Spil med dine yndlingsmods"
@@ -393,7 +393,7 @@
     "message": "Som ingen anden launcher"
   },
   "app-marketing.features.website.description": {
-    "message": "Lumen App er fuldt integreret med hjemmesiden, så du kan få adgang til alle dine yndlingsprojekter direkte fra appen!"
+    "message": "Malvo App er fuldt integreret med hjemmesiden, så du kan få adgang til alle dine yndlingsprojekter direkte fra appen!"
   },
   "app-marketing.features.website.title": {
     "message": "Integration med hjemmesiden"
@@ -402,19 +402,19 @@
     "message": "du har brugt før"
   },
   "app-marketing.hero.app-screenshot-alt": {
-    "message": "Skærmbillede af Lumen App med en Cobblemon-instans åbnet på siden 'Indhold'."
+    "message": "Skærmbillede af Malvo App med en Cobblemon-instans åbnet på siden 'Indhold'."
   },
   "app-marketing.hero.description": {
-    "message": "Lumen App er en unik, open source-launcher, der giver dig mulighed for at spille dine yndlingsmods og holde dem opdateret – alt samlet i én praktisk pakke."
+    "message": "Malvo App er en unik, open source-launcher, der giver dig mulighed for at spille dine yndlingsmods og holde dem opdateret – alt samlet i én praktisk pakke."
   },
   "app-marketing.hero.download-button": {
-    "message": "Hent Lumen Appen"
+    "message": "Hent Malvo Appen"
   },
   "app-marketing.hero.download-Lumen-app": {
-    "message": "Hent Lumen Appen"
+    "message": "Hent Malvo Appen"
   },
   "app-marketing.hero.download-Lumen-app-for-os": {
-    "message": "Hent Lumen Appen til {os}"
+    "message": "Hent Malvo Appen til {os}"
   },
   "app-marketing.hero.minecraft-screenshot-alt": {
     "message": "Skærmbilleder af Cobblemon instance'ens primære menu skærm."
@@ -1776,7 +1776,7 @@
     "message": "En simplificeretrepræsentation af et Minecraft vindue, med Mojang Studio logoet i Lumen grøn."
   },
   "landing.launcher.Lumen-app-label": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "landing.launcher.prism-launcher-label": {
     "message": "Prism Launcher"
@@ -1917,7 +1917,7 @@
     "message": "Produkter"
   },
   "layout.footer.products.app": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "layout.footer.products.plus": {
     "message": "Lumen+"
@@ -1986,7 +1986,7 @@
     "message": "Host en server"
   },
   "layout.nav.Lumen-app": {
-    "message": "Lumen App"
+    "message": "Malvo App"
   },
   "layout.nav.Lumen-home-page": {
     "message": "Lumen forside"
@@ -2019,10 +2019,10 @@
     "message": "E-mailbekræftelse påkrævet"
   },
   "modal.shared-instance.open-in-app.get-app": {
-    "message": "Hent Lumen App"
+    "message": "Hent Malvo App"
   },
   "modal.shared-instance.open-in-app.title": {
-    "message": "Åbner Lumen App"
+    "message": "Åbner Malvo App"
   },
   "moderation.page.external-projects": {
     "message": "Eksterne projekter"
@@ -2328,7 +2328,7 @@
     "message": "Download manuelt"
   },
   "project.download.no-app": {
-    "message": "Har ikke Lumen App?"
+    "message": "Har ikke Malvo App?"
   },
   "project.download.no-game-versions-found": {
     "message": "Ingen spil versioner fundet"
@@ -2988,7 +2988,7 @@
     "message": "år"
   },
   "settings.billing.midas.benefits.ad-free": {
-    "message": "Reklamefri browsing på Lumen.com og Lumen App"
+    "message": "Reklamefri browsing på Lumen.com og Malvo App"
   },
   "settings.billing.midas.benefits.badge": {
     "message": "Lumen+ emblem på din profil"

@@ -330,7 +330,7 @@ const onCreate = async (config: CreationFlowContextValue) => {
 		request = {
 			content_variant: 'modpack',
 			spec: {
-				platform: 'Lumen',
+				platform: 'Malvo',
 				project_id: config.modpackSelection.value.projectId,
 				version_id: config.modpackSelection.value.versionId,
 			},

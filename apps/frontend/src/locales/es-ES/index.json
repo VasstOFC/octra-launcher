@@ -564,7 +564,7 @@
     "message": "Linux"
   },
   "app-marketing.download.linux-disclaimer": {
-    "message": "Las versiones para Linux de Lumen App <issues-link>presentan problemas conocidos</issues-link> en determinados sistemas y configuraciones. Si Lumen App no funciona correctamente en tu sistema, te recomendamos que pruebes otras aplicaciones como <prism-link>Prism Launcher</prism-link> para instalar fácilmente el contenido de Lumen."
+    "message": "Las versiones para Linux de Malvo App <issues-link>presentan problemas conocidos</issues-link> en determinados sistemas y configuraciones. Si Malvo App no funciona correctamente en tu sistema, te recomendamos que pruebes otras aplicaciones como <prism-link>Prism Launcher</prism-link> para instalar fácilmente el contenido de Lumen."
   },
   "app-marketing.download.mac": {
     "message": "Mac"
@@ -573,7 +573,7 @@
     "message": "Opciones de descarga"
   },
   "app-marketing.download.terms": {
-    "message": "Al descargar Lumen App, tú aceptas nuestros <terms-link>Términos</terms-link> y <privacy-link>Política de privacidad</privacy-link>."
+    "message": "Al descargar Malvo App, tú aceptas nuestros <terms-link>Términos</terms-link> y <privacy-link>Política de privacidad</privacy-link>."
   },
   "app-marketing.download.title": {
     "message": "Descargar la aplicación Lumen (Beta)"
@@ -4644,7 +4644,7 @@
     "message": "año"
   },
   "settings.billing.midas.benefits.ad-free": {
-    "message": "Navegación sin anuncios en Lumen.com y Lumen App"
+    "message": "Navegación sin anuncios en Lumen.com y Malvo App"
   },
   "settings.billing.midas.benefits.badge": {
     "message": "Insignia de Lumen+ en tu perfil"
