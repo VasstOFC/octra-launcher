@@ -85,7 +85,6 @@ import NavButton from '@/components/ui/NavButton.vue'
 import NewIconEditorNotification from '@/components/ui/new-icon-editor-notification/index.vue'
 import { shouldShowNewIconEditorNotification } from '@/components/ui/new-icon-editor-notification/show-notification'
 import LumenAccountModal from '@/components/ui/LumenAccountModal.vue'
-import LumenLoginRequired from '@/components/ui/LumenLoginRequired.vue'
 import OnboardingChecklist from '@/components/ui/onboarding-checklist/index.vue'
 import PromotionWrapper from '@/components/ui/PromotionWrapper.vue'
 import QuickInstanceSwitcher from '@/components/ui/QuickInstanceSwitcher.vue'
@@ -1269,11 +1268,6 @@ async function onLumenAccountSuccess() {
 	await accounts.value?.refreshValues?.()
 }
 
-async function onLumenLoginRequiredSuccess() {
-	await refreshLumenAccount()
-	await accounts.value?.refreshValues?.()
-}
-
 provide('accountsCard', accounts)
 provide('openFriendsSidebar', (tab) => {
 	sidebarExpandedPreference.value = true
@@ -2069,12 +2063,8 @@ provideAppUpdateDownloadProgress(appUpdateDownload)
 	<SplashScreen v-if="!stateFailed" ref="splashScreen" data-tauri-drag-region />
 	<div id="teleports"></div>
 	<AccountSwitchOverlay :show="isSwitchingAccount" />
-	<LumenLoginRequired
-		v-if="stateInitialized && lumenAuthReady && !lumenSession"
-		@success="onLumenLoginRequiredSuccess"
-	/>
 	<div
-		v-if="stateInitialized && (!lumenAuthReady || lumenSession)"
+		v-if="stateInitialized"
 		class="app-grid-layout relative"
 		:class="{
 			'disable-advanced-rendering': !appTheme.advancedRendering,
@@ -2339,7 +2329,7 @@ provideAppUpdateDownloadProgress(appUpdateDownload)
 		</div>
 	</div>
 	<div
-		v-if="stateInitialized && (!lumenAuthReady || lumenSession)"
+		v-if="stateInitialized"
 		class="app-contents flex"
 		:class="{
 			'rail-expanded': railExpanded,
