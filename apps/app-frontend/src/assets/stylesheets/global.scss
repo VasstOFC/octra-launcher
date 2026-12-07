@@ -794,3 +794,40 @@ html.dark-mode {
 	--shell-border: #2e3037;
 	--shell-shadow: 0 8px 28px rgba(0, 0, 0, 0.35);
 }
+
+/* Accent choices (Settings > Colours). The default "malvo" accent sets no attribute. */
+html.dark-mode[data-accent='lawenda'] {
+	--emerus-primary: #5b4a99;
+	--emerus-primary-hover: #6b59b0;
+	--emerus-primary-active: #483a7a;
+	--emerus-primary-subtle: rgba(91, 74, 153, 0.2);
+	--emerus-primary-glow: rgba(91, 74, 153, 0.32);
+	--emerus-accent-bright: #d6cbf6;
+	--emerus-accent-text: #c3b5f0;
+	--color-brand: #c3b5f0;
+	--color-brand-highlight: rgba(195, 181, 240, 0.16);
+	--color-brand-shadow: rgba(195, 181, 240, 0.3);
+}
+
+html.dark-mode[data-accent='zielen'] {
+	--emerus-primary: #1f6149;
+	--emerus-primary-hover: #277a5c;
+	--emerus-accent-bright: #a6e3c8;
+	--emerus-accent-text: #7fd1ac;
+	--color-brand: #7fd1ac;
+	--color-brand-highlight: rgba(127, 209, 172, 0.16);
+	--color-brand-shadow: rgba(127, 209, 172, 0.3);
+}
+
+html.dark-mode[data-accent='blekit'] {
+	--emerus-primary: #1d4ed8;
+	--emerus-primary-hover: #2f62ee;
+	--emerus-primary-active: #173fae;
+	--emerus-primary-subtle: rgba(29, 78, 216, 0.2);
+	--emerus-primary-glow: rgba(29, 78, 216, 0.34);
+	--emerus-accent-bright: #b5d0ff;
+	--emerus-accent-text: #8db8ff;
+	--color-brand: #8db8ff;
+	--color-brand-highlight: rgba(141, 184, 255, 0.16);
+	--color-brand-shadow: rgba(141, 184, 255, 0.3);
+}

@@ -16,7 +16,6 @@ import {
 	useAppSettings,
 } from '@/composables/use-app-settings.ts'
 import { type AppSettings, get, set } from '@/helpers/settings.ts'
-import { getUpdateChannel, setUpdateChannel, type UpdateChannel } from '@/helpers/update-channel'
 import { appSettingsModalContextKey } from '@/providers/app-settings-modal'
 
 const appSettings = useAppSettings()
@@ -31,36 +30,7 @@ const skipNonEssentialWarningsFlag: FeatureFlag = 'skip_non_essential_warnings'
 const skipUnknownPackWarningFlag: FeatureFlag = 'skip_unknown_pack_warning'
 const showPlayTimeFlag: FeatureFlag = 'show_instance_play_time'
 
-const updateChannel = ref<UpdateChannel>('stable')
-getUpdateChannel().then((value) => (updateChannel.value = value))
-function onUpdateChannelChange(event: Event) {
-	const value = (event.target as HTMLSelectElement).value === 'insider' ? 'insider' : 'stable'
-	updateChannel.value = value
-	setUpdateChannel(value)
-}
-
 const messages = defineMessages({
-	updatesGroup: {
-		id: 'app.behavior-settings.group.updates',
-		defaultMessage: 'Updates',
-	},
-	updateChannelTitle: {
-		id: 'app.behavior-settings.update-channel.title',
-		defaultMessage: 'Update channel',
-	},
-	updateChannelDescription: {
-		id: 'app.behavior-settings.update-channel.description',
-		defaultMessage:
-			'Stable gets tested releases. Insider gets every new build first, but may be unfinished or unstable. The change applies at the next update check.',
-	},
-	updateChannelStable: {
-		id: 'app.behavior-settings.update-channel.stable',
-		defaultMessage: 'Stable',
-	},
-	updateChannelInsider: {
-		id: 'app.behavior-settings.update-channel.insider',
-		defaultMessage: 'Insider',
-	},
 	panelTitle: {
 		id: 'app.settings.behavior.panel.title',
 		defaultMessage: 'Behavior',
@@ -311,26 +281,6 @@ onBeforeUnmount(() => {
 							@update:model-value="current.syncBehaviorAcrossDevices = $event"
 						/>
 					</span>
-				</template>
-			</SettingsRow>
-		</SettingsGroup>
-
-		<SettingsGroup :label="formatMessage(messages.updatesGroup)">
-			<SettingsRow
-				control-id="update-channel"
-				:title="formatMessage(messages.updateChannelTitle)"
-				:description="formatMessage(messages.updateChannelDescription)"
-			>
-				<template #default="{ controlId }">
-					<select
-						:id="controlId"
-						:value="updateChannel"
-						class="min-h-[40px] rounded-xl border border-solid border-surface-5 bg-surface-3 px-3 text-primary"
-						@change="onUpdateChannelChange"
-					>
-						<option value="stable">{{ formatMessage(messages.updateChannelStable) }}</option>
-						<option value="insider">{{ formatMessage(messages.updateChannelInsider) }}</option>
-					</select>
 				</template>
 			</SettingsRow>
 		</SettingsGroup>

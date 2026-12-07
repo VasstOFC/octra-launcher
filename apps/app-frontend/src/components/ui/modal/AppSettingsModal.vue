@@ -27,11 +27,13 @@ import { platform as getOsPlatform, version as getOsVersion } from '@tauri-apps/
 import { computed, provide, ref, watch } from 'vue'
 
 import LumenMark from '@/components/brand/LumenMark.vue'
-import LumenAccountSettings from '@/components/ui/settings/account/LumenAccountSettings.vue'
+import AccountsSettings from '@/components/ui/settings/account/AccountsSettings.vue'
 import PrivacySettings from '@/components/ui/settings/account/PrivacySettings.vue'
+import AccentSettings from '@/components/ui/settings/display/AccentSettings.vue'
 import AppearanceSettings from '@/components/ui/settings/display/AppearanceSettings.vue'
 import BehaviorSettings from '@/components/ui/settings/display/BehaviorSettings.vue'
 import FeatureFlagSettings from '@/components/ui/settings/display/FeatureFlagSettings.vue'
+import UpdatesSettings from '@/components/ui/settings/display/UpdatesSettings.vue'
 import InstancesSyncedSettings from '@/components/ui/settings/instances/InstancesSyncedSettings.vue'
 import JavaSettings from '@/components/ui/settings/instances/JavaSettings.vue'
 import LaunchDefaultsSettings from '@/components/ui/settings/instances/LaunchDefaultsSettings.vue'
@@ -62,109 +64,137 @@ const developerModeEnabled = defineMessage({
 })
 
 const tabCategories = defineMessages({
-	lookAndFeel: {
-		id: 'app.settings.sidebar.label.look-and-feel',
-		defaultMessage: 'Look & feel',
+	look: {
+		id: 'app.settings.sidebar.label.look',
+		defaultMessage: 'Look',
 	},
 	app: {
 		id: 'app.settings.sidebar.label.app',
 		defaultMessage: 'App',
 	},
-	gameDefaults: {
-		id: 'app.settings.sidebar.label.game-defaults',
-		defaultMessage: 'Game defaults',
+	accounts: {
+		id: 'app.settings.sidebar.label.accounts',
+		defaultMessage: 'Accounts and privacy',
 	},
-	system: {
-		id: 'app.settings.sidebar.label.system',
-		defaultMessage: 'System',
+	game: {
+		id: 'app.settings.sidebar.label.game',
+		defaultMessage: 'Game',
+	},
+	advanced: {
+		id: 'app.settings.sidebar.label.advanced',
+		defaultMessage: 'Advanced',
 	},
 })
 
 const tabs = [
 	{
-		name: defineMessage({
-			id: 'app.settings.tabs.appearance',
-			defaultMessage: 'Appearance',
-		}),
-		category: tabCategories.lookAndFeel,
+		name: defineMessage({ id: 'app.settings.tabs.appearance', defaultMessage: 'Appearance' }),
+		category: tabCategories.look,
 		icon: PaintbrushIcon,
 		content: AppearanceSettings,
+		keywords: 'motyw theme ciemny jasny oled okno natywne',
 	},
 	{
-		name: defineMessage({
-			id: 'app.settings.tabs.behavior',
-			defaultMessage: 'Behavior',
-		}),
-		category: tabCategories.lookAndFeel,
+		name: defineMessage({ id: 'app.settings.tabs.colors', defaultMessage: 'Colours' }),
+		category: tabCategories.look,
+		icon: PaletteIcon,
+		content: AccentSettings,
+		keywords: 'kolor akcent lawenda zieleń niebieski układ biblioteka okładki lista accent layout',
+	},
+	{
+		name: defineMessage({ id: 'app.settings.tabs.behavior', defaultMessage: 'Behavior' }),
+		category: tabCategories.app,
 		icon: Settings2Icon,
 		content: BehaviorSettings,
+		keywords: 'zachowanie discord start minimalizuj ostrzeżenia czas gry behavior',
 	},
 	{
-		name: defineMessage({
-			id: 'app.settings.tabs.account',
-			defaultMessage: 'Account',
-		}),
+		name: defineMessage({ id: 'app.settings.tabs.updates', defaultMessage: 'Updates and help' }),
 		category: tabCategories.app,
+		icon: RefreshCwIcon,
+		content: UpdatesSettings,
+		keywords: 'aktualizacje kanał insider stabilny wersja logi diagnostyka kopie zapasowe update channel',
+	},
+	{
+		name: defineMessage({ id: 'app.settings.tabs.accounts', defaultMessage: 'Accounts' }),
+		category: tabCategories.accounts,
 		icon: UserIcon,
-		content: LumenAccountSettings,
+		content: AccountsSettings,
+		keywords: 'konta microsoft offline logowanie account',
 	},
 	{
-		name: defineMessage({
-			id: 'app.settings.tabs.privacy',
-			defaultMessage: 'Privacy',
-		}),
-		category: tabCategories.app,
+		name: defineMessage({ id: 'app.settings.tabs.privacy', defaultMessage: 'Privacy' }),
+		category: tabCategories.accounts,
 		icon: ShieldIcon,
 		content: PrivacySettings,
+		keywords: 'prywatność dane telemetria privacy',
 	},
 	{
-		name: defineMessage({
-			id: 'app.settings.tabs.launch',
-			defaultMessage: 'Launch',
-		}),
-		category: tabCategories.gameDefaults,
+		name: defineMessage({ id: 'app.settings.tabs.launch', defaultMessage: 'Launch' }),
+		category: tabCategories.game,
 		icon: RocketIcon,
 		content: LaunchDefaultsSettings,
+		keywords: 'uruchamianie ram pamięć java argumenty rozdzielczość hooki launch memory',
 	},
 	{
-		name: defineMessage({
-			id: 'app.settings.tabs.sync',
-			defaultMessage: 'Sync',
-		}),
-		category: tabCategories.gameDefaults,
+		name: defineMessage({ id: 'app.settings.tabs.sync', defaultMessage: 'Sync' }),
+		category: tabCategories.game,
 		icon: RefreshCwIcon,
 		content: InstancesSyncedSettings,
+		keywords: 'synchronizacja opcje sync',
 	},
 	{
-		name: defineMessage({
-			id: 'app.settings.tabs.java-installations',
-			defaultMessage: 'Java',
-		}),
-		category: tabCategories.system,
+		name: defineMessage({ id: 'app.settings.tabs.java-installations', defaultMessage: 'Java' }),
+		category: tabCategories.game,
 		icon: CoffeeIcon,
 		content: JavaSettings,
+		keywords: 'java instalacje wersje jre',
 	},
 	{
-		name: defineMessage({
-			id: 'app.settings.tabs.storage',
-			defaultMessage: 'Storage',
-		}),
-		category: tabCategories.system,
+		name: defineMessage({ id: 'app.settings.tabs.storage', defaultMessage: 'Storage' }),
+		category: tabCategories.game,
 		icon: FolderOpenIcon,
 		content: ResourceManagementSettings,
+		keywords: 'dysk miejsce folder dane pamięć podręczna cache storage',
 	},
 	{
 		name: commonSettingsMessages.featureFlags,
-		category: tabCategories.system,
+		category: tabCategories.advanced,
 		icon: ToggleRightIcon,
 		content: FeatureFlagSettings,
 		developerOnly: true,
+		keywords: 'flagi funkcje developer',
 	},
 ]
 
-const availableTabs = computed(() =>
-	tabs.filter((tab) => !tab.developerOnly || appSettings.devMode),
-)
+const searchQuery = ref('')
+
+const availableTabs = computed(() => {
+	const visible = tabs.filter((tab) => !tab.developerOnly || appSettings.devMode)
+	const query = searchQuery.value.trim().toLowerCase()
+	if (!query) {
+		return visible
+	}
+	const matches = visible.filter((tab) =>
+		`${formatMessage(tab.name)} ${formatMessage(tab.category)} ${tab.keywords}`
+			.toLowerCase()
+			.includes(query),
+	)
+	// Never leave the modal without tabs: show everything when nothing matches.
+	return matches.length > 0 ? matches : visible
+})
+
+const noSearchMatches = computed(() => {
+	const query = searchQuery.value.trim().toLowerCase()
+	return (
+		query.length > 0 &&
+		!tabs.some((tab) =>
+			`${formatMessage(tab.name)} ${formatMessage(tab.category)} ${tab.keywords}`
+				.toLowerCase()
+				.includes(query),
+		)
+	)
+})
 
 const modal = ref<InstanceType<typeof TabbedModal> | null>(null)
 const unsavedChangesPopup = ref<{ nudge: () => void } | null>(null)
@@ -232,7 +262,7 @@ function showFeatureFlags(): void {
 }
 
 function showAccount(): void {
-	showTab(LumenAccountSettings)
+	showTab(AccountsSettings)
 }
 
 function showSyncedOptions(): void {
@@ -286,6 +316,14 @@ function devModeCount() {
 }
 
 const messages = defineMessages({
+	searchPlaceholder: {
+		id: 'app.settings.search.placeholder',
+		defaultMessage: 'Search settings',
+	},
+	searchNoMatches: {
+		id: 'app.settings.search.no-matches',
+		defaultMessage: 'Nothing found',
+	},
 	downloading: {
 		id: 'app.settings.downloading',
 		defaultMessage: 'Downloading v{version}',
@@ -406,16 +444,28 @@ async function handleCheckForUpdates() {
 	<TabbedModal
 		ref="modal"
 		:tabs="availableTabs"
-		:width="'min(928px, calc(95vw - 10rem))'"
+		:width="'min(1080px, calc(100vw - 4rem))'"
 		:before-hide="canLeaveCurrentTab"
 		:before-tab-change="canLeaveCurrentTab"
 		:floating-action-bar-shown="hasUnsavedChanges"
 		variant="emberslot"
-		nav-layout="top"
+		nav-layout="side"
 	>
 		<template #title>
-			<span class="text-2xl font-semibold text-contrast">
-				{{ formatMessage(commonMessages.settingsLabel) }}
+			<span class="flex flex-wrap items-center gap-4">
+				<span class="text-2xl font-semibold text-contrast">
+					{{ formatMessage(commonMessages.settingsLabel) }}
+				</span>
+				<input
+					v-model="searchQuery"
+					type="search"
+					class="settings-search"
+					:placeholder="formatMessage(messages.searchPlaceholder)"
+					:aria-label="formatMessage(messages.searchPlaceholder)"
+				/>
+				<span v-if="noSearchMatches" class="text-sm text-secondary" role="status">
+					{{ formatMessage(messages.searchNoMatches) }}
+				</span>
 			</span>
 		</template>
 		<template #floating-action-bar>
@@ -482,6 +532,23 @@ async function handleCheckForUpdates() {
 </template>
 
 <style lang="scss" scoped>
+.settings-search {
+	min-height: 40px;
+	min-width: 14rem;
+	padding: 0 14px;
+	border-radius: 12px;
+	border: 1px solid var(--surface-5);
+	background: var(--surface-3);
+	color: var(--color-contrast);
+	font: inherit;
+	font-size: 14px;
+
+	&:focus-visible {
+		outline: 2px solid var(--color-brand);
+		outline-offset: 1px;
+	}
+}
+
 .app-settings-modal__footer {
 	border-top: 1px solid var(--surface-5);
 	margin-top: 0.75rem;

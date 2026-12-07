@@ -3667,5 +3667,161 @@
   },
   "app.home.servers.joining": {
     "message": "Uruchamianie…"
+  },
+  "app.settings.colors.accent.group": {
+    "message": "Kolor akcentu"
+  },
+  "app.settings.colors.accent.description": {
+    "message": "Zmienia przyciski, wyróżnienia i paski postępu. Działa od razu."
+  },
+  "app.settings.colors.accent.malvo": {
+    "message": "Malvo (lawenda i zieleń)"
+  },
+  "app.settings.colors.accent.lawenda": {
+    "message": "Lawenda"
+  },
+  "app.settings.colors.accent.zielen": {
+    "message": "Butelkowa zieleń"
+  },
+  "app.settings.colors.accent.blekit": {
+    "message": "Elektryczny niebieski"
+  },
+  "app.settings.colors.layout.group": {
+    "message": "Układ biblioteki"
+  },
+  "app.settings.colors.layout.title": {
+    "message": "Widok instancji"
+  },
+  "app.settings.colors.layout.description": {
+    "message": "Karty z dużą okładką albo zwarta lista."
+  },
+  "app.settings.colors.layout.covers": {
+    "message": "Okładki"
+  },
+  "app.settings.colors.layout.list": {
+    "message": "Lista"
+  },
+  "app.settings.saved": {
+    "message": "Zapisano"
+  },
+  "app.settings.updates.channel.group": {
+    "message": "Kanał aktualizacji"
+  },
+  "app.settings.updates.channel.title": {
+    "message": "Kanał"
+  },
+  "app.settings.updates.channel.description": {
+    "message": "Stabilny dostaje przetestowane wydania. Insider dostaje każdy nowy build jako pierwszy, ale może być niedokończony lub niestabilny. Zmiana kanału nigdy nie obniża wersji aplikacji."
+  },
+  "app.settings.updates.channel.stable": {
+    "message": "Stabilny"
+  },
+  "app.settings.updates.channel.insider": {
+    "message": "Insider"
+  },
+  "app.settings.updates.version.group": {
+    "message": "Wersja"
+  },
+  "app.settings.updates.version.title": {
+    "message": "Malvo App {version}"
+  },
+  "app.settings.updates.version.last-checked": {
+    "message": "Ostatnie sprawdzenie: {time}"
+  },
+  "app.settings.updates.version.never-checked": {
+    "message": "W tej sesji jeszcze nie sprawdzano. Aplikacja sprawdza co 5 minut."
+  },
+  "app.settings.updates.check": {
+    "message": "Sprawdź aktualizacje"
+  },
+  "app.settings.updates.checking": {
+    "message": "Sprawdzanie…"
+  },
+  "app.settings.updates.latest": {
+    "message": "Masz najnowszą wersję."
+  },
+  "app.settings.updates.available": {
+    "message": "Dostępna wersja {version}"
+  },
+  "app.settings.updates.install": {
+    "message": "Aktualizuj"
+  },
+  "app.settings.updates.changelog": {
+    "message": "Co nowego"
+  },
+  "app.settings.updates.discord.group": {
+    "message": "Status Discord"
+  },
+  "app.settings.updates.discord.title": {
+    "message": "Tak wygląda Twój status"
+  },
+  "app.settings.updates.discord.description": {
+    "message": "Włączysz go lub wyłączysz w zakładce Zachowanie."
+  },
+  "app.settings.updates.discord.playing": {
+    "message": "Gra: Moja instancja"
+  },
+  "app.settings.updates.discord.menu": {
+    "message": "W menu"
+  },
+  "app.settings.updates.data.group": {
+    "message": "Pomoc i dane"
+  },
+  "app.settings.updates.data.logs": {
+    "message": "Otwórz folder logów"
+  },
+  "app.settings.updates.data.logs-description": {
+    "message": "Przy zgłaszaniu błędu dołącz najnowszy plik."
+  },
+  "app.settings.updates.data.backups": {
+    "message": "Otwórz folder kopii zapasowych"
+  },
+  "app.settings.updates.data.backups-description": {
+    "message": "Automatyczne kopie bazy danych aplikacji."
+  },
+  "app.settings.updates.data.copy": {
+    "message": "Skopiuj diagnostykę"
+  },
+  "app.settings.updates.data.copy-description": {
+    "message": "Wersja, kanał i system, gotowe do wklejenia w zgłoszeniu."
+  },
+  "app.settings.updates.open": {
+    "message": "Otwórz"
+  },
+  "app.settings.updates.copy": {
+    "message": "Kopiuj"
+  },
+  "app.settings.updates.copied": {
+    "message": "Skopiowano"
+  },
+  "app.settings.updates.check-failed": {
+    "message": "Nie udało się sprawdzić aktualizacji. Spróbuj później."
+  },
+  "app.settings.search.placeholder": {
+    "message": "Szukaj w ustawieniach"
+  },
+  "app.settings.search.no-matches": {
+    "message": "Nic nie znaleziono"
+  },
+  "app.settings.sidebar.label.look": {
+    "message": "Wygląd"
+  },
+  "app.settings.sidebar.label.accounts": {
+    "message": "Konta i prywatność"
+  },
+  "app.settings.sidebar.label.game": {
+    "message": "Gra"
+  },
+  "app.settings.sidebar.label.advanced": {
+    "message": "Zaawansowane"
+  },
+  "app.settings.tabs.colors": {
+    "message": "Kolory"
+  },
+  "app.settings.tabs.updates": {
+    "message": "Aktualizacje i pomoc"
+  },
+  "app.settings.tabs.accounts": {
+    "message": "Konta"
   }
 }

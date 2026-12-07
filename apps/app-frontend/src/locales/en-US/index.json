@@ -3814,5 +3814,161 @@
   },
   "app.home.servers.joining": {
     "message": "Starting…"
+  },
+  "app.settings.colors.accent.group": {
+    "message": "Accent colour"
+  },
+  "app.settings.colors.accent.description": {
+    "message": "Changes buttons, highlights and progress bars. Applies immediately."
+  },
+  "app.settings.colors.accent.malvo": {
+    "message": "Malvo (lavender and green)"
+  },
+  "app.settings.colors.accent.lawenda": {
+    "message": "Lavender"
+  },
+  "app.settings.colors.accent.zielen": {
+    "message": "Bottle green"
+  },
+  "app.settings.colors.accent.blekit": {
+    "message": "Electric blue"
+  },
+  "app.settings.colors.layout.group": {
+    "message": "Library layout"
+  },
+  "app.settings.colors.layout.title": {
+    "message": "Instance view"
+  },
+  "app.settings.colors.layout.description": {
+    "message": "Cover cards with a large image, or a compact list."
+  },
+  "app.settings.colors.layout.covers": {
+    "message": "Covers"
+  },
+  "app.settings.colors.layout.list": {
+    "message": "List"
+  },
+  "app.settings.saved": {
+    "message": "Saved"
+  },
+  "app.settings.updates.channel.group": {
+    "message": "Update channel"
+  },
+  "app.settings.updates.channel.title": {
+    "message": "Channel"
+  },
+  "app.settings.updates.channel.description": {
+    "message": "Stable gets tested releases. Insider gets every new build first, but may be unfinished or unstable. Switching never downgrades the app."
+  },
+  "app.settings.updates.channel.stable": {
+    "message": "Stable"
+  },
+  "app.settings.updates.channel.insider": {
+    "message": "Insider"
+  },
+  "app.settings.updates.version.group": {
+    "message": "Version"
+  },
+  "app.settings.updates.version.title": {
+    "message": "Malvo App {version}"
+  },
+  "app.settings.updates.version.last-checked": {
+    "message": "Last checked: {time}"
+  },
+  "app.settings.updates.version.never-checked": {
+    "message": "Not checked in this session. The app checks every 5 minutes."
+  },
+  "app.settings.updates.check": {
+    "message": "Check for updates"
+  },
+  "app.settings.updates.checking": {
+    "message": "Checking…"
+  },
+  "app.settings.updates.latest": {
+    "message": "You are on the latest version."
+  },
+  "app.settings.updates.available": {
+    "message": "Version {version} is available"
+  },
+  "app.settings.updates.install": {
+    "message": "Update"
+  },
+  "app.settings.updates.changelog": {
+    "message": "What's new"
+  },
+  "app.settings.updates.discord.group": {
+    "message": "Discord status"
+  },
+  "app.settings.updates.discord.title": {
+    "message": "How your status looks"
+  },
+  "app.settings.updates.discord.description": {
+    "message": "You can turn it on or off under Behavior."
+  },
+  "app.settings.updates.discord.playing": {
+    "message": "Playing: My instance"
+  },
+  "app.settings.updates.discord.menu": {
+    "message": "In the menu"
+  },
+  "app.settings.updates.data.group": {
+    "message": "Help and data"
+  },
+  "app.settings.updates.data.logs": {
+    "message": "Open logs folder"
+  },
+  "app.settings.updates.data.logs-description": {
+    "message": "Attach the newest file when reporting a bug."
+  },
+  "app.settings.updates.data.backups": {
+    "message": "Open backups folder"
+  },
+  "app.settings.updates.data.backups-description": {
+    "message": "Automatic copies of the app database."
+  },
+  "app.settings.updates.data.copy": {
+    "message": "Copy diagnostics"
+  },
+  "app.settings.updates.data.copy-description": {
+    "message": "Version, channel and system, ready to paste into a report."
+  },
+  "app.settings.updates.open": {
+    "message": "Open"
+  },
+  "app.settings.updates.copy": {
+    "message": "Copy"
+  },
+  "app.settings.updates.copied": {
+    "message": "Copied"
+  },
+  "app.settings.updates.check-failed": {
+    "message": "Could not check for updates. Try again later."
+  },
+  "app.settings.sidebar.label.look": {
+    "message": "Look"
+  },
+  "app.settings.sidebar.label.accounts": {
+    "message": "Accounts and privacy"
+  },
+  "app.settings.sidebar.label.game": {
+    "message": "Game"
+  },
+  "app.settings.sidebar.label.advanced": {
+    "message": "Advanced"
+  },
+  "app.settings.tabs.colors": {
+    "message": "Colours"
+  },
+  "app.settings.tabs.updates": {
+    "message": "Updates and help"
+  },
+  "app.settings.tabs.accounts": {
+    "message": "Accounts"
+  },
+  "app.settings.search.placeholder": {
+    "message": "Search settings"
+  },
+  "app.settings.search.no-matches": {
+    "message": "Nothing found"
   }
 }

@@ -51,6 +51,7 @@ import {
 import { renderString } from '@lumen/utils'
 import { useQuery, useQueryClient } from '@tanstack/vue-query'
 import { getVersion } from '@tauri-apps/api/app'
+import { applyAccent, getAccent } from '@/helpers/accent'
 import { getUpdateChannel } from '@/helpers/update-channel'
 import { convertFileSrc, invoke } from '@tauri-apps/api/core'
 import { listen } from '@tauri-apps/api/event'
@@ -573,6 +574,7 @@ onUnmounted(async () => {
 })
 
 const { formatMessage } = useVIntl()
+applyAccent(getAccent())
 const formatBytes = useFormatBytes()
 
 const messages = defineMessages({
