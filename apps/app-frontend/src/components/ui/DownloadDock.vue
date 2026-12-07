@@ -1,10 +1,9 @@
 <script setup lang="ts">
 import { ChevronDownIcon, DownloadIcon } from '@lumen/assets'
-import { defineMessages, useVIntl } from '@lumen/ui'
-import { computed, onMounted, ref } from 'vue'
+import { defineMessages, type PopupNotificationProgressItem, useVIntl } from '@lumen/ui'
+import { computed } from 'vue'
 
-import { useAppEvent } from '@/composables/use-app-event'
-import { type LoadingBar, progress_bars_list } from '@/helpers/state'
+import { dockExpanded, dockItems } from '@/composables/download-dock'
 
 const { formatMessage } = useVIntl()
 
@@ -15,45 +14,27 @@ const messages = defineMessages({
 	working: { id: 'app.download-dock.working', defaultMessage: 'Working…' },
 })
 
-const bars = ref<LoadingBar[]>([])
-const expanded = ref(false)
+const items = dockItems
+const expanded = dockExpanded
 
-// The app update has its own button in the top bar.
-const HIDDEN_TYPES = ['launcher_update']
+function percent(item: PopupNotificationProgressItem): number | null {
+	if (item.waiting || item.progress === undefined || item.progress === null) return null
+	return Math.max(0, Math.min(100, Math.round(item.progress * 100)))
+}
 
-async function refresh() {
-	try {
-		const all = await progress_bars_list()
-		bars.value = Object.values(all ?? {})
-			.filter((bar) => bar && !HIDDEN_TYPES.includes(bar.bar_type?.type ?? ''))
-			.sort((a, b) => `${a.loading_bar_uuid ?? a.id ?? ''}`.localeCompare(`${b.loading_bar_uuid ?? b.id ?? ''}`))
-	} catch {
-		bars.value = []
+function sizeText(item: PopupNotificationProgressItem): string {
+	if (item.progressType === 'bytes' && item.progressTotal) {
+		const mib = (value: number) => (value / 1024 / 1024).toFixed(1)
+		return `${mib(item.progressCurrent ?? 0)} / ${mib(item.progressTotal)} MiB`
 	}
+	const value = percent(item)
+	return value === null ? '' : `${value}%`
 }
 
-onMounted(refresh)
-useAppEvent('loading', refresh)
-
-function label(bar: LoadingBar): string {
-	return (
-		bar.bar_type?.instance_name ??
-		bar.bar_type?.pack_name ??
-		bar.title ??
-		bar.bar_type?.instance_id ??
-		formatMessage(messages.title)
-	)
-}
-
-function percent(bar: LoadingBar): number | null {
-	if (!bar.total || bar.total <= 0) return null
-	return Math.max(0, Math.min(100, Math.round(((bar.current ?? 0) / bar.total) * 100)))
-}
-
-const first = computed(() => bars.value[0])
-const rest = computed(() => bars.value.length - 1)
+const first = computed(() => items.value[0])
+const rest = computed(() => items.value.length - 1)
 const overall = computed(() => {
-	const known = bars.value.map(percent).filter((value): value is number => value !== null)
+	const known = items.value.map(percent).filter((value): value is number => value !== null)
 	if (known.length === 0) return null
 	return Math.round(known.reduce((sum, value) => sum + value, 0) / known.length)
 })
@@ -62,14 +43,14 @@ const overall = computed(() => {
 <template>
 	<div v-if="first" class="dock" role="status" aria-live="polite">
 		<div v-if="expanded" class="dock__list">
-			<div v-for="bar in bars" :key="`${bar.loading_bar_uuid ?? bar.id}`" class="dock__item">
+			<div v-for="item in items" :key="item.id" class="dock__item">
 				<div class="dock__item-head">
-					<span class="dock__name">{{ label(bar) }}</span>
-					<span class="dock__percent">{{ percent(bar) === null ? '' : `${percent(bar)}%` }}</span>
+					<span class="dock__name">{{ item.title }}</span>
+					<span class="dock__percent">{{ sizeText(item) }}</span>
 				</div>
-				<p v-if="bar.message" class="dock__message">{{ bar.message }}</p>
+				<p v-if="item.text" class="dock__message">{{ item.text }}</p>
 				<div class="dock__track">
-					<span class="dock__fill" :style="{ width: `${percent(bar) ?? 12}%` }" />
+					<span class="dock__fill" :style="{ width: `${percent(item) ?? 12}%` }" />
 				</div>
 			</div>
 		</div>
@@ -81,7 +62,7 @@ const overall = computed(() => {
 			@click="expanded = !expanded"
 		>
 			<DownloadIcon class="dock__icon" aria-hidden="true" />
-			<span class="dock__name">{{ label(first) }}</span>
+			<span class="dock__name">{{ first.title }}</span>
 			<span v-if="rest > 0" class="dock__more">{{ formatMessage(messages.more, { count: rest }) }}</span>
 			<span class="dock__spacer" />
 			<span class="dock__track dock__track--wide">

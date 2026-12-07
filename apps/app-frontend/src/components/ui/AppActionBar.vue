@@ -153,6 +153,7 @@ import { trackEvent } from '@/helpers/analytics'
 import { toError } from '@/helpers/errors'
 import { get_many as getInstances } from '@/helpers/instance'
 import { get_all as getRunningProcesses, kill as killProcess } from '@/helpers/process'
+import { dockExpanded, dockItems } from '@/composables/download-dock'
 import type { LoadingBar } from '@/helpers/state'
 import { progress_bars_list } from '@/helpers/state'
 import type { GameInstance } from '@/helpers/types'
@@ -245,7 +246,7 @@ function toggleDownloadNotifications(): void {
 	if (downloadState.value.total > 0) {
 		popupNotificationManager.toggleDownloadNotifications()
 	} else if (hasActiveLoadingBars.value) {
-		openDownloadToast()
+		dockExpanded.value = !dockExpanded.value
 	}
 }
 
@@ -353,18 +354,6 @@ function getDisplayIconUrl(icon: string | null | undefined): string | null {
 	return convertFileSrc(icon)
 }
 
-function getNotification(): PopupNotificationStandard | null {
-	if (!notificationId.value) {
-		return null
-	}
-	const notification = popupNotificationManager
-		.getNotifications()
-		.find((notification) => notification.id === notificationId.value)
-	return notification?.contentType === 'standard' && notification.type === 'download'
-		? notification
-		: null
-}
-
 function removeNotification(): void {
 	if (!notificationId.value) {
 		return
@@ -448,40 +437,16 @@ function updateNotification(resummon = false): void {
 	if (currentLoadingBars.value.length === 0 && !installJobNotifications.active.value) {
 		removeNotification()
 		dismissed.value = false
+		dockItems.value = []
+		dockExpanded.value = false
 		return
 	}
 
-	if (notificationId.value && !getNotification()) {
-		notificationId.value = null
-		dismissed.value = true
-	}
-
-	if (dismissed.value && !resummon) {
-		return
-	}
-
-	const notif = getNotification()
-	const progressItems = buildDownloadItems()
-
-	if (notif) {
-		notif.title = installJobNotifications.active.value
-			? installJobNotifications.title.value
-			: formatMessage(messages.downloads)
-		notif.text = undefined
-		notif.progressItems = progressItems
-		notif.progress = undefined
-		notif.waiting = undefined
-	} else {
-		const notification = popupNotificationManager.addPopupNotification({
-			contentType: 'standard',
-			title: installJobNotifications.active.value
-				? installJobNotifications.title.value
-				: formatMessage(messages.downloads),
-			type: 'download',
-			autoCloseMs: null,
-			progressItems,
-		})
-		notificationId.value = notification.id
+	// Downloads live in the bottom dock now; no corner toast.
+	removeNotification()
+	dockItems.value = buildDownloadItems()
+	if (resummon) {
+		dockExpanded.value = true
 	}
 }
 
@@ -567,10 +532,6 @@ await refreshLoadingBars()
 useAppEvent('loading', async () => {
 	await refreshLoadingBars()
 })
-
-function openDownloadToast() {
-	updateNotification(true)
-}
 
 function selectProcess(process: RunningProcess) {
 	selectedProcess.value = process

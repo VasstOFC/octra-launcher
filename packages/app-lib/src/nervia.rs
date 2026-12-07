@@ -101,5 +101,5 @@ pub const FEATURED_PACK_CACHE_NAME: &str = "lumen-pack.mrpack";
 pub const FEATURED_PACK_CONFIG_PATH: &str = "/featured-pack.json";
 
 /// Discord application ID. The "Playing …" label is the app name in the Discord
-/// Developer Portal — create an application named **Octra App** and paste its ID here.
+/// Developer Portal — name the application **Malvo App**, upload an art asset with the key `malvo`, and paste its ID here.
 pub const DISCORD_APP_ID: &str = "1543732302264410152";

@@ -2,7 +2,7 @@ use std::sync::{Arc, atomic::AtomicBool};
 
 use discord_rich_presence::{
     DiscordIpc, DiscordIpcClient,
-    activity::{Activity, Assets},
+    activity::{Activity, Assets, Timestamps},
 };
 use tokio::sync::RwLock;
 
@@ -70,10 +70,22 @@ impl DiscordGuard {
             return Ok(());
         }
 
+        // Shows as: "<Playing X>" / "Malvo App" with an elapsed-time counter.
+        // The large image key "malvo" must be uploaded under Rich Presence > Art Assets
+        // for the Discord application; without it Discord just shows no image.
+        let started_at = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .map(|d| d.as_secs() as i64)
+            .unwrap_or_default();
         let activity = Activity::new()
-            .details("Malvo App")
-            .state(msg)
-            .assets(Assets::new().large_text("Malvo App"));
+            .details(msg)
+            .state("Malvo App")
+            .timestamps(Timestamps::new().start(started_at))
+            .assets(
+                Assets::new()
+                    .large_image("malvo")
+                    .large_text("Malvo App"),
+            );
 
         // Attempt to set the activity
         // If the existing connection fails, attempt to reconnect and try again
@@ -135,7 +147,7 @@ impl DiscordGuard {
         let running_instances = state.process_manager.get_all();
         if let Some(existing_child) = running_instances.first() {
             self.set_activity(
-                &format!("Playing {}", existing_child.instance_name),
+                &format!("Gra: {}", existing_child.instance_name),
                 reconnect_if_fail,
             )
             .await?;
