@@ -729,7 +729,7 @@ const messages = defineMessages({
 	},
 	signInHint: {
 		id: 'Lumen.chat.sign-in-hint',
-		defaultMessage: 'Zaloguj sie do Lumen, aby korzystac z czatu.',
+		defaultMessage: 'Zaloguj sie do Malvo, aby korzystac z czatu.',
 	},
 	signInAction: { id: 'Lumen.chat.sign-in-action', defaultMessage: 'Zaloguj sie' },
 	emptyChannels: {

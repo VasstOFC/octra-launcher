@@ -110,7 +110,7 @@ const emit = defineEmits<{
 const messages = defineMessages({
 	description: {
 		id: 'Lumen-login-required.description',
-		defaultMessage: 'Zaloguj się do konta Lumen, aby uruchomić launcher.',
+		defaultMessage: 'Zaloguj się do konta Malvo, aby uruchomić launcher.',
 	},
 	usernamePlaceholder: {
 		id: 'Lumen-login-required.username',

@@ -48,7 +48,7 @@ defineExpose({ show, shouldShow })
 const messages = defineMessages({
 	title: {
 		id: 'Lumen.whats-new.title',
-		defaultMessage: "What's new in Lumen {version}",
+		defaultMessage: "What's new in Malvo {version}",
 	},
 	dismiss: {
 		id: 'Lumen.whats-new.dismiss',

@@ -309,7 +309,7 @@ const messages = defineMessages({
 	},
 	signIn: {
 		id: 'Lumen.community.sign-in',
-		defaultMessage: 'Zaloguj się do Lumen, aby zobaczyć wszystkich graczy korzystających z tego launchera.',
+		defaultMessage: 'Zaloguj się do Malvo, aby zobaczyć wszystkich graczy korzystających z tego launchera.',
 	},
 	signInAction: {
 		id: 'Lumen.community.sign-in-action',

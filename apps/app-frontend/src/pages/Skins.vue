@@ -92,7 +92,7 @@ const messages = defineMessages({
 	LumenPrideTooltip: {
 		id: 'app.skins.section.Lumen-pride.tooltip',
 		defaultMessage:
-			'You received these skins for donating to a Lumen Pride fundraiser during Pride Month.',
+			'You received these skins for donating to a Malvo Pride fundraiser during Pride Month.',
 	},
 	LumenSection: {
 		id: 'app.skins.section.Lumen',

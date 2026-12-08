@@ -152,7 +152,7 @@ const messages = defineMessages({
 	},
 	loginSuccess: {
 		id: 'Lumen-account.login-success',
-		defaultMessage: 'Logged in to Lumen',
+		defaultMessage: 'Logged in to Malvo',
 	},
 	registerSuccess: {
 		id: 'Lumen-account.register-success',

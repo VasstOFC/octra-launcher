@@ -370,7 +370,7 @@ const messages = defineMessages({
 	},
 	signInToLumen: {
 		id: 'minecraft-account.sign-in',
-		defaultMessage: 'Log in to Lumen',
+		defaultMessage: 'Log in to Malvo',
 	},
 	addMicrosoftAccount: {
 		id: 'minecraft-account.add-microsoft',

@@ -153,7 +153,7 @@ const failureSummaryMessages = defineMessages({
 	},
 	LumenUnreachable: {
 		id: 'app.action-bar.install.summary.Lumen-unreachable',
-		defaultMessage: "Couldn't reach Lumen",
+		defaultMessage: "Couldn't reach Malvo",
 	},
 	packDownloadFailed: {
 		id: 'app.action-bar.install.summary.pack-download-failed',

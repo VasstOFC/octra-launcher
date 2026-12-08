@@ -34,7 +34,7 @@ const availableSurvey = ref<Survey | null>(null)
 const messages = defineMessages({
 	surveyTitle: {
 		id: 'app.survey.title',
-		defaultMessage: 'Hey there Lumen user!',
+		defaultMessage: 'Hey there Malvo user!',
 	},
 	surveyBody: {
 		id: 'app.survey.body',
@@ -44,7 +44,7 @@ const messages = defineMessages({
 	surveyFooter: {
 		id: 'app.survey.footer',
 		defaultMessage:
-			'This feedback will go directly to the Lumen team and help guide future updates!',
+			'This feedback will go directly to the Malvo team and help guide future updates!',
 	},
 	takeSurvey: {
 		id: 'app.survey.take-survey',

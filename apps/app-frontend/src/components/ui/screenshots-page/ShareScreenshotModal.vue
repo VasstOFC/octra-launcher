@@ -56,11 +56,11 @@ const messages = defineMessages({
 	},
 	hint: {
 		id: 'app.screenshots.share.hint',
-		defaultMessage: 'Pick someone to send this screenshot in Lumen chat.',
+		defaultMessage: 'Pick someone to send this screenshot in Malvo chat.',
 	},
 	signIn: {
 		id: 'app.screenshots.share.sign-in',
-		defaultMessage: 'Sign in to Lumen to share screenshots with friends.',
+		defaultMessage: 'Sign in to Malvo to share screenshots with friends.',
 	},
 	empty: {
 		id: 'app.screenshots.share.empty',

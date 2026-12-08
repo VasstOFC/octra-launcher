@@ -91,16 +91,16 @@ const emit = defineEmits<{
 const messages = defineMessages({
 	header: {
 		id: 'minecraft-required.header',
-		defaultMessage: 'Log in to Lumen',
+		defaultMessage: 'Log in to Malvo',
 	},
 	descriptionHeader: {
 		id: 'minecraft-required.description-header',
-		defaultMessage: 'Log in to Lumen',
+		defaultMessage: 'Log in to Malvo',
 	},
 	description: {
 		id: 'minecraft-required.description',
 		defaultMessage:
-			'Sign in with Microsoft, or play offline with a nickname. Your skin is published to the Lumen cloud so you and friends see it in-game — no extra mods required. SkinsRestorer remains optional for dedicated servers.',
+			'Sign in with Microsoft, or play offline with a nickname. Your skin is published to the Malvo cloud so you and friends see it in-game — no extra mods required. SkinsRestorer remains optional for dedicated servers.',
 	},
 	signIn: {
 		id: 'minecraft-required.sign-in',

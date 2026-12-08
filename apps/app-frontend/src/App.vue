@@ -669,7 +669,7 @@ const messages = defineMessages({
 	},
 	signInToLumenAccount: {
 		id: 'app.nav.sign-in-to-Lumen-account',
-		defaultMessage: 'Log in to Lumen',
+		defaultMessage: 'Log in to Malvo',
 	},
 	loadingProfile: {
 		id: 'app.nav.loading-profile',
@@ -690,7 +690,7 @@ const messages = defineMessages({
 	},
 	upgradeToLumenPlus: {
 		id: 'app.nav.upgrade-to-Lumen-plus',
-		defaultMessage: 'Connect Lumen account',
+		defaultMessage: 'Connect Malvo account',
 	},
 	LumenLogout: {
 		id: 'lumen-account.logout',
@@ -724,11 +724,11 @@ const messages = defineMessages({
 	},
 	identityLumenSignIn: {
 		id: 'app.nav.identity-lumen-sign-in',
-		defaultMessage: 'Sign in to Lumen',
+		defaultMessage: 'Sign in to Malvo',
 	},
 	identityTooltip: {
 		id: 'app.nav.identity-tooltip',
-		defaultMessage: 'MC Â· {minecraft} Â· Lumen Â· {Lumen}',
+		defaultMessage: 'MC Â· {minecraft} Â· Malvo Â· {Lumen}',
 	},
 
 	chatNewMessage: {

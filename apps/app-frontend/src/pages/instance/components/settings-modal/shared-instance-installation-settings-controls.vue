@@ -144,7 +144,7 @@ const messages = defineMessages({
 	unpublishDescription: {
 		id: 'installation-settings.shared-instance.unpublish-description',
 		defaultMessage:
-			'Remove this shared instance from Lumen and stop sending updates to anyone using it. Your local instance will not be affected.',
+			'Remove this shared instance from Malvo and stop sending updates to anyone using it. Your local instance will not be affected.',
 	},
 	unlinkButton: {
 		id: 'installation-settings.shared-instance.unlink-button',
@@ -169,7 +169,7 @@ const messages = defineMessages({
 	unpublishModalBody: {
 		id: 'installation-settings.unpublish-shared-instance.modal.admonition-body',
 		defaultMessage:
-			"This deletes the shared instance from Lumen's servers. People using it in the Malvo App will stop receiving updates, but your local instance and its content will stay on this device.",
+			"This deletes the shared instance from Malvo's servers. People using it in the Malvo App will stop receiving updates, but your local instance and its content will stay on this device.",
 	},
 	unlinkModalHeader: {
 		id: 'installation-settings.unlink-shared-instance.modal.header',

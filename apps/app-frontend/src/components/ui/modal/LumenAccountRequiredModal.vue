@@ -226,11 +226,11 @@ const messages = defineMessages({
 	},
 	signInHeading: {
 		id: 'modal.Lumen-account-required.sign-in-heading',
-		defaultMessage: 'Sign in to a Lumen account',
+		defaultMessage: 'Sign in to a Malvo account',
 	},
 	description: {
 		id: 'modal.Lumen-account-required.description',
-		defaultMessage: "You'll need to sign into your Lumen account before you can use this feature.",
+		defaultMessage: "You'll need to sign into your Malvo account before you can use this feature.",
 	},
 	createAccountButton: {
 		id: 'modal.Lumen-account-required.create-account-button',
@@ -238,7 +238,7 @@ const messages = defineMessages({
 	},
 	signInButton: {
 		id: 'modal.Lumen-account-required.sign-in-button',
-		defaultMessage: 'Sign in to Lumen',
+		defaultMessage: 'Sign in to Malvo',
 	},
 	continueInBrowserHeading: {
 		id: 'modal.Lumen-account-required.continue-in-browser-heading',

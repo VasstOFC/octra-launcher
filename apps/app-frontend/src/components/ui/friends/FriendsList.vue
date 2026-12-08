@@ -148,7 +148,7 @@ const messages = defineMessages({
 	},
 	usernameTitle: {
 		id: 'friends.add-friend.username.title',
-		defaultMessage: "What's your friend's Lumen username?",
+		defaultMessage: "What's your friend's Malvo username?",
 	},
 	usernameDescription: {
 		id: 'friends.add-friend.username.description',
@@ -156,7 +156,7 @@ const messages = defineMessages({
 	},
 	usernamePlaceholder: {
 		id: 'friends.add-friend.username.placeholder',
-		defaultMessage: 'Enter Lumen username...',
+		defaultMessage: 'Enter Malvo username...',
 	},
 	sendFriendRequest: {
 		id: 'friends.add-friend.submit',

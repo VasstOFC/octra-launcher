@@ -19,7 +19,7 @@ const messages = defineMessages({
 	},
 	description: {
 		id: 'app.hosting.update-required.description',
-		defaultMessage: 'You need to update to use Lumen Hosting through the Malvo App',
+		defaultMessage: 'You need to update to use Malvo Hosting through the Malvo App',
 	},
 	downloadToUpdate: {
 		id: 'app.hosting.update-required.download',
@@ -35,7 +35,7 @@ const messages = defineMessages({
 	},
 	excitedRinthbotAlt: {
 		id: 'app.hosting.update-required.rinthbot-alt',
-		defaultMessage: 'Excited Lumen Bot',
+		defaultMessage: 'Excited Malvo Bot',
 	},
 })
 

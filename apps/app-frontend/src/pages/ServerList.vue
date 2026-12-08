@@ -113,11 +113,11 @@ const messages = defineMessages({
 	},
 	friendsInGameEmpty: {
 		id: 'app.servers.friends-ingame.empty',
-		defaultMessage: 'Nobody from Lumen is in game with a join address right now.',
+		defaultMessage: 'Nobody from Malvo is in game with a join address right now.',
 	},
 	friendsSignIn: {
 		id: 'app.servers.friends-ingame.sign-in',
-		defaultMessage: 'Sign in to Lumen in the friends panel to see who is playing.',
+		defaultMessage: 'Sign in to Malvo in the friends panel to see who is playing.',
 	},
 	friendsSignInCta: {
 		id: 'app.servers.friends-ingame.sign-in-cta',
@@ -157,7 +157,7 @@ const messages = defineMessages({
 	},
 	sharedSubtitle: {
 		id: 'app.servers.shared.subtitle',
-		defaultMessage: 'Shown at the top of the Minecraft multiplayer list with the Lumen icon.',
+		defaultMessage: 'Shown at the top of the Minecraft multiplayer list with the Malvo icon.',
 	},
 	sharedEmpty: {
 		id: 'app.servers.shared.empty',
@@ -165,7 +165,7 @@ const messages = defineMessages({
 	},
 	sharedEmptySignedOut: {
 		id: 'app.servers.shared.empty-signed-out',
-		defaultMessage: 'Sign in to Lumen to share servers with friends.',
+		defaultMessage: 'Sign in to Malvo to share servers with friends.',
 	},
 	sharedBy: {
 		id: 'app.servers.shared.by',
