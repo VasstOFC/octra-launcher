@@ -44,11 +44,11 @@ const messages = defineMessages({
 	},
 	panelDescription: {
 		id: 'app.settings.account.panel.description',
-		defaultMessage: 'Sign in to Lumen for skins, community, and chat.',
+		defaultMessage: 'Sign in to Malvo for skins, community, and chat.',
 	},
 	sessionGroup: {
 		id: 'app.settings.account.session.group',
-		defaultMessage: 'Lumen session',
+		defaultMessage: 'Malvo session',
 	},
 	signedInTitle: {
 		id: 'app.settings.account.session.signed-in',
@@ -65,7 +65,7 @@ const messages = defineMessages({
 	signedOutDescription: {
 		id: 'Lumen-account.hint',
 		defaultMessage:
-			'Lumen links skins to your Minecraft account â€” it does not create one. Add Microsoft or offline first.',
+			'Malvo links skins to your Minecraft account â€” it does not create one. Add Microsoft or offline first.',
 	},
 	login: {
 		id: 'Lumen-account.login',

@@ -796,7 +796,7 @@ html.dark-mode {
 }
 
 /* Accent choices (Settings > Colours). The default "malvo" accent sets no attribute. */
-html.dark-mode[data-accent='lawenda'] {
+html:is(.dark-mode, .oled-mode)[data-accent='lawenda'] {
 	--emerus-primary: #5b4a99;
 	--emerus-primary-hover: #6b59b0;
 	--emerus-primary-active: #483a7a;
@@ -809,7 +809,7 @@ html.dark-mode[data-accent='lawenda'] {
 	--color-brand-shadow: rgba(195, 181, 240, 0.3);
 }
 
-html.dark-mode[data-accent='zielen'] {
+html:is(.dark-mode, .oled-mode)[data-accent='zielen'] {
 	--emerus-primary: #1f6149;
 	--emerus-primary-hover: #277a5c;
 	--emerus-accent-bright: #a6e3c8;
@@ -819,7 +819,7 @@ html.dark-mode[data-accent='zielen'] {
 	--color-brand-shadow: rgba(127, 209, 172, 0.3);
 }
 
-html.dark-mode[data-accent='blekit'] {
+html:is(.dark-mode, .oled-mode)[data-accent='blekit'] {
 	--emerus-primary: #1d4ed8;
 	--emerus-primary-hover: #2f62ee;
 	--emerus-primary-active: #173fae;
@@ -830,4 +830,23 @@ html.dark-mode[data-accent='blekit'] {
 	--color-brand: #8db8ff;
 	--color-brand-highlight: rgba(141, 184, 255, 0.16);
 	--color-brand-shadow: rgba(141, 184, 255, 0.3);
+}
+
+/* Accent choices for the light theme: deeper tones so text and buttons stay legible. */
+html.light-mode[data-accent='lawenda'] {
+	--color-brand: #5b4a99;
+	--color-brand-highlight: rgba(91, 74, 153, 0.14);
+	--color-brand-shadow: rgba(91, 74, 153, 0.28);
+}
+
+html.light-mode[data-accent='zielen'] {
+	--color-brand: #1f6149;
+	--color-brand-highlight: rgba(31, 97, 73, 0.14);
+	--color-brand-shadow: rgba(31, 97, 73, 0.28);
+}
+
+html.light-mode[data-accent='blekit'] {
+	--color-brand: #1d4ed8;
+	--color-brand-highlight: rgba(29, 78, 216, 0.14);
+	--color-brand-shadow: rgba(29, 78, 216, 0.28);
 }

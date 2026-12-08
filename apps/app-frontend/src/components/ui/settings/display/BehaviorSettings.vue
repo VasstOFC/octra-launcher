@@ -50,7 +50,7 @@ const messages = defineMessages({
 	},
 	syncAcrossDevicesSignedOutTooltip: {
 		id: 'app.behavior-settings.sync-across-devices.signed-out-tooltip',
-		defaultMessage: "Lumen accounts are coming later. You'll be able to sync settings then.",
+		defaultMessage: "Malvo accounts are coming later. You'll be able to sync settings then.",
 	},
 	syncGroup: {
 		id: 'app.behavior-settings.group.sync',
@@ -121,7 +121,7 @@ const messages = defineMessages({
 	unknownPackWarningDescription: {
 		id: 'app.appearance-settings.unknown-pack-warning.description',
 		defaultMessage:
-			"Show a safety warning before installing a Lumen Pack (.mrpack) that isn't hosted on Lumen.",
+			"Show a safety warning before installing a modpack (.mrpack) that isn't hosted on Modrinth.",
 	},
 	skipNonEssentialWarningsTitle: {
 		id: 'app.appearance-settings.skip-non-essential-warnings.title',

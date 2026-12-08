@@ -38,12 +38,12 @@ const messages = defineMessages({
 	},
 	adsConsentTitle: {
 		id: 'app.ads-consent.title',
-		defaultMessage: 'Your privacy and how ads support Lumen',
+		defaultMessage: 'Your privacy and how the app handles your data',
 	},
 	adsConsentIntro: {
 		id: 'app.settings.privacy.ads-consent.intro',
 		defaultMessage:
-			'Ads make Lumen possible and fund creator payouts. Our partners may store or access cookies in the app to personalize ads and measure performance. You can opt out or manage your preferences below.',
+			'Manage how Malvo App handles analytics and personalization. You can change these preferences at any time.',
 	},
 	adsConsentManage: {
 		id: 'app.ads-consent.manage',

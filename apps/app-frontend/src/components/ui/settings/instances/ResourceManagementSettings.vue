@@ -39,7 +39,7 @@ const messages = defineMessages({
 	},
 	panelDescription: {
 		id: 'app.settings.resource-management.description',
-		defaultMessage: 'Manage where Lumen stores files, cache, and download concurrency.',
+		defaultMessage: 'Manage where Malvo App stores files, cache, and download concurrency.',
 	},
 	locationGroup: {
 		id: 'app.settings.resource-management.location.group',
@@ -89,7 +89,7 @@ const messages = defineMessages({
 	appCacheDescription: {
 		id: 'app.settings.resource-management.app-cache.description',
 		defaultMessage:
-			'Clear cached data and download it again from Lumen. The app may load more slowly until the cache is rebuilt.',
+			'Clear cached data and download it again. The app may load more slowly until the cache is rebuilt.',
 	},
 	maximumConcurrentDownloadsTitle: {
 		id: 'app.settings.resource-management.maximum-concurrent-downloads.title',

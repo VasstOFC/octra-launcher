@@ -21,7 +21,7 @@ const messages = defineMessages({
 	},
 	panelDescription: {
 		id: 'app.settings.java-installations.description',
-		defaultMessage: 'Choose which Java installations Lumen uses for each major version.',
+		defaultMessage: 'Choose which Java installations Malvo App uses for each major version.',
 	},
 	installationsGroup: {
 		id: 'app.settings.java-installations.group',
