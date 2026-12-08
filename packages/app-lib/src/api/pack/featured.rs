@@ -203,7 +203,7 @@ pub async fn cache_mrpack_from_url(url: &str) -> crate::Result<PathBuf> {
 	}
 
 	let state = State::get().await?;
-	let cache_dir = state.directories.caches_dir().join("octra-chat-packs");
+	let cache_dir = state.directories.caches_dir().join("malvo-packs");
 	tokio::fs::create_dir_all(&cache_dir).await?;
 
 	let hash = {

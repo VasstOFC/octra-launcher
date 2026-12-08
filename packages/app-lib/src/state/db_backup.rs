@@ -135,7 +135,18 @@ pub fn app_db_backup_dir() -> crate::Result<PathBuf> {
         ),
     )?;
 
-    Ok(base.join("Modrinth").join("Backups").join("app-db"))
+    let new_dir = base.join("Malvo").join("Backups").join("app-db");
+
+    // One-time move of backups made before the rename.
+    let old_dir = base.join("Modrinth").join("Backups").join("app-db");
+    if !new_dir.exists() && old_dir.exists() {
+        if let Some(parent) = new_dir.parent() {
+            let _ = std::fs::create_dir_all(parent);
+        }
+        let _ = std::fs::rename(&old_dir, &new_dir);
+    }
+
+    Ok(new_dir)
 }
 
 async fn has_user_tables(conn: &mut SqliteConnection) -> crate::Result<bool> {
