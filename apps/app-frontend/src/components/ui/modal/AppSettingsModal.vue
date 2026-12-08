@@ -3,6 +3,7 @@ import {
 	CoffeeIcon,
 	FolderOpenIcon,
 	PaintbrushIcon,
+	PaletteIcon,
 	RefreshCwIcon,
 	RocketIcon,
 	Settings2Icon,
