@@ -8,33 +8,33 @@ use theseus::lumen_sync::{self, OctraServerEntry};
 use theseus::pack::featured;
 
 pub fn init<R: tauri::Runtime>() -> tauri::plugin::TauriPlugin<R> {
-	tauri::plugin::Builder::new("octra")
+	tauri::plugin::Builder::new("malvo")
 		.invoke_handler(tauri::generate_handler![
 			list_servers,
 			remove_server,
-			octra_account_session,
-			octra_account_register,
-			octra_account_login,
-			octra_account_logout,
-			octra_community,
-			octra_chat_channels,
-			octra_chat_open_dm,
-			octra_chat_create_group,
-			octra_chat_add_members,
-			octra_chat_list,
-			octra_chat_post,
-			octra_chat_upload_image,
-			octra_chat_mark_read,
-			octra_chat_delete_message,
-			octra_chat_pin_message,
-			octra_chat_react_message,
-			octra_chat_get_delete_vote,
-			octra_chat_cast_delete_vote,
-			octra_share_join_address,
-			octra_shared_servers_list,
-			octra_shared_servers_add,
-			octra_shared_servers_delete,
-			octra_cache_mrpack_url,
+			malvo_account_session,
+			malvo_account_register,
+			malvo_account_login,
+			malvo_account_logout,
+			malvo_community,
+			malvo_chat_channels,
+			malvo_chat_open_dm,
+			malvo_chat_create_group,
+			malvo_chat_add_members,
+			malvo_chat_list,
+			malvo_chat_post,
+			malvo_chat_upload_image,
+			malvo_chat_mark_read,
+			malvo_chat_delete_message,
+			malvo_chat_pin_message,
+			malvo_chat_react_message,
+			malvo_chat_get_delete_vote,
+			malvo_chat_cast_delete_vote,
+			malvo_share_join_address,
+			malvo_shared_servers_list,
+			malvo_shared_servers_add,
+			malvo_shared_servers_delete,
+			malvo_cache_mrpack_url,
 		])
 		.build()
 }
@@ -62,17 +62,17 @@ pub fn remove_server(address: &str) -> Result<bool> {
 }
 
 #[tauri::command]
-pub async fn octra_account_session() -> Result<Option<OctraAccountSession>> {
+pub async fn malvo_account_session() -> Result<Option<OctraAccountSession>> {
 	Ok(lumen_accounts::session().await?)
 }
 
 #[tauri::command]
-pub async fn octra_account_register(password: &str) -> Result<OctraAccountSession> {
+pub async fn malvo_account_register(password: &str) -> Result<OctraAccountSession> {
 	Ok(lumen_accounts::register(password).await?)
 }
 
 #[tauri::command]
-pub async fn octra_account_login(
+pub async fn malvo_account_login(
 	username: &str,
 	password: &str,
 ) -> Result<OctraAccountSession> {
@@ -80,28 +80,28 @@ pub async fn octra_account_login(
 }
 
 #[tauri::command]
-pub async fn octra_account_logout() -> Result<()> {
+pub async fn malvo_account_logout() -> Result<()> {
 	lumen_accounts::logout().await?;
 	Ok(())
 }
 
 #[tauri::command]
-pub async fn octra_community() -> Result<OctraCommunitySnapshot> {
+pub async fn malvo_community() -> Result<OctraCommunitySnapshot> {
 	Ok(lumen_accounts::community().await?)
 }
 
 #[tauri::command]
-pub async fn octra_chat_channels() -> Result<Vec<OctraChatChannel>> {
+pub async fn malvo_chat_channels() -> Result<Vec<OctraChatChannel>> {
 	Ok(lumen_accounts::chat_channels().await?)
 }
 
 #[tauri::command]
-pub async fn octra_chat_open_dm(user_id: i64) -> Result<OctraChatChannel> {
+pub async fn malvo_chat_open_dm(user_id: i64) -> Result<OctraChatChannel> {
 	Ok(lumen_accounts::chat_open_dm(user_id).await?)
 }
 
 #[tauri::command]
-pub async fn octra_chat_create_group(
+pub async fn malvo_chat_create_group(
 	name: &str,
 	member_ids: Vec<i64>,
 ) -> Result<OctraChatChannel> {
@@ -109,7 +109,7 @@ pub async fn octra_chat_create_group(
 }
 
 #[tauri::command]
-pub async fn octra_chat_add_members(
+pub async fn malvo_chat_add_members(
 	channel_id: i64,
 	member_ids: Vec<i64>,
 ) -> Result<OctraChatChannel> {
@@ -117,12 +117,12 @@ pub async fn octra_chat_add_members(
 }
 
 #[tauri::command]
-pub async fn octra_chat_list(channel_id: i64, after_id: i64) -> Result<Vec<OctraChatMessage>> {
+pub async fn malvo_chat_list(channel_id: i64, after_id: i64) -> Result<Vec<OctraChatMessage>> {
 	Ok(lumen_accounts::chat_list(channel_id, after_id).await?)
 }
 
 #[tauri::command]
-pub async fn octra_chat_post(
+pub async fn malvo_chat_post(
 	channel_id: i64,
 	text: &str,
 	attachment_url: Option<String>,
@@ -131,28 +131,28 @@ pub async fn octra_chat_post(
 }
 
 #[tauri::command]
-pub async fn octra_chat_upload_image(path: &str) -> Result<OctraChatAttachment> {
+pub async fn malvo_chat_upload_image(path: &str) -> Result<OctraChatAttachment> {
 	Ok(lumen_accounts::chat_upload_image(path).await?)
 }
 
 #[tauri::command]
-pub async fn octra_chat_mark_read(channel_id: i64, last_read_id: i64) -> Result<()> {
+pub async fn malvo_chat_mark_read(channel_id: i64, last_read_id: i64) -> Result<()> {
 	lumen_accounts::chat_mark_read(channel_id, last_read_id).await?;
 	Ok(())
 }
 
 #[tauri::command]
-pub async fn octra_chat_delete_message(message_id: i64) -> Result<OctraChatMessage> {
+pub async fn malvo_chat_delete_message(message_id: i64) -> Result<OctraChatMessage> {
 	Ok(lumen_accounts::chat_delete_message(message_id).await?)
 }
 
 #[tauri::command]
-pub async fn octra_chat_pin_message(message_id: i64, pinned: bool) -> Result<OctraChatMessage> {
+pub async fn malvo_chat_pin_message(message_id: i64, pinned: bool) -> Result<OctraChatMessage> {
 	Ok(lumen_accounts::chat_pin_message(message_id, pinned).await?)
 }
 
 #[tauri::command]
-pub async fn octra_chat_react_message(
+pub async fn malvo_chat_react_message(
 	message_id: i64,
 	emoji: &str,
 ) -> Result<OctraChatMessage> {
@@ -160,12 +160,12 @@ pub async fn octra_chat_react_message(
 }
 
 #[tauri::command]
-pub async fn octra_chat_get_delete_vote(channel_id: i64) -> Result<OctraChatDeleteVote> {
+pub async fn malvo_chat_get_delete_vote(channel_id: i64) -> Result<OctraChatDeleteVote> {
 	Ok(lumen_accounts::chat_get_delete_vote(channel_id).await?)
 }
 
 #[tauri::command]
-pub async fn octra_chat_cast_delete_vote(
+pub async fn malvo_chat_cast_delete_vote(
 	channel_id: i64,
 	yes: bool,
 ) -> Result<OctraChatDeleteVote> {
@@ -173,29 +173,29 @@ pub async fn octra_chat_cast_delete_vote(
 }
 
 #[tauri::command]
-pub async fn octra_share_join_address(address: &str) -> Result<()> {
+pub async fn malvo_share_join_address(address: &str) -> Result<()> {
 	lumen_accounts::share_join_address(address).await?;
 	Ok(())
 }
 
 #[tauri::command]
-pub async fn octra_shared_servers_list() -> Result<Vec<OctraSharedServer>> {
+pub async fn malvo_shared_servers_list() -> Result<Vec<OctraSharedServer>> {
 	Ok(lumen_accounts::shared_servers_list().await?)
 }
 
 #[tauri::command]
-pub async fn octra_shared_servers_add(name: &str, address: &str) -> Result<OctraSharedServer> {
+pub async fn malvo_shared_servers_add(name: &str, address: &str) -> Result<OctraSharedServer> {
 	Ok(lumen_accounts::shared_servers_add(name, address).await?)
 }
 
 #[tauri::command]
-pub async fn octra_shared_servers_delete(server_id: i64) -> Result<()> {
+pub async fn malvo_shared_servers_delete(server_id: i64) -> Result<()> {
 	lumen_accounts::shared_servers_delete(server_id).await?;
 	Ok(())
 }
 
 #[tauri::command]
-pub async fn octra_cache_mrpack_url(url: &str) -> Result<String> {
+pub async fn malvo_cache_mrpack_url(url: &str) -> Result<String> {
 	let path = featured::cache_mrpack_from_url(url).await?;
 	Ok(path.to_string_lossy().into_owned())
 }

@@ -85,7 +85,12 @@ fn hyphenated_uuid(id: &Uuid) -> String {
 }
 
 fn skin_dir(directories: &DirectoryInfo) -> PathBuf {
-	directories.settings_dir.join("octra-skins")
+	let new_dir = directories.settings_dir.join("malvo-skins");
+	let old_dir = directories.settings_dir.join("octra-skins");
+	if !new_dir.exists() && old_dir.exists() {
+		let _ = std::fs::rename(&old_dir, &new_dir);
+	}
+	new_dir
 }
 
 fn ygg_model(variant: MinecraftSkinVariant) -> &'static str {

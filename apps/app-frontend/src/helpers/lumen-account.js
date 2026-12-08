@@ -91,7 +91,7 @@
 
 /** @returns {Promise<LumenAccountSession | null>} */
 export async function LumenAccountSession() {
-	return await invoke('plugin:octra|octra_account_session')
+	return await invoke('plugin:malvo|malvo_account_session')
 }
 
 /**
@@ -99,26 +99,26 @@ export async function LumenAccountSession() {
  * @returns {Promise<LumenAccountSession>}
  */
 export async function LumenAccountRegister(password) {
-	return await invoke('plugin:octra|octra_account_register', { password })
+	return await invoke('plugin:malvo|malvo_account_register', { password })
 }
 
 /** @returns {Promise<LumenAccountSession>} */
 export async function LumenAccountLogin(username, password) {
-	return await invoke('plugin:octra|octra_account_login', { username, password })
+	return await invoke('plugin:malvo|malvo_account_login', { username, password })
 }
 
 export async function LumenAccountLogout() {
-	return await invoke('plugin:octra|octra_account_logout')
+	return await invoke('plugin:malvo|malvo_account_logout')
 }
 
 /** @returns {Promise<LumenCommunitySnapshot>} */
 export async function LumenCommunity() {
-	return await invoke('plugin:octra|octra_community')
+	return await invoke('plugin:malvo|malvo_community')
 }
 
 /** @returns {Promise<LumenChatChannel[]>} */
 export async function LumenChatChannels() {
-	return await invoke('plugin:octra|octra_chat_channels')
+	return await invoke('plugin:malvo|malvo_chat_channels')
 }
 
 /**
@@ -126,7 +126,7 @@ export async function LumenChatChannels() {
  * @returns {Promise<LumenChatChannel>}
  */
 export async function LumenChatOpenDm(userId) {
-	return await invoke('plugin:octra|octra_chat_open_dm', { userId })
+	return await invoke('plugin:malvo|malvo_chat_open_dm', { userId })
 }
 
 /**
@@ -135,7 +135,7 @@ export async function LumenChatOpenDm(userId) {
  * @returns {Promise<LumenChatChannel>}
  */
 export async function LumenChatCreateGroup(name, memberIds) {
-	return await invoke('plugin:octra|octra_chat_create_group', { name, memberIds })
+	return await invoke('plugin:malvo|malvo_chat_create_group', { name, memberIds })
 }
 
 /**
@@ -144,7 +144,7 @@ export async function LumenChatCreateGroup(name, memberIds) {
  * @returns {Promise<LumenChatMessage[]>}
  */
 export async function LumenChatList(channelId, afterId = 0) {
-	return await invoke('plugin:octra|octra_chat_list', { channelId, afterId })
+	return await invoke('plugin:malvo|malvo_chat_list', { channelId, afterId })
 }
 
 /**
@@ -154,7 +154,7 @@ export async function LumenChatList(channelId, afterId = 0) {
  * @returns {Promise<LumenChatMessage>}
  */
 export async function LumenChatPost(channelId, text, attachmentUrl = null) {
-	return await invoke('plugin:octra|octra_chat_post', {
+	return await invoke('plugin:malvo|malvo_chat_post', {
 		channelId,
 		text,
 		attachmentUrl,
@@ -166,7 +166,7 @@ export async function LumenChatPost(channelId, text, attachmentUrl = null) {
  * @returns {Promise<LumenChatAttachment>}
  */
 export async function LumenChatUploadImage(path) {
-	return await invoke('plugin:octra|octra_chat_upload_image', { path })
+	return await invoke('plugin:malvo|malvo_chat_upload_image', { path })
 }
 
 /**
@@ -174,7 +174,7 @@ export async function LumenChatUploadImage(path) {
  * @param {number[]} memberIds
  */
 export async function LumenChatAddMembers(channelId, memberIds) {
-	return await invoke('plugin:octra|octra_chat_add_members', { channelId, memberIds })
+	return await invoke('plugin:malvo|malvo_chat_add_members', { channelId, memberIds })
 }
 
 /**
@@ -182,12 +182,12 @@ export async function LumenChatAddMembers(channelId, memberIds) {
  * @param {number} lastReadId
  */
 export async function LumenChatMarkRead(channelId, lastReadId) {
-	return await invoke('plugin:octra|octra_chat_mark_read', { channelId, lastReadId })
+	return await invoke('plugin:malvo|malvo_chat_mark_read', { channelId, lastReadId })
 }
 
 /** @param {number} messageId */
 export async function LumenChatDeleteMessage(messageId) {
-	return await invoke('plugin:octra|octra_chat_delete_message', { messageId })
+	return await invoke('plugin:malvo|malvo_chat_delete_message', { messageId })
 }
 
 /**
@@ -195,7 +195,7 @@ export async function LumenChatDeleteMessage(messageId) {
  * @param {boolean} pinned
  */
 export async function LumenChatPinMessage(messageId, pinned) {
-	return await invoke('plugin:octra|octra_chat_pin_message', { messageId, pinned })
+	return await invoke('plugin:malvo|malvo_chat_pin_message', { messageId, pinned })
 }
 
 /**
@@ -203,7 +203,7 @@ export async function LumenChatPinMessage(messageId, pinned) {
  * @param {string} emoji
  */
 export async function LumenChatReactMessage(messageId, emoji) {
-	return await invoke('plugin:octra|octra_chat_react_message', { messageId, emoji })
+	return await invoke('plugin:malvo|malvo_chat_react_message', { messageId, emoji })
 }
 
 /**
@@ -223,7 +223,7 @@ export async function LumenChatReactMessage(messageId, emoji) {
  * @returns {Promise<LumenChatDeleteVote>}
  */
 export async function LumenChatGetDeleteVote(channelId) {
-	return await invoke('plugin:octra|octra_chat_get_delete_vote', { channelId })
+	return await invoke('plugin:malvo|malvo_chat_get_delete_vote', { channelId })
 }
 
 /**
@@ -232,17 +232,17 @@ export async function LumenChatGetDeleteVote(channelId) {
  * @returns {Promise<LumenChatDeleteVote>}
  */
 export async function LumenChatCastDeleteVote(channelId, yes) {
-	return await invoke('plugin:octra|octra_chat_cast_delete_vote', { channelId, yes })
+	return await invoke('plugin:malvo|malvo_chat_cast_delete_vote', { channelId, yes })
 }
 
 /** @param {string} address */
 export async function LumenShareJoinAddress(address) {
-	return await invoke('plugin:octra|octra_share_join_address', { address })
+	return await invoke('plugin:malvo|malvo_share_join_address', { address })
 }
 
 /** @returns {Promise<LumenSharedServer[]>} */
 export async function LumenSharedServersList() {
-	return await invoke('plugin:octra|octra_shared_servers_list')
+	return await invoke('plugin:malvo|malvo_shared_servers_list')
 }
 
 /**
@@ -250,12 +250,12 @@ export async function LumenSharedServersList() {
  * @param {string} address
  */
 export async function LumenSharedServersAdd(name, address) {
-	return await invoke('plugin:octra|octra_shared_servers_add', { name, address })
+	return await invoke('plugin:malvo|malvo_shared_servers_add', { name, address })
 }
 
 /** @param {number} serverId */
 export async function LumenSharedServersDelete(serverId) {
-	return await invoke('plugin:octra|octra_shared_servers_delete', { serverId })
+	return await invoke('plugin:malvo|malvo_shared_servers_delete', { serverId })
 }
 
 /**
@@ -263,7 +263,7 @@ export async function LumenSharedServersDelete(serverId) {
  * @returns {Promise<string>}
  */
 export async function LumenCacheMrpackUrl(url) {
-	return await invoke('plugin:octra|octra_cache_mrpack_url', { url })
+	return await invoke('plugin:malvo|malvo_cache_mrpack_url', { url })
 }
 
 /** @param {string} text */

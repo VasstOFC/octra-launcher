@@ -515,7 +515,7 @@ html.retro-mode {
 
 	/* Popovers / tooltips */
 	.v-popper--theme-dropdown .v-popper-inner {
-		background: rgba(21, 25, 23, 0.92) !important;
+		background: rgba(23, 24, 29, 0.92) !important;
 		backdrop-filter: blur(16px);
 		-webkit-backdrop-filter: blur(16px);
 		border: 1px solid var(--emerus-border-subtle) !important;
@@ -532,7 +532,7 @@ html.dark-mode,
 html.oled-mode,
 html.retro-mode {
 	.v-popper--theme-dropdown .v-popper-inner {
-		background: rgba(21, 25, 23, 0.92) !important;
+		background: rgba(23, 24, 29, 0.92) !important;
 		backdrop-filter: blur(20px);
 		-webkit-backdrop-filter: blur(20px);
 		border: 1px solid var(--emerus-border-subtle) !important;
@@ -543,7 +543,7 @@ html.retro-mode {
 
 	.context-menu-list,
 	.v-popper__popper .context-menu {
-		background: rgba(21, 25, 23, 0.92) !important;
+		background: rgba(23, 24, 29, 0.92) !important;
 		backdrop-filter: blur(20px);
 		-webkit-backdrop-filter: blur(20px);
 		border: 1px solid var(--emerus-border-subtle) !important;
@@ -654,14 +654,14 @@ html.retro-mode {
 	) !important;
 }
 
-/* Modal backdrop wash — bottle green instead of magenta (EmerusUI).
+/* Modal backdrop wash — follows the active accent.
    App-local override of the shared NewModal overlay; the shared
    component itself is untouched. */
 .modal-overlay.standard {
 	background: linear-gradient(
 		to bottom,
-		rgba(31, 107, 79, 0.16) 0%,
-		rgba(11, 13, 12, 0.92) 100%
+		color-mix(in srgb, var(--emerus-primary) 22%, transparent) 0%,
+		rgba(12, 12, 15, 0.92) 100%
 	) !important;
 }
 
@@ -673,7 +673,7 @@ html.oled-mode,
 html.retro-mode {
 	.modal-body,
 	.tabbed-modal {
-		background: rgba(21, 25, 23, 0.92) !important;
+		background: rgba(23, 24, 29, 0.92) !important;
 		backdrop-filter: blur(24px);
 		-webkit-backdrop-filter: blur(24px);
 		border: 1px solid var(--emerus-border-subtle) !important;
