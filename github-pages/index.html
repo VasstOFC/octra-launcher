@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="pl">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="theme-color" content="#101114">
+	<meta name="description" content="Pobierz Malvo App. Wydania stabilne i testowe w jednym miejscu.">
+	<title>Pobierz Malvo App</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+	<style>
+		:root{color-scheme:dark;--bg:#080d19;--surface:#111a2b;--line:#283348;--text:#f2f5fc;--muted:#9aa8be;--accent:#538bff;--amber:#e8c78d;font-family:'DM Sans',sans-serif}
+		*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% 0,#182741 0,transparent 39%),var(--bg);color:var(--text);font-size:15px;line-height:1.5}a{color:inherit;text-decoration:none}button{font:inherit}button:focus-visible,a:focus-visible{outline:2px solid #80a7ff;outline-offset:4px}.shell{width:min(1000px,calc(100% - 48px));margin:auto}
+		header{position:relative;z-index:1}.nav{height:84px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:9px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:18px}.brand img{width:30px;height:30px;border-radius:6px}.nav-link{border:1px solid #354159;background:#121b2a;border-radius:5px;padding:9px 13px;color:#d5ddec;font-size:12px;font-weight:600}.nav-link:hover{border-color:#7698d9;color:white}
+		.hero{position:relative;overflow:hidden}.hero-inner{min-height:432px;display:flex;align-items:center;justify-content:center;padding:64px 0 92px;text-align:center}.hero-copy{max-width:650px}.eyebrow,.section-kicker{color:#a7badb;font-size:11px;font-weight:700;text-transform:uppercase}.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:6px 11px;background:#182236;border:1px solid #303d55;border-radius:4px}.dot{width:6px;height:6px;background:#81a9ff;border-radius:50%;box-shadow:0 0 10px #538bff}h1,h2,h3,p{margin:0}h1,h2,h3{font-family:'Space Grotesk',sans-serif;letter-spacing:0}h1{font-size:64px;line-height:1.08;margin:22px 0 16px;font-weight:500}.hero p{max-width:440px;margin:auto;color:#a7b3c6;font-size:16px}.hero-actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:30px}.button{min-height:46px;display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:0 18px;border:1px solid #35445e;border-radius:5px;font-weight:700;font-size:13px;transition:background .2s,border-color .2s}.button.primary{background:#2866e6;border-color:#4b83ef;color:white}.button.primary:hover{background:#3978f4}.button.secondary{background:#172235;color:#dce4f1}.button.secondary:hover{border-color:#7c9bd1;background:#202e46}.button svg,.download svg{width:16px;height:16px;flex:none}
+		.platforms{display:flex;align-items:center;justify-content:center;gap:0;max-width:490px;margin:0 auto;border-top:1px solid #2b374b;border-bottom:1px solid #202b3d}.platforms span{flex:1;text-align:center;color:#a7b4ca;font-size:12px;font-weight:600;padding:18px 8px}.platforms span+span{border-left:1px solid #253044}.platforms strong{display:block;color:#e3eaf7;font-size:15px;font-weight:600;margin-bottom:3px}
+		main{padding:90px 0 100px}.section-heading{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:28px}.section-kicker{color:#88a5dc}.section-heading h2{font-size:32px;line-height:1.15;margin-top:9px;font-weight:500}.section-heading p{color:var(--muted);font-size:13px;margin-top:6px}.filters{display:flex;gap:4px;padding:4px;border:1px solid var(--line);background:#101827;border-radius:6px;flex:none}.filter{border:0;border-radius:4px;background:transparent;color:var(--muted);padding:8px 13px;cursor:pointer;font-size:12px;font-weight:700}.filter[aria-pressed=true]{background:#263858;color:white}.filter:hover{color:white}
+		.release-list{border-top:1px solid var(--line)}.release{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,360px);gap:30px;padding:27px 0;border-bottom:1px solid var(--line)}.release-top{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.release h3{font-size:19px;font-weight:500;overflow-wrap:anywhere}.badge{display:inline-flex;align-items:center;padding:3px 8px;border-radius:3px;background:#173c3d;color:#a6e2d4;font-size:10px;font-weight:700;text-transform:uppercase}.badge.pre{background:#40372b;color:var(--amber)}.meta{display:flex;gap:12px;flex-wrap:wrap;color:var(--muted);font-size:12px;margin-top:9px}.release-link{display:inline-block;color:#b7c8e8;font-size:12px;font-weight:700;margin-top:16px}.release-link:hover{color:white}.assets{display:flex;flex-direction:column;gap:7px}.download{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:45px;padding:10px 13px;background:var(--surface);border:1px solid #2b3a51;border-radius:4px;font-size:12px;font-weight:700}.download:hover{border-color:#769ffa;color:#bcd0ff}.download span{min-width:0;overflow-wrap:anywhere}.download small{color:var(--muted);font-weight:400;margin-left:6px}.empty{padding:36px 0;color:var(--muted)}.empty a{color:#acc5ff;text-decoration:underline}.empty[hidden]{display:none}footer{border-top:1px solid var(--line);color:#8593aa;font-size:12px}.footer-inner{min-height:80px;display:flex;align-items:center;justify-content:space-between;gap:15px}.footer-inner a:hover{color:white}
+		@media(max-width:650px){.shell{width:calc(100% - 36px)}.nav{height:72px}.hero-inner{min-height:0;padding:70px 0 75px}h1{font-size:46px}.hero p{font-size:15px}.section-heading{align-items:flex-start;flex-direction:column}.release{grid-template-columns:1fr;gap:18px}.filters{width:100%}.filter{flex:1}main{padding:70px 0}.footer-inner{align-items:flex-start;flex-direction:column;justify-content:center;padding:20px 0}}@media(max-width:390px){.hero-actions .button{width:100%}}
+	</style>
+</head>
+<body>
+	<header><div class="shell nav"><a class="brand" href="#top"><img src="https://raw.githubusercontent.com/VasstOFC/octra-launcher/malvo/ui/apps/app/icons/icon.png" alt=""> Malvo</a><a class="nav-link" href="https://github.com/VasstOFC/octra-launcher">GitHub <span aria-hidden="true">↗</span></a></div></header>
+	<section class="hero" id="top"><div class="shell hero-inner"><div class="hero-copy"><div class="eyebrow"><span class="dot"></span> Twój launcher Minecraft</div><h1>Pobierz Malvo App</h1><p>Twoje instancje, mody i przygody w jednym miejscu.</p><div class="hero-actions"><a class="button primary" href="#wydania"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 17v3h14v-3"/></svg> Wybierz wersję</a><a class="button secondary" href="https://github.com/VasstOFC/octra-launcher/releases">GitHub Releases <span aria-hidden="true">↗</span></a></div></div></div></section>
+	<div class="shell"><div class="platforms" aria-label="Platformy"><span><strong>Windows</strong> EXE / MSI</span><span><strong>macOS</strong> DMG / PKG</span><span><strong>Linux</strong> AppImage / DEB / RPM</span></div></div>
+	<main class="shell" id="wydania"><div class="section-heading"><div><div class="section-kicker">Centrum pobierania</div><h2>Wybierz wydanie</h2><p>Instalatory i informacje o dostępnych wersjach.</p></div><div class="filters" role="group" aria-label="Filtr wydań"><button class="filter" data-filter="all" aria-pressed="true">Wszystkie</button><button class="filter" data-filter="stable" aria-pressed="false">Stabilne</button><button class="filter" data-filter="pre" aria-pressed="false">Testowe</button></div></div><div id="status" class="empty" role="status" aria-live="polite">Ładowanie wydań...</div><div id="releases" class="release-list"></div></main>
+	<footer><div class="shell footer-inner"><span>Malvo App &nbsp; / &nbsp; Stworzone do grania.</span><a href="https://github.com/VasstOFC/octra-launcher">Projekt na GitHubie ↗</a></div></footer>
+	<script>
+		const repository = 'VasstOFC/octra-launcher';
+		const status = document.querySelector('#status');
+		const list = document.querySelector('#releases');
+		const filters = document.querySelectorAll('.filter');
+		let releases = [];
+		let activeFilter = 'all';
+		let loaded = false;
+
+		function installerLabel(name) {
+			const lower = name.toLowerCase();
+			if (lower.endsWith('.exe') || lower.endsWith('.msi')) return 'Windows';
+			if (lower.endsWith('.dmg') || lower.endsWith('.pkg')) return 'macOS';
+			if (lower.endsWith('.appimage')) return 'Linux · AppImage';
+			if (lower.endsWith('.deb')) return 'Linux · DEB';
+			if (lower.endsWith('.rpm')) return 'Linux · RPM';
+			return null;
+		}
+
+		function escapeHtml(value) {
+			return String(value).replace(/[&<>"']/g, character => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[character]);
+		}
+
+		function safeUrl(value) {
+			try {
+				const url = new URL(value);
+				return url.protocol === 'https:' && url.hostname === 'github.com' ? url.href : `https://github.com/${repository}/releases`;
+			} catch {
+				return `https://github.com/${repository}/releases`;
+			}
+		}
+
+		function render() {
+			if (!loaded) return;
+			const visible = releases.filter(release => activeFilter === 'all' || (activeFilter === 'pre' ? release.prerelease : !release.prerelease));
+			status.hidden = visible.length > 0;
+			if (!visible.length) status.textContent = 'Brak wydań w tej kategorii.';
+			list.innerHTML = visible.map(release => {
+				const assets = release.assets.filter(asset => installerLabel(asset.name));
+				const date = release.published_at ? new Intl.DateTimeFormat('pl-PL', { dateStyle: 'long' }).format(new Date(release.published_at)) : 'Data nieznana';
+				const links = assets.map(asset => `<a class="download" href="${escapeHtml(safeUrl(asset.browser_download_url))}" title="${escapeHtml(asset.name)}"><span>${escapeHtml(installerLabel(asset.name))}<small>${escapeHtml(asset.name)}</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 17v3h14v-3"/></svg></a>`).join('');
+				return `<article class="release"><div><div class="release-top"><h3>${escapeHtml(release.name || release.tag_name)}</h3><span class="badge ${release.prerelease ? 'pre' : ''}">${release.prerelease ? 'Testowe' : 'Stabilne'}</span></div><div class="meta"><span>${escapeHtml(release.tag_name)}</span><span>${escapeHtml(date)}</span></div><a class="release-link" href="${escapeHtml(safeUrl(release.html_url))}">Informacje o wydaniu ↗</a></div><div class="assets">${links || '<span class="meta">Brak dostępnych instalatorów.</span>'}</div></article>`;
+			}).join('');
+		}
+
+		filters.forEach(button => button.addEventListener('click', () => {
+			activeFilter = button.dataset.filter;
+			filters.forEach(filter => filter.setAttribute('aria-pressed', String(filter === button)));
+			render();
+		}));
+
+		fetch(`https://api.github.com/repos/${repository}/releases?per_page=100`, { headers: { Accept: 'application/vnd.github+json' } })
+			.then(response => {
+				if (!response.ok) throw new Error('GitHub API unavailable');
+				return response.json();
+			})
+			.then(data => {
+				releases = data.filter(release => !release.draft);
+				loaded = true;
+				render();
+			})
+			.catch(() => {
+				status.hidden = false;
+				status.innerHTML = `Nie udało się pobrać listy wydań. <a href="https://github.com/${repository}/releases">Otwórz wydania na GitHubie</a>.`;
+			});
+	</script>
+</body>
+</html>
